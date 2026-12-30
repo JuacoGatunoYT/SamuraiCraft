@@ -1,0 +1,64 @@
+pads:
+  '1':
+    speed: 5.0
+    direction: player-view
+    launch-plate: STONE_PRESSURE_PLATE
+    bottom-block: ANY
+    sound: ENTITY_FIREWORK_ROCKET_LAUNCH
+    cooldown: 2
+    permission: xpad.use.1
+    actions:
+      send-message:
+        enabled: true
+        message: []
+      send-title:
+        enabled: false
+        title: '&cLaunched'
+        subtitle: '&fbye-bye'
+        in: 10
+        stay: 40
+        out: 10
+      execute-cmd:
+        enabled: false
+        execute: []
+    trail:
+      enabled: true
+      type: FLAME
+  '2':
+    speed: 12
+    direction: single-direction
+    vector:
+    - 20
+    - 10
+    launch-plate: STONE_PRESSURE_PLATE
+    bottom-block: ANY
+    sound: ENTITY_FIREWORK_ROCKET_LAUNCH
+    cooldown: 2
+    permission: xpad.use.2
+    actions:
+      send-message:
+        enabled: false
+        message:
+        - '&3Launched!'
+      send-title:
+        enabled: false
+        title: '&cLaunched'
+        subtitle: '&fbye-bye'
+        in: 10
+        stay: 5
+        out: 10
+      execute-cmd:
+        enabled: false
+        execute:
+        - eco give %player% 100
+    trail:
+      enabled: true
+      type: FLAME
+world-list:
+  enabled: true
+  list-mode: blacklist
+  worlds: []
+updater:
+  enabled: true
+  advert-permission: xpad.admin
+config-version: 1

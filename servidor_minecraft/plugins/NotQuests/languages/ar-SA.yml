@@ -1,0 +1,324 @@
+---
+chat:
+  wrong-command-usage: <error>استخدام خاطئ للأمر!
+  missing-permission: '<error>لا توجد صلاحية! عقدة الصلاحية المطلوبة: <highlight>%PERMISSION%'
+  too-many-arguments: <error>عدد كبير جدًا من الوسائط!
+  quest-successfully-accepted: '
+
+    <CENTER><main>[تم قبول المهمة]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-description: '<main>وصف المهمة: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>تم قبول المهمة بالفعل.
+  quest-failed: '
+
+    <CENTER><negative>[فشلت المهمة]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '
+
+    <CENTER><positive>[اكتملت المهمة]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>المكافآت:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>أنت لا تستوفي جميع المتطلبات التي تحتاجها هذه المهمة! المتطلب الذي ما زال مطلوبًا:'
+  action-not-all-conditions-fulfilled: '<negative>أنت لا تستوفي جميع الشروط التي يحتاجها هذا الإجراء! الشروط التي ما زالت مطلوبة:'
+  missing-quest-description: <unimportant>هذه المهمة ليس لها وصف.
+  objectives-label-after-quest-accepting: '<highlight>الأهداف:'
+  questpoints:
+    query: <main>لديك حاليًا <highlight>%QUESTPOINTS%</highlight> نقطة مهمة.
+    none: <error>يبدو أنه ليس لديك أي نقاط مهام!
+    notify-when-changed:
+      set: <main>تم تعيين نقاط مهامك إلى <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>نقطة مهمة!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>نقطة مهمة!
+  no-quests-accepted: <error>يبدو أنه ليس لديك أي مهام نشطة!
+  quest-does-not-exist: <error>المهمة <highlight>%QUESTNAME%</highlight> غير موجودة!
+  quest-not-found-or-does-not-exist: <error>المهمة <highlight>%QUESTNAME%</highlight> غير موجودة أو غير نشطة!
+  active-quests-label: '<highlight>المهام النشطة:'
+  take-disabled: <error>قبول أو معاينة المهمة <highlight>%QUESTNAME%</highlight> معطّل.
+  abort-disabled: <error>إلغاء المهمة <highlight>%QUESTNAME%</highlight> معطّل.
+  quest-not-active-error: '<error>خطأ: <highlight>%QUESTNAME%</highlight> ليست مهمة نشطة!'
+  force-add-active-quest-accepted: <success>تم قبول المهمة بنجاح (إجباري).
+  add-active-quest-player-object-not-found: '<warn>خطأ: لم يتم العثور على كائن اللاعب. يرجى إبلاغ مطوّر الإضافة بهذا.'
+  reached-max-accepts-limit: <red>لقد قبلت هذه المهمة عددًا كبيرًا جدًا من المرات بالفعل. يمكنك قبولها <highlight>%MAXACCEPTS%</highlight> مرة فقط، لكنك قبلتها بالفعل <highlight>%ACCEPTEDAMOUNT%</highlight> مرة.
+  reached-max-fails-limit: <red>لقد فشلت في هذه المهمة عددًا كبيرًا جدًا من المرات بالفعل. يمكنك الفشل فيها <highlight>%MAXFAILS%</highlight> مرة فقط، لكنك فشلت فيها بالفعل <highlight>%FAILEDAMOUNT%</highlight> مرة.
+  reached-max-completions-limit: <red>لقد أكملت هذه المهمة عددًا كبيرًا جدًا من المرات بالفعل. يمكنك إكمالها <highlight>%MAXCOMPLETIONS%</highlight> مرة فقط، لكنك أكملتها بالفعل <highlight>%COMPLETEDAMOUNT%</highlight> مرة.
+  reached-max-active-quests-per-player-limit: <red>لا يمكنك قبول أكثر من <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> مهمة.
+  quest-on-cooldown:
+    minute: <red>هذه المهمة في فترة انتظار! عليك الانتظار <highlight>دقيقة واحدة</highlight> أخرى حتى تتمكن من أخذها مرة أخرى.
+    minutes: <red>هذه المهمة في فترة انتظار! عليك الانتظار <highlight>%MINUTES% دقيقة</highlight> أخرى حتى تتمكن من أخذها مرة أخرى.
+    hour: <red>هذه المهمة في فترة انتظار! عليك الانتظار <highlight>ساعة واحدة</highlight> أخرى حتى تتمكن من أخذها مرة أخرى.
+    hours: <red>هذه المهمة في فترة انتظار! عليك الانتظار <highlight>%HOURS% ساعة</highlight> أخرى حتى تتمكن من أخذها مرة أخرى.
+    day: <red>هذه المهمة في فترة انتظار! عليك الانتظار <highlight>يومًا واحدًا</highlight> آخر حتى تتمكن من أخذها مرة أخرى.
+    days: <red>هذه المهمة في فترة انتظار! عليك الانتظار <highlight>%DAYS% يوم</highlight> أخرى حتى تتمكن من أخذها مرة أخرى.
+  profiles:
+    list-current: '<highlight>الملف الشخصي الحالي: <main>%PROFILENAME% (%QUESTPOINTS% نقطة مهمة)'
+    list-other-heading: '<highlight>الملفات الشخصية الأخرى:'
+    list-other-none: '  <main>ليس لديك المزيد من الملفات الشخصية.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% نقطة مهمة)'
+    change-same-profile: <error>أنت تستخدم هذا الملف الشخصي بالفعل!
+    change-profile-doesnt-exist: <error>هذا الملف الشخصي غير موجود.
+    changed-successfully: <success>لقد قمت بتغيير ملفك الشخصي بنجاح من %OLDPROFILENAME% إلى <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>يوجد بالفعل ملف شخصي بالاسم <highlight>%NEWPROFILENAME%</highlight>.
+    create-invalid-characters: <error>اسم الملف الشخصي الذي قدمته يحتوي على أحرف غير صالحة.
+    created-successfully: <success>لقد أنشأت الملف الشخصي <highlight>%NEWPROFILENAME%</highlight> بنجاح! للتبديل إليه، استخدم <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>اختر إجابتك:</main>'
+    choose-answer-answer-hover-text: <highlight>انقر للإجابة
+    ended-previous-conversation: <main>لقد أنهيت محادثتك السابقة!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[مخفي]
+    description: '    <veryUnimportant>└─ <unimportant>الوصف: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>التقدم: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>المكافآت:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'كسر الكتل: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'تربية الوحوش: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'إطعام الوحوش: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'التقاط العناصر: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'استهلاك العناصر: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'صناعة العناصر: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'تسليم العناصر: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>سلّمها إلى <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>شخصية التسليم غير متاحة حاليًا!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'سحر العناصر بـ %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: رافق <main>%NPCNAME%</main> إلى <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'صيد العناصر: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'قتل الوحوش: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'إكمال المهمة: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'وضع الكتل: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'الوصول إلى الموقع: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: تحدّث إلى <main>%NAME%
+        npc-not-available: '    <GRAY>الشخصية المستهدفة غير متاحة حاليًا!'
+      triggerCommand:
+        base: 'الهدف: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'اقتل الوحش النخبة: <main>%ELITEMOBNAME%'
+        any: اقتل أي وحش نخبة!
+      runCommand:
+        base: 'نفّذ الأمر: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% الموقع: <main>%COORDINATES% <main>في العالم %WORLDNAME%'
+      jump:
+        base: اقفز <main>%AMOUNTOFJUMPS%</main> مرة
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: تسلّل <main>%AMOUNTOFSNEAKS%</main> مرة
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'صهر العناصر: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: افتح الكنوز المدفونة
+      shearSheep:
+        base: جزّ <main>%AMOUNTOFSHEEP%</main> خروف
+      milkCow:
+        base: 'احلب <main>%AMOUNTOFCOWS%</main> بقرات'
+      townyReachResidentCount:
+        base: 'الوصول إلى عدد السكان: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'الوصول إلى عدد البلدات مع أمتك: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: الوصول إلى مستوى الوظيفة <main>%AMOUNT%</main> بالوظيفة <main>%JOB%
+      SlimefunResearch:
+        base: أنفق على البحث
+      ProjectKorraUseAbility:
+        base: 'استخدم القدرة: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'أنهِ الهدف: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>التالي يجب أن يكون %BOOLEANREQUIREMENT%: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>خطأ: المتغير <highlight>%VARIABLENAME%</highlight> غير موجود. أبلغ مالك الخادم بهذا.'
+      wrong-operator: '<error>خطأ: مُعامل المتغير <highlight>%OPERATOR%/highlight> غير صالح. أبلغ مالك الخادم بهذا.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>تم قبول المهمة
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>اكتملت المهمة
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>فشلت المهمة
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: دقيقة واحدة
+    minutes: '%MINUTES% دقيقة'
+    hour: ساعة واحدة
+    hours: '%HOURS% ساعة'
+    day: يوم واحد
+    days: '%DAYS% يوم'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>إلغاء المهمة <dark_gray>- <dark_red>هل أنت متأكد؟
+    button:
+      cancelabort:
+        name: <!i><red>انقر للإلغاء
+        lore:
+        - '<!i><gray>يلغي إلغاء المهمة '
+      confirmabort:
+        name: <!i><dark_red>انقر لإلغاء المهمة
+        lore:
+        - '<!i><gray>يلغي المهمة '
+        - <!i><dark_red>سيتم فقدان كل التقدم!
+  active-quest-info:
+    title: <main>معلومات المهمة <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>إلغاء المهمة
+        lore:
+        - <!i><red>انقر لإلغاء المهمة
+      back:
+        name: <!i><red>العودة إلى الصفحة السابقة
+  category-take:
+    title: <main>خذ مهمة جديدة
+    button:
+      return:
+        name: <!i><red>رجوع
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>الصفحة السابقة
+      forward:
+        name: <!i><gray>الصفحة التالية
+  main-base:
+    title: <main>قائمة المهام
+    button:
+      questpoints:
+        name: <!i><main>نقاط المهام
+        lore:
+        - '<!i><gray>نقاط مهامك: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>المهام النشطة
+        lore:
+        - <!i><gray>اطّلع على مهامك النشطة
+      tab2:
+        name: <!i><main>خذ مهمة جديدة
+        lore:
+        - <!i><gray>اطّلع على المهام المتاحة
+  main-active:
+    title: <main>قائمة المهام <gray>- <highlight>المهام النشطة
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>الصفحة السابقة
+      forward:
+        name: <!i><gray>الصفحة التالية
+  main-take:
+    title: <main>قائمة المهام <gray>- <highlight>خذ مهمة جديدة
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>انقر لعرض المهام
+        - <!i><gray>المتاحة في الفئة
+      back:
+        name: <!i><gray>الصفحة السابقة
+      forward:
+        name: <!i><gray>الصفحة التالية
+  npc-available-quests:
+    title: <!i><main>المهام المتاحة
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>الصفحة السابقة
+      forward:
+        name: <!i><gray>الصفحة التالية
+  quest-preview:
+    title: <main>معاينة المهمة
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>قبول المهمة
+      decline:
+        name: <!i><red>رفض المهمة

@@ -1,0 +1,41 @@
+Titles:
+  Novice:
+    Name: ɴᴏᴠᴀᴛᴏ
+    ShortName: ɴ
+    ChatColour: YELLOW
+    levelReq: 0
+  Apprentice:
+    Name: ᴀᴘʀᴇɴᴅɪᴢ
+    ShortName: ᴀ
+    ChatColour: WHITE
+    levelReq: 25
+  Initiate:
+    Name: ɪɴɪᴄɪᴀᴅᴏ
+    ShortName: ɪ
+    ChatColour: GOLD
+    levelReq: 50
+  Journeyman:
+    Name: ᴏꜰɪᴄɪᴀʟ
+    ShortName: ᴏ
+    ChatColour: DARK_GREEN
+    levelReq: 75
+  Adept:
+    Name: ᴀᴅᴇᴘᴛᴏ
+    ShortName: ᴀᴅ
+    ChatColour: DARK_PURPLE
+    levelReq: 100
+  Master:
+    Name: ᴍᴀᴇꜱᴛʀᴏ
+    ShortName: ᴍ
+    ChatColour: GRAY
+    levelReq: 125
+  Grandmaster:
+    Name: ɢʀᴀɴ ᴍᴀᴇꜱᴛʀᴏ
+    ShortName: ɢᴍ
+    ChatColour: DARK_GRAY
+    levelReq: 150
+  Legendary:
+    Name: ʟᴇɢᴇɴᴅᴀʀɪᴏ
+    ShortName: ʟ
+    ChatColour: BLACK
+    levelReq: 200

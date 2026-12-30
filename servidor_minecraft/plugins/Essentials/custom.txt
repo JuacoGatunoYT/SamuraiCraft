@@ -1,0 +1,10 @@
+#discord
+$<br> <#8198FB><bold>Discord
+$   <p:text-color>Mantente al día con todas las últimas <p:primary-color>noticias</p>,
+$   <p:text-color>chatea con la <p:primary-color>comunidad</p>, y sigue nuestros <p:primary-color>anuncios</p>!
+$<br>   <click:open_url:'https://<p:discord>'><#8198FB>[➥ Únete al discord]</click><br>
+#store
+$<br> <p:primary-color><bold>Tienda
+$   <p:text-color>Apoya el servidor, visita nuestra tienda
+$   <p:text-color>y compra tu <p:secondary-color>siguiente rango</p>!
+$<br>   <click:open_url:'https://<p:store>'><p:primary-color>[➥ Visita la tienda]</p></click><br>

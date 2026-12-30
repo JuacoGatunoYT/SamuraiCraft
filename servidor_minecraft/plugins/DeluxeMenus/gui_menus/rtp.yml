@@ -1,0 +1,110 @@
+menu_title: '&8&lMENU &8| Random Tp'
+
+# ZICES
+
+size: 27
+
+# COOMANDS
+
+open_command:
+- rtp
+
+# ITEMS
+
+items:
+
+  'panels1':
+    display_name: '&f'
+    material: LIME_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 9
+    - 10
+    - 11
+    - 18
+    - 19
+    - 20
+
+  'panels2':
+    display_name: '&f'
+    material: RED_STAINED_GLASS_PANE
+    slots:
+    - 3
+    - 4
+    - 5
+    - 12
+    - 13
+    - 14
+    - 21
+    - 22
+    - 23
+
+  'panels3':
+    display_name: '&f'
+    material: PURPLE_STAINED_GLASS_PANE
+    slots:
+    - 6
+    - 7
+    - 8
+    - 15
+    - 16
+    - 17
+    - 24
+    - 25
+    - 26
+    
+
+
+
+
+
+  rtp_ready:
+    display_name: " &a🌍 &fZona &a&nOverworld&r"
+    slot: 10
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM4Y2YzZjhlNTRhZmMzYjNmOTFkMjBhNDlmMzI0ZGNhMTQ4NjAwN2ZlNTQ1Mzk5MDU1NTI0YzE3OTQxZjRkYyJ9fX0=
+    lore:
+      - '&8ɪɴғᴏʀᴍᴀᴄɪᴏɴ'
+      - '&f'
+      - ' &fViaja al overwork'
+      - ' &fy crea tu casa y explora'
+      - ''
+      - ' &a¡Aquí un &6&nTIP&a!'
+      - ' &7PvP ➦ &cDesactivado'
+      - ''
+      - '&8(&a→&8) &fClick izquierdo &8● &aIr'
+    click_commands:
+    - '[player] rtp world world'
+  'rtp_nether':
+    display_name: " &c🌍 &fZona &c&nNether&r"
+    slot: 13
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZThlZThmMzQxZWFiZjY1NTE1NzE4MTYzZWMzYjQzZWQwMWUxY2RlMjdiM2IyNmM0ZDkyYzYwNzI5OWU0ZDkxIn19fQ==
+    lore:
+      - '&8ɪɴғᴏʀᴍᴀᴄɪᴏɴ'
+      - '&f'
+      - ' &fViaja al nether'
+      - ' &fy explora y farmea'
+      - ''
+      - ' &c¡Aquí un &6&nTIP&a!'
+      - ' &7PvP ➦ &aActivado'
+      - ''
+      - '&8(&c→&8) &fClick izquierdo &8● &cIr'
+    click_commands:
+    - '[player] rtp world world_nether'
+  'rtp_end':
+    display_name: '&#9c03ff🌍 &fZona &#9c03ff&nEnd&r'
+    slot: 16
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzQwZTg5NjIxNDNlZjQxZGVmYjBiNjQ4OWQ3MzZiNGZhODhhOTM4N2Y4Y2RlMGM1ZjM2NjkyODY4NzkxMjE0NCJ9fX0=
+    lore:
+      - '&8ɪɴғᴏʀᴍᴀᴄɪᴏɴ'
+      - '&f'
+      - ' &fViaja al end'
+      - ' &fy explora y farmea'
+      - ''
+      - ' &#9c03ff¡Aquí un &6&nTIP&a!'
+      - ' &7PvP ➦ &aActivado'
+      - ''
+      - '&8(&#9c03ff→&8) &fClick izquierdo &8● &#9c03ffIr'
+    click_commands:
+    - '[player] rtp world world_the_end'

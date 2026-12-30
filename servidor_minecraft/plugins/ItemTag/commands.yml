@@ -1,0 +1,18 @@
+itemtag:
+  flag:
+    name: flag
+    placeable:
+      failed-place-attempt-message-cooldown-seconds: 3
+  actions:
+    name: actions
+  consumeactions:
+    name: consumeactions
+  effects:
+    name: effects
+  help:
+    name: ''
+    commands_per_page: 8
+  usepermission:
+    name: ''
+  wearpermission:
+    name: ''

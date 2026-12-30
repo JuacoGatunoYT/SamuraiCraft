@@ -1,0 +1,47 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:skeleton": 2
+    },
+    "minecraft:used": {
+      "minecraft:stone": 1,
+      "minecraft:camel_husk_spawn_egg": 1,
+      "minecraft:black_concrete": 4,
+      "minecraft:smooth_stone": 1,
+      "minecraft:polished_andesite": 6,
+      "minecraft:stone_brick_stairs": 28,
+      "minecraft:light_weighted_pressure_plate": 1,
+      "minecraft:oak_slab": 6,
+      "minecraft:andesite": 14,
+      "minecraft:zombie_nautilus_spawn_egg": 1,
+      "minecraft:written_book": 2,
+      "minecraft:beacon": 7
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 30998,
+      "minecraft:walk_one_cm": 102055,
+      "minecraft:leave_game": 4,
+      "minecraft:horse_one_cm": 83151,
+      "minecraft:walk_under_water_one_cm": 2237,
+      "minecraft:damage_taken": 805,
+      "minecraft:damage_dealt": 136,
+      "minecraft:play_time": 223962,
+      "minecraft:jump": 644,
+      "minecraft:time_since_death": 30978,
+      "minecraft:sprint_one_cm": 37954,
+      "minecraft:fall_one_cm": 613,
+      "minecraft:swim_one_cm": 1191,
+      "minecraft:total_world_time": 223962,
+      "minecraft:fly_one_cm": 377425,
+      "minecraft:walk_on_water_one_cm": 1462,
+      "minecraft:crouch_one_cm": 6697,
+      "minecraft:sneak_time": 3345,
+      "minecraft:deaths": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:bone": 1,
+      "minecraft:arrow": 1
+    }
+  },
+  "DataVersion": 4903
+}

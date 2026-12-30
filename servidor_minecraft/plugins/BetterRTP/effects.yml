@@ -1,0 +1,76 @@
+Sounds:
+  Enabled: true
+  # # Bukkit sound names (case-insensitive) or resource keys (e.g. minecraft:entity.tnt.primed).
+  Delay: entity_tnt_primed
+  Success: entity_generic_explode
+Titles:
+  Enabled: true # Enable the titles effect feature
+  # # All support %player% %x% %y% and %z% placeholders
+  NoDelay: # Only triggers when there is no delay
+    Title: '&6Teleporting...'
+    Subtitle: '&8please wait'
+    SendMessage: true
+  Teleport:
+    Title: '&6Teleported!'
+    Subtitle: '&fx=%x% y=%y% z=%z%'
+    SendMessage: true # Allow the teleport success message in chat
+  Delay:
+    Title: ''
+    Subtitle: '&fTeleporting in %time% seconds...'
+    SendMessage: true # Allow the teleport delay message in chat
+  Cancelled:
+    Title: '&eYou moved...'
+    Subtitle: '&cRtp was cancelled!'
+    SendMessage: true # Allow the cancelled message in chat too
+  Loading:
+    Title: ''
+    Subtitle: '&7loading chunks... please wait'
+    SendMessage: true # Allow the loading message in chat
+  Failed:
+    Title: ''
+    Subtitle: '&cFailed! No safe spots located'
+    SendMessage: true
+# # Display existing messages from your selected language file.
+# # Enable chat, action bar, or both for each category.
+# # Set both to false to suppress that category. Unsupported action bars fall back to chat.
+# # Enabled: false restores normal chat behavior.
+MessageDisplay:
+  Enabled: true
+  Success:
+    Chat: true
+    ActionBar: true
+  Error:
+    Chat: true
+    ActionBar: true
+  Cooldown:
+    Chat: true
+    ActionBar: true
+  Status: # Searching/Loading
+    Chat: true
+    ActionBar: true
+  Delay:
+    Chat: true # Send the translated delay message once, at the start.
+    ActionBar:
+      Enabled: true
+      # Custom action-bar-only messages at the indicated seconds REMAINING.
+      # Leave [] for no countdown messages.
+      Times:
+      - 5: '&eTeleporting in %time%s'
+      - 4: '&eTeleporting in %time%s'
+      - 3: '&eTeleporting in %time%s'
+      - 2: '&eTeleporting in %time%s'
+      - 1: '&eTeleporting in %time%s'
+Particles: # Use `rtp info particles` for a list of particles
+  Enabled: true
+  Type: # list of particle types at https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java
+    - EXPLOSION_NORMAL
+    - CRIT
+  Shape: EXPLODE # Types available are "Scan, Teleport and Explode", or use `/rtp info shapes` for a list of shapes
+Invincible: # Amount of time a player should not take damage for
+  Enabled: true
+  Seconds: 5
+Potions: # Use `/rtp info potion_effects` for a list of effects
+  Enabled: true
+  Types: # Format <potion_name>:[duration_ticks]:[amplifier] #Default duration=60, amplifier=1
+    - Blindness:60:1
+    - Invisibility:60:1

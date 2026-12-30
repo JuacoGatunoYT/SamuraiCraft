@@ -1,0 +1,324 @@
+---
+chat:
+  wrong-command-usage: <error>Forkert kommandobrug!
+  missing-permission: '<error>Ingen tilladelse! Påkrævet tilladelse: <highlight>%PERMISSION%'
+  too-many-arguments: <error>For mange argumenter!
+  quest-successfully-accepted: '
+
+    <CENTER><main>[Quest accepteret]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-description: '<main>Quest-beskrivelse: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Quest allerede accepteret.
+  quest-failed: '
+
+    <CENTER><negative>[Quest mislykkedes]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '
+
+    <CENTER><positive>[Quest fuldført]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>Belønninger:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>Du opfylder ikke alle de krav, denne quest har! Krav stadig nødvendigt:'
+  action-not-all-conditions-fulfilled: '<negative>Du opfylder ikke alle de betingelser, denne handling kræver! Betingelser stadig nødvendige:'
+  missing-quest-description: <unimportant>Denne quest har ingen quest-beskrivelse.
+  objectives-label-after-quest-accepting: '<highlight>Mål:'
+  questpoints:
+    query: <main>Du har i øjeblikket <highlight>%QUESTPOINTS%</highlight> quest-point.
+    none: <error>Det ser ud til, at du ikke har nogen quest-point!
+    notify-when-changed:
+      set: <main>Dine quest-point er blevet sat til <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>quest-point!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>quest-point!
+  no-quests-accepted: <error>Det ser ud til, at du ikke har nogen aktive quests!
+  quest-does-not-exist: <error>Quest <highlight>%QUESTNAME%</highlight> findes ikke!
+  quest-not-found-or-does-not-exist: <error>Quest <highlight>%QUESTNAME%</highlight> ikke fundet eller ikke aktiv!
+  active-quests-label: '<highlight>Aktive quests:'
+  take-disabled: <error>At acceptere eller forhåndsvise quest'en <highlight>%QUESTNAME%</highlight> er deaktiveret.
+  abort-disabled: <error>At afbryde quest'en <highlight>%QUESTNAME%</highlight> er deaktiveret.
+  quest-not-active-error: '<error>Fejl: <highlight>%QUESTNAME%</highlight> er ikke en aktiv quest!'
+  force-add-active-quest-accepted: <success>Quest accepteret (Tvunget).
+  add-active-quest-player-object-not-found: '<warn>Fejl: Spillerobjekt ikke fundet. Rapportér venligst dette til plugin-udvikleren.'
+  reached-max-accepts-limit: <red>Du har allerede accepteret denne quest for mange gange. Du kan kun acceptere den <highlight>%MAXACCEPTS%</highlight> gange, men du har allerede accepteret den <highlight>%ACCEPTEDAMOUNT%</highlight> gange.
+  reached-max-fails-limit: <red>Du har allerede fejlet denne quest for mange gange. Du kan kun fejle den <highlight>%MAXFAILS%</highlight> gange, men du har allerede fejlet den <highlight>%FAILEDAMOUNT%</highlight> gange.
+  reached-max-completions-limit: <red>Du har allerede fuldført denne quest for mange gange. Du kan kun fuldføre den <highlight>%MAXCOMPLETIONS%</highlight> gange, men du har allerede fuldført den <highlight>%COMPLETEDAMOUNT%</highlight> gange.
+  reached-max-active-quests-per-player-limit: <red>Du kan ikke acceptere mere end <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> quests.
+  quest-on-cooldown:
+    minute: <red>Denne quest er på nedkøling! Du skal vente endnu <highlight>1 minut</highlight>, før du kan tage den igen.
+    minutes: <red>Denne quest er på nedkøling! Du skal vente endnu <highlight>%MINUTES% minutter</highlight>, før du kan tage den igen.
+    hour: <red>Denne quest er på nedkøling! Du skal vente endnu <highlight>1 time</highlight>, før du kan tage den igen.
+    hours: <red>Denne quest er på nedkøling! Du skal vente endnu <highlight>%HOURS% timer</highlight>, før du kan tage den igen.
+    day: <red>Denne quest er på nedkøling! Du skal vente endnu <highlight>1 dag</highlight>, før du kan tage den igen.
+    days: <red>Denne quest er på nedkøling! Du skal vente endnu <highlight>%DAYS% dage</highlight>, før du kan tage den igen.
+  profiles:
+    list-current: '<highlight>Nuværende profil: <main>%PROFILENAME% (%QUESTPOINTS% quest-point)'
+    list-other-heading: '<highlight>Andre profiler:'
+    list-other-none: '  <main>Du har ikke flere profiler.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% quest-point)'
+    change-same-profile: <error>Du bruger allerede den profil!
+    change-profile-doesnt-exist: <error>Den profil findes ikke.
+    changed-successfully: <success>Du har skiftet din profil fra %OLDPROFILENAME% til <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>En profil med navnet <highlight>%NEWPROFILENAME%</highlight> findes allerede.
+    create-invalid-characters: <error>Det profilnavn, du angav, indeholder ugyldige tegn.
+    created-successfully: <success>Du har oprettet profilen <highlight>%NEWPROFILENAME%</highlight>! For at skifte til den, brug <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>Vælg dit svar:</main>'
+    choose-answer-answer-hover-text: <highlight>Klik for at svare
+    ended-previous-conversation: <main>Du har afsluttet din forrige samtale!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[SKJULT]
+    description: '    <veryUnimportant>└─ <unimportant>Beskrivelse: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Fremgang: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>Belønninger:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Bryd blokke: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Avl mobs: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Fodr mobs: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Saml genstande op: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Forbrug genstande: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Lav genstande: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Lever genstande: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Lever det til <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>Leverings-NPC''en er i øjeblikket ikke tilgængelig!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Forhekse genstande med %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: Eskortér <main>%NPCNAME%</main> til <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'Fisk genstande: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Dræb mobs: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Fuldfør quest: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Placér blokke: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Nå lokation: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: Tal med <main>%NAME%
+        npc-not-available: '    <GRAY>Mål-NPC''en er i øjeblikket ikke tilgængelig!'
+      triggerCommand:
+        base: 'Mål: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Dræb Elite-mob: <main>%ELITEMOBNAME%'
+        any: Dræb en hvilken som helst Elite-mob!
+      runCommand:
+        base: 'Kør kommando: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% lokation: <main>%COORDINATES% <main>i verden %WORLDNAME%'
+      jump:
+        base: Hop <main>%AMOUNTOFJUMPS%</main> gange
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: Snig <main>%AMOUNTOFSNEAKS%</main> gange
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Smelt genstande: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: Åbn begravede skatte
+      shearSheep:
+        base: Klip <main>%AMOUNTOFSHEEP%</main> får
+      milkCow:
+        base: 'Malk <main>%AMOUNTOFCOWS%</main> køer'
+      townyReachResidentCount:
+        base: 'Nå antal indbyggere: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Nå antal byer med din nation: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: Nå jobniveau <main>%AMOUNT%</main> med jobbet <main>%JOB%
+      SlimefunResearch:
+        base: Brug på forskning
+      ProjectKorraUseAbility:
+        base: 'Brug evne: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Afslut mål: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>Følgende skal være %BOOLEANREQUIREMENT%: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>Fejl: variabel <highlight>%VARIABLENAME%</highlight> ikke fundet. Rapportér dette til serverejeren.'
+      wrong-operator: '<error>Fejl: variabeloperator <highlight>%OPERATOR%/highlight> er ugyldig. Rapportér dette til serverejeren.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>Quest accepteret
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Quest fuldført
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Quest mislykkedes
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: 1 minut
+    minutes: '%MINUTES% minutter'
+    hour: 1 time
+    hours: '%HOURS% timer'
+    day: 1 dag
+    days: '%DAYS% dage'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>Afbryd quest <dark_gray>- <dark_red>Er du sikker?
+    button:
+      cancelabort:
+        name: <!i><red>Klik for at annullere
+        lore:
+        - '<!i><gray>Annullerer afbrydelsen af quest''en '
+      confirmabort:
+        name: <!i><dark_red>Klik for at afbryde quest
+        lore:
+        - '<!i><gray>Afbryder quest''en '
+        - <!i><dark_red>Al fremgang vil gå tabt!
+  active-quest-info:
+    title: <main>Questinfo <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>Afbryd quest
+        lore:
+        - <!i><red>Klik for at afbryde quest
+      back:
+        name: <!i><red>Tilbage til forrige side
+  category-take:
+    title: <main>Tag ny quest
+    button:
+      return:
+        name: <!i><red>Tilbage
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Næste side
+  main-base:
+    title: <main>Questmenu
+    button:
+      questpoints:
+        name: <!i><main>Questpoint
+        lore:
+        - '<!i><gray>Dine questpoint: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>Aktive quests
+        lore:
+        - <!i><gray>Se dine aktive quests
+      tab2:
+        name: <!i><main>Tag en ny quest
+        lore:
+        - <!i><gray>Se tilgængelige quests
+  main-active:
+    title: <main>Questmenu <gray>- <highlight>Aktive quests
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Næste side
+  main-take:
+    title: <main>Questmenu <gray>- <highlight>Tag en ny quest
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>Klik for at se tilgængelige
+        - <!i><gray>quests i kategorien
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Næste side
+  npc-available-quests:
+    title: <!i><main>Tilgængelige quests
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Næste side
+  quest-preview:
+    title: <main>Quest-forhåndsvisning
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>Accepter quest
+      decline:
+        name: <!i><red>Afvis quest

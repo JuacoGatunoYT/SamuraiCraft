@@ -1,0 +1,324 @@
+---
+chat:
+  wrong-command-usage: <error>Verkeerd gebruik van commando!
+  missing-permission: '<error>Geen toestemming! Vereiste toestemmingsnode: <highlight>%PERMISSION%'
+  too-many-arguments: <error>Te veel argumenten!
+  quest-successfully-accepted: '
+
+    <CENTER><main>[Opdracht Geaccepteerd]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-description: '<main>Opdrachtbeschrijving: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Opdracht al geaccepteerd.
+  quest-failed: '
+
+    <CENTER><negative>[Opdracht Mislukt]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '
+
+    <CENTER><positive>[Opdracht Voltooid]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>Beloningen:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>Je voldoet niet aan alle vereisten van deze opdracht! Vereiste nog nodig:'
+  action-not-all-conditions-fulfilled: '<negative>Je voldoet niet aan alle voorwaarden van deze actie! Voorwaarden nog nodig:'
+  missing-quest-description: <unimportant>Deze opdracht heeft geen opdrachtbeschrijving.
+  objectives-label-after-quest-accepting: '<highlight>Doelen:'
+  questpoints:
+    query: <main>Je hebt momenteel <highlight>%QUESTPOINTS%</highlight> opdrachtpunten.
+    none: <error>Het lijkt erop dat je geen opdrachtpunten hebt!
+    notify-when-changed:
+      set: <main>Je opdrachtpunten zijn ingesteld op <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>opdrachtpunten!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>opdrachtpunten!
+  no-quests-accepted: <error>Het lijkt erop dat je geen actieve opdrachten hebt!
+  quest-does-not-exist: <error>Opdracht <highlight>%QUESTNAME%</highlight> bestaat niet!
+  quest-not-found-or-does-not-exist: <error>Opdracht <highlight>%QUESTNAME%</highlight> niet gevonden of niet actief!
+  active-quests-label: '<highlight>Actieve opdrachten:'
+  take-disabled: <error>Het accepteren of bekijken van de opdracht <highlight>%QUESTNAME%</highlight> is uitgeschakeld.
+  abort-disabled: <error>Het afbreken van de opdracht <highlight>%QUESTNAME%</highlight> is uitgeschakeld.
+  quest-not-active-error: '<error>Fout: <highlight>%QUESTNAME%</highlight> is geen actieve opdracht!'
+  force-add-active-quest-accepted: <success>Opdracht succesvol geaccepteerd (Geforceerd).
+  add-active-quest-player-object-not-found: '<warn>Fout: Spelerobject niet gevonden. Meld dit aan de plugin-ontwikkelaar.'
+  reached-max-accepts-limit: <red>Je hebt deze opdracht al te vaak geaccepteerd. Je kunt hem maar <highlight>%MAXACCEPTS%</highlight> keer accepteren, maar je hebt hem al <highlight>%ACCEPTEDAMOUNT%</highlight> keer geaccepteerd.
+  reached-max-fails-limit: <red>Je hebt deze opdracht al te vaak gefaald. Je kunt hem maar <highlight>%MAXFAILS%</highlight> keer falen, maar je hebt hem al <highlight>%FAILEDAMOUNT%</highlight> keer gefaald.
+  reached-max-completions-limit: <red>Je hebt deze opdracht al te vaak voltooid. Je kunt hem maar <highlight>%MAXCOMPLETIONS%</highlight> keer voltooien, maar je hebt hem al <highlight>%COMPLETEDAMOUNT%</highlight> keer voltooid.
+  reached-max-active-quests-per-player-limit: <red>Je kunt niet meer dan <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> opdrachten accepteren.
+  quest-on-cooldown:
+    minute: <red>Deze opdracht heeft een wachttijd! Je moet nog <highlight>1 minuut</highlight> wachten voordat je hem opnieuw kunt aannemen.
+    minutes: <red>Deze opdracht heeft een wachttijd! Je moet nog <highlight>%MINUTES% minuten</highlight> wachten voordat je hem opnieuw kunt aannemen.
+    hour: <red>Deze opdracht heeft een wachttijd! Je moet nog <highlight>1 uur</highlight> wachten voordat je hem opnieuw kunt aannemen.
+    hours: <red>Deze opdracht heeft een wachttijd! Je moet nog <highlight>%HOURS% uur</highlight> wachten voordat je hem opnieuw kunt aannemen.
+    day: <red>Deze opdracht heeft een wachttijd! Je moet nog <highlight>1 dag</highlight> wachten voordat je hem opnieuw kunt aannemen.
+    days: <red>Deze opdracht heeft een wachttijd! Je moet nog <highlight>%DAYS% dagen</highlight> wachten voordat je hem opnieuw kunt aannemen.
+  profiles:
+    list-current: '<highlight>Huidig profiel: <main>%PROFILENAME% (%QUESTPOINTS% opdrachtpunten)'
+    list-other-heading: '<highlight>Andere profielen:'
+    list-other-none: '  <main>Je hebt geen andere profielen meer.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% opdrachtpunten)'
+    change-same-profile: <error>Je gebruikt dat profiel al!
+    change-profile-doesnt-exist: <error>Dat profiel bestaat niet.
+    changed-successfully: <success>Je hebt je profiel succesvol gewijzigd van %OLDPROFILENAME% naar <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>Een profiel met de naam <highlight>%NEWPROFILENAME%</highlight> bestaat al.
+    create-invalid-characters: <error>De profielnaam die je hebt opgegeven bevat ongeldige tekens.
+    created-successfully: <success>Je hebt het profiel <highlight>%NEWPROFILENAME%</highlight> succesvol aangemaakt! Om ernaar te wisselen, gebruik <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>Kies je antwoord:</main>'
+    choose-answer-answer-hover-text: <highlight>Klik om te antwoorden
+    ended-previous-conversation: <main>Je hebt je vorige gesprek beëindigd!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[VERBORGEN]
+    description: '    <veryUnimportant>└─ <unimportant>Beschrijving: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Voortgang: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>Beloningen:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Breek Blokken: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Fok Wezens: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Voer Wezens: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Raap Items op: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Consumeer Items: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Maak Items: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Lever Items af: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Lever het af bij <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>De afleverings-NPC is momenteel niet beschikbaar!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Betover Items met %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: Begeleid <main>%NPCNAME%</main> naar <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'Vis Items: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Dood wezens: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Voltooi Opdracht: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Plaats Blokken: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Bereik Locatie: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: Praat met <main>%NAME%
+        npc-not-available: '    <GRAY>De doel-NPC is momenteel niet beschikbaar!'
+      triggerCommand:
+        base: 'Doel: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Dood Elite-wezen: <main>%ELITEMOBNAME%'
+        any: Dood een willekeurig Elite-wezen!
+      runCommand:
+        base: 'Voer commando uit: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% Locatie: <main>%COORDINATES% <main>in wereld %WORLDNAME%'
+      jump:
+        base: Spring <main>%AMOUNTOFJUMPS%</main> keer
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: Sluip <main>%AMOUNTOFSNEAKS%</main> keer
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Smelt Items: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: Open begraven schatten
+      shearSheep:
+        base: Scheer <main>%AMOUNTOFSHEEP%</main> schapen
+      milkCow:
+        base: 'Melk <main>%AMOUNTOFCOWS%</main> koeien'
+      townyReachResidentCount:
+        base: 'Bereik aantal inwoners: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Bereik aantal steden met je natie: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: Bereik beroepsniveau <main>%AMOUNT%</main> met beroep <main>%JOB%
+      SlimefunResearch:
+        base: Besteed aan onderzoek
+      ProjectKorraUseAbility:
+        base: 'Gebruik Vaardigheid: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Voltooi Doel: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>Het volgende moet %BOOLEANREQUIREMENT% zijn: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>Fout: variabele <highlight>%VARIABLENAME%</highlight> niet gevonden. Meld dit aan de servereigenaar.'
+      wrong-operator: '<error>Fout: variabele-operator <highlight>%OPERATOR%/highlight> is ongeldig. Meld dit aan de servereigenaar.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>Opdracht geaccepteerd
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Opdracht Voltooid
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Opdracht Mislukt
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: 1 minuut
+    minutes: '%MINUTES% minuten'
+    hour: 1 uur
+    hours: '%HOURS% uur'
+    day: 1 dag
+    days: '%DAYS% dagen'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>Opdracht Afbreken <dark_gray>- <dark_red>Weet je het zeker?
+    button:
+      cancelabort:
+        name: <!i><red>Klik om te annuleren
+        lore:
+        - '<!i><gray>Annuleert het afbreken van de opdracht '
+      confirmabort:
+        name: <!i><dark_red>Klik om opdracht af te breken
+        lore:
+        - '<!i><gray>Breekt de opdracht af '
+        - <!i><dark_red>Alle voortgang gaat verloren!
+  active-quest-info:
+    title: <main>Opdrachtinfo <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>Opdracht afbreken
+        lore:
+        - <!i><red>Klik om opdracht af te breken
+      back:
+        name: <!i><red>Terug naar vorige pagina
+  category-take:
+    title: <main>Nieuwe opdracht aannemen
+    button:
+      return:
+        name: <!i><red>Terug
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Vorige pagina
+      forward:
+        name: <!i><gray>Volgende pagina
+  main-base:
+    title: <main>Opdrachtmenu
+    button:
+      questpoints:
+        name: <!i><main>Opdrachtpunten
+        lore:
+        - '<!i><gray>Je opdrachtpunten: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>Actieve opdrachten
+        lore:
+        - <!i><gray>Bekijk je actieve opdrachten
+      tab2:
+        name: <!i><main>Een nieuwe opdracht aannemen
+        lore:
+        - <!i><gray>Bekijk beschikbare opdrachten
+  main-active:
+    title: <main>Opdrachtmenu <gray>- <highlight>Actieve opdrachten
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Vorige pagina
+      forward:
+        name: <!i><gray>Volgende pagina
+  main-take:
+    title: <main>Opdrachtmenu <gray>- <highlight>Een nieuwe opdracht aannemen
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>Klik om beschikbare
+        - <!i><gray>opdrachten in categorie te bekijken
+      back:
+        name: <!i><gray>Vorige pagina
+      forward:
+        name: <!i><gray>Volgende pagina
+  npc-available-quests:
+    title: <!i><main>Beschikbare opdrachten
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Vorige pagina
+      forward:
+        name: <!i><gray>Volgende pagina
+  quest-preview:
+    title: <main>Opdracht voorbeeld
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>Opdracht accepteren
+      decline:
+        name: <!i><red>Opdracht weigeren

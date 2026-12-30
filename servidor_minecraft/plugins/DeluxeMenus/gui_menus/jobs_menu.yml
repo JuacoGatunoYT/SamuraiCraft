@@ -1,0 +1,383 @@
+menu_title: '&0&lᴍᴇɴú ᴅᴇ ᴛʀᴀʙᴀᴊᴏꜱ'
+open_command:
+  - job
+  - jobs
+  - jobsmenu
+  - jobs browse
+  - jobs
+  - jobs help
+  - jobs:help
+  - jobs:jobs
+  - jobs:join
+open_commands:
+  - '[sound] UI_BUTTON_CLICK'
+
+size: 56
+
+#################################################################################################
+#                                         Jobs Menu Items                                       #
+#################################################################################################
+items:
+  'miner':  # Miner Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0ZDY2ZTJhOWFhZDViMjM4OGUxODM5OGUxZDQ4MjYwOWI4MGRkNDUzZTIyNmFmYjJlNTkxOWQ5M2VjNmY2YSJ9fX0=
+    slot: 12
+    display_name: '&#fc6012&lᴍɪɴᴇʀᴏ'
+    lore:
+      - '&#fc6012ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴇxᴛʀᴀʏᴇɴᴅᴏ ᴍɪɴᴇʀᴀʟᴇꜱ.'
+      - '&7'
+      - '&#fc6012ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#fc6012%jobsr_totalplayers_miner%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#fc6012%jobsr_user_jlevel_miner% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#fc60121'
+      - '&f'
+      - '&#fc6012¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fʀᴏᴍᴘᴇ ᴘɪᴇᴅʀᴀ, ᴘɪᴢᴀʀʀᴀ ᴘʀᴏꜰᴜɴᴅᴀ ʏ ᴍɪɴᴇʀᴀʟᴇꜱ.'
+      - '&f'
+      - '&#fc6012ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave miner'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join miner'
+      - '[close]'
+
+  'builder':   # Builder Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTYwMjAyMjMyYWY1Zjg1MDI4MzY5NmUwMWJlOWQwMjU5MjdjZTk4MTMxYTA0Zjg3OWJhMGQ5NWQwYTJmNDMxNyJ9fX0=
+    slot: 13
+    display_name: '&#03fca5&lᴄᴏɴꜱᴛʀᴜᴄᴛᴏʀ'
+    lore:
+      - '&#03fca5ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴄᴏʟᴏᴄᴀɴᴅᴏ ʙʟᴏǫᴜᴇꜱ.'
+      - '&7'
+      - '&#03fca5ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#03fca5%jobsr_totalplayers_builder%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#03fca5%jobsr_user_jlevel_builder% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#03fca51'
+      - '&f'
+      - '&#03fca5¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fᴄᴏʟᴏᴄᴀ ʏ ʀᴏᴍᴘᴇ ʙʟᴏǫᴜᴇꜱ ᴅᴇ ᴄᴏɴꜱᴛʀᴜᴄᴄɪóɴ.'
+      - '&f'
+      - '&#03fca5ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave builder'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join builder'
+      - '[close]'
+
+  'hunter': # Hunter Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjIzNWRhYzkzZjdhMzQ1N2YzZWE3MWRlZTE4Y2Q2NWJlMDUyM2VkOTIzYzE1Y2U1NzI1MjA2YWUzOWEyNTdkMiJ9fX0=
+    slot: 14
+    display_name: '&#ff5757&lᴄᴀᴢᴀᴅᴏʀ'
+    lore:
+      - '&#ff5757ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴄᴀᴢᴀɴᴅᴏ ᴀɴɪᴍᴀʟᴇꜱ ʏ ᴄʀɪᴀᴛᴜʀᴀꜱ.'
+      - '&7'
+      - '&#ff5757ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#ff5757%jobsr_totalplayers_hunter%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#ff5757%jobsr_user_jlevel_hunter% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#ff57571'
+      - '&f'
+      - '&#ff5757¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fᴄᴀᴢᴀ ᴀɴɪᴍᴀʟᴇꜱ ʏ ʀᴇᴄɪʙᴇ ʀᴇᴄᴏᴍᴘᴇɴꜱᴀꜱ.'
+      - '&f'
+      - '&#ff5757ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave hunter'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join hunter'
+      - '[close]'
+
+  'woodcutter':  # Woodcutter Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjExYTVlOWJkYTI0MmI3NWYzYzIwZDdlZDQzNGNiNzIxYWU0MTlmYWEwNjkxN2Q3ZjI5ZWZjMDA5YjgxOTE5MyJ9fX0=
+    slot: 20
+    display_name: '&#5aabf2&lʟᴇñᴀᴅᴏʀ'
+    lore:
+      - '&#5aabf2ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴛᴀʟᴀɴᴅᴏ áʀʙᴏʟᴇꜱ.'
+      - '&7'
+      - '&#5aabf2ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#5aabf2%jobsr_totalplayers_woodcutter%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#5aabf2%jobsr_user_jlevel_woodcutter% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#5aabf21'
+      - '&f'
+      - '&#5aabf2¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fʀᴏᴍᴘᴇ ᴛʀᴏɴᴄᴏꜱ ʏ ʜᴏᴊᴀꜱ ᴘᴀʀᴀ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ.'
+      - '&f'
+      - '&#5aabf2ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave woodcutter'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join woodcutter'
+      - '[close]'
+
+  'farmer':  # Farmer Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I0M2IyMzE4OWRjZjEzMjZkYTQyNTNkMWQ3NTgyZWY1YWQyOWY2YzI3YjE3MWZlYjE3ZTMxZDA4NGUzYTdkIn19fQ==
+    slot: 21
+    display_name: '&#17bd4f&lɢʀᴀɴᴊᴇʀᴏ'
+    lore:
+      - '&#17bd4fɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴄᴏɴ ʟᴀ ᴀɢʀɪᴄᴜʟᴛᴜʀᴀ.'
+      - '&7'
+      - '&#17bd4fᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#17bd4f%jobsr_totalplayers_farmer%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#17bd4f%jobsr_user_jlevel_farmer% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#17bd4f1'
+      - '&f'
+      - '&#17bd4f¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fᴘʟᴀɴᴛᴀ, ᴄᴏꜱᴇᴄʜᴀ, ᴄʀíᴀ ʏ ᴅᴏᴍᴇꜱᴛɪᴄᴀ.'
+      - '&f'
+      - '&#17bd4fᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave farmer'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join farmer'
+      - '[close]'
+
+  'explorer':  # Explorer Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTYzMzgzMjJkMjZjNmE3YzA4ZmI5ZmQyMjk1OWExMzY3MjhmYTJkNGRjY2QyMmIxNTYzZWIxYmJhYTFkNTQ3MSJ9fX0=
+    slot: 22
+    display_name: '&#8b3fba&lᴇxᴘʟᴏʀᴀᴅᴏʀ'
+    lore:
+      - '&#8b3fbaɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴇxᴘʟᴏʀᴀɴᴅᴏ ʏ ᴠɪᴀᴊᴀɴᴅᴏ.'
+      - '&7'
+      - '&#8b3fbaᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#8b3fba%jobsr_totalplayers_explorer%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#8b3fba%jobsr_user_jlevel_explorer% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#8b3fba1'
+      - '&f'
+      - '&#8b3fba¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fᴅᴇꜱᴄᴜʙʀᴇ ɴᴜᴇᴠᴀꜱ ʀᴇɢɪᴏɴᴇꜱ ʏ ᴢᴏɴᴀꜱ.'
+      - '&f'
+      - '&#8b3fbaᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave explorer'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join explorer'
+      - '[close]'
+
+  'fisherman':   # Fisherman Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmFjYWNlZjVmMDRiZWQ0MmU4YTgwOGNjZWMzOTg4OWU2NjZmYjEyOTllOTlhOWUwOTA2MGY4Y2YyOWU2YmFmNiJ9fX0=
+    slot: 23
+    display_name: '&#14f1ff&lᴘᴇꜱᴄᴀᴅᴏʀ'
+    lore:
+      - '&#14f1ffɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴘᴇꜱᴄᴀɴᴅᴏ.'
+      - '&7'
+      - '&#14f1ffᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#14f1ff%jobsr_totalplayers_fisherman%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#14f1ff%jobsr_user_jlevel_fisherman% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#14f1ff1'
+      - '&f'
+      - '&#14f1ff¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fʟᴀɴᴢᴀ ᴛᴜ ᴄᴀñᴀ ᴀʟ ᴀɢᴜᴀ.'
+      - '&f'
+      - '&#14f1ffᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave fisherman'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join fisherman'
+      - '[close]'
+
+  'digger': # Digger Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjkxMDlkMjIyOWUwNzNlNDYwZDMwZTUyNDY3MjhiOGQ4YWVjNDY0NTI3NTgxYzMzODUzOGI0MzYzZWFhNGZkYSJ9fX0=
+    slot: 24
+    display_name: '&#7aff88&lᴇxᴄᴀᴠᴀᴅᴏʀ'
+    lore:
+      - '&#7aff88ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴇxᴄᴀᴠᴀɴᴅᴏ ᴛᴇʀʀᴇɴᴏꜱ.'
+      - '&7'
+      - '&#7aff88ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#7aff88%jobsr_totalplayers_digger%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#7aff88%jobsr_user_jlevel_digger% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#7aff881'
+      - '&f'
+      - '&#7aff88¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fʀᴏᴍᴘᴇ ʙʟᴏǫᴜᴇꜱ ᴅᴇ ᴛɪᴇʀʀᴀ ʏ ꜱᴜᴇʟᴏ.'
+      - '&f'
+      - '&#7aff88ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave digger'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join digger'
+      - '[close]'
+
+  'weaponsmith': # Weaponsmith Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzViNTA5NTNkN2VmNmYyZDNkYTA3OGJhNGZlZTk0ZGMxMTczMzVlMzA5ZGVkY2JmMjFlM2Q3NDNjOWQ5ZDljNSJ9fX0=
+    slot: 30
+    display_name: '&#cacc50&lᴀʀᴍᴇʀᴏ'
+    lore:
+      - '&#cacc50ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ꜰᴏʀᴊᴀɴᴅᴏ ᴇǫᴜɪᴘᴀᴍɪᴇɴᴛᴏ.'
+      - '&7'
+      - '&#cacc50ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#cacc50%jobsr_totalplayers_weaponsmith%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#cacc50%jobsr_user_jlevel_weaponsmith% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#cacc501'
+      - '&f'
+      - '&#cacc50¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fꜰᴀʙʀɪᴄᴀ, ᴛᴀʟʟᴀ ʏ ʀᴇᴘᴀʀᴀ.'
+      - '&f'
+      - '&#cacc50ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave weaponsmith'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join weaponsmith'
+      - '[close]'
+
+  'brewer': # Brewer Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNWEwNzJmZmRmZWI5MTY3NGMzM2JjYzk1ODVmOWEzMzJiZmEzYWM1ODNkNzU0YTU4ODlmNzg1MTMxM2JjZCJ9fX0=
+    slot: 31
+    display_name: '&#ff6ece&lᴀʟǫᴜɪᴍɪꜱᴛᴀ'
+    lore:
+      - '&#ff6eceɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴘʀᴇᴘᴀʀᴀɴᴅᴏ ᴘᴏᴄɪᴏɴᴇꜱ.'
+      - '&7'
+      - '&#ff6eceᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#ff6ece%jobsr_totalplayers_brewer%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#ff6ece%jobsr_user_jlevel_brewer% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#ff6ece1'
+      - '&f'
+      - '&#ff6ece¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fᴍᴇᴢᴄʟᴀ ɪɴɢʀᴇᴅɪᴇɴᴛᴇꜱ ʏ ᴘʀᴇᴘᴀʀᴀ ᴘᴏᴄɪᴏɴᴇꜱ.'
+      - '&f'
+      - '&#ff6eceᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave brewer'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join brewer'
+      - '[close]'
+
+  'enchanter': # Enchanter Job & Its Details
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmFkNzA3NzIyNmU5ZTU5Y2U4NzJjZmUxODFlM2VjYzJmNGNlMWJmZDIwMmI2MTRkZDRjZDQ1NjBlODZhMjc1MyJ9fX0=
+    slot: 32
+    display_name: '&#428042&lᴇɴᴄᴀɴᴛᴀᴅᴏʀ'
+    lore:
+      - '&#428042ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ ᴇɴᴄᴀɴᴛᴀɴᴅᴏ ᴇǫᴜɪᴘᴀᴍɪᴇɴᴛᴏ.'
+      - '&7'
+      - '&#428042ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ: '
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴀᴅᴏʀᴇꜱ ᴛᴏᴛᴀʟᴇꜱ: &#428042%jobsr_totalplayers_enchanter%'
+      - '  &8&l➤ &fɴɪᴠᴇʟ: &#428042%jobsr_user_jlevel_enchanter% &7/ &8200'
+      - '  &8&l➤ &fᴍáx. ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ: &#4280421'
+      - '&f'
+      - '&#428042¿ᴄóᴍᴏ ɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ?'
+      - '&8&l | &fᴀᴘʟɪᴄᴀ ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ ᴀ ᴛᴜꜱ ᴏʙᴊᴇᴛᴏꜱ.'
+      - '&f'
+      - '&#428042ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ɪᴢǫᴜɪᴇʀᴅᴏ ᴘᴀʀᴀ ᴜɴɪʀᴛᴇ'
+      - '&8&l | &fᴄʟɪᴄ ᴅᴇʀᴇᴄʜᴏ ᴘᴀʀᴀ ꜱᴀʟɪʀ'
+    right_click_commands:
+      - '[player] jobs leave enchanter'
+      - '[close]'
+    left_click_commands:
+      - '[player] jobs join enchanter'
+      - '[close]'
+
+
+####################################################################################################
+#                                     Utility Buttons Section                                      #
+####################################################################################################
+  'playerprofile':   # Player Profile Item
+    material: head-%player_name%
+    slot: 45
+    display_name: '&#02f740ᴛᴜ ᴘᴇʀꜰɪʟ:'
+    lore:
+      - '&#02f740ᴅᴇꜱᴄʀɪᴘᴄɪóɴ:'
+      - '&8&l | &fᴅᴏᴍɪɴᴀ ᴅɪꜱᴛɪɴᴛᴀꜱ ᴘʀᴏꜰᴇꜱɪᴏɴᴇꜱ ᴘᴀʀᴀ '
+      - '&8&l | &fɢᴀɴᴀʀ ᴅɪɴᴇʀᴏ ʏ ᴄᴏɴꜱᴛʀᴜɪʀ ᴛᴜ ɪᴍᴘᴇʀɪᴏ.'
+      - '&7'
+      - '&#02f740ᴇᴍᴘʟᴇᴏ ᴀᴄᴛɪᴠᴏ:'
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴏꜱ ᴀᴄᴛɪᴠᴏꜱ: &#02f740%jobsr_user_joinedjobcount% &7/ &8%jobsr_maxjobs%'
+      - '  &8&l➤ &fᴛʀᴀʙᴀᴊᴏꜱ ᴀᴄᴛᴜᴀʟᴇꜱ: &9%jobsr_user_jobs%'
+      - '&7'
+      - '&#02f740ᴇꜱᴛᴀᴅíꜱᴛɪᴄᴀꜱ ᴅᴇ ɢᴀɴᴀɴᴄɪᴀꜱ:'
+      - '  &8&l➤ &fɴɪᴠᴇʟ ᴛᴏᴛᴀʟ: &#02f740%jobsr_user_totallevels%'
+      - '  &8&l➤ &fᴘᴜɴᴛᴏꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ: &#02f740%jobsr_user_points_fixed%'
+      - '  &8&l➤ &fᴘᴜɴᴛᴏꜱ ᴛᴏᴛᴀʟᴇꜱ ᴏʙᴛᴇɴɪᴅᴏꜱ: &#02f740%jobsr_user_total_points%'
+      - '&7'
+      - '&#02f740ᴘʀᴏɢʀᴇꜱᴏ ᴅᴇ ᴍɪꜱɪᴏɴᴇꜱ:'
+      - '  &8&l➤ &fᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ ᴘᴇɴᴅɪᴇɴᴛᴇꜱ: &#02f740%jobsr_user_dailyquests_pending%'
+      - '  &8&l➤ &fᴄᴏᴍᴘʟᴇᴛᴀᴅᴀꜱ ʜᴏʏ: &#02f740%jobsr_user_dailyquests_completed%'
+      - '  &8&l➤ &fᴍɪꜱɪᴏɴᴇꜱ ᴛᴏᴛᴀʟᴇꜱ ᴄᴏᴍᴘʟᴇᴛᴀᴅᴀꜱ: &#02f740%jobsr_user_doneq%'
+      - '&7'
+
+  'quests':
+    material: BOOK
+    glint: true
+    slot: 49
+    display_name: '&#ffdd00&lᴍɪꜱɪᴏɴᴇꜱ ᴅᴇ ᴛʀᴀʙᴀᴊᴏꜱ'
+    lore:
+      - '&#ffdd00ɪɴꜰᴏʀᴍᴀᴄɪóɴ:'
+      - '&8&l | &fᴄᴏᴍᴘʟᴇᴛᴀ ᴍɪꜱɪᴏɴᴇꜱ ᴅɪᴀʀɪᴀꜱ ᴅᴇ ᴛʀᴀʙᴀᴊᴏ '
+      - '&8&l | &fᴘᴀʀᴀ ᴏʙᴛᴇɴᴇʀ ʀᴇᴄᴏᴍᴘᴇɴꜱᴀꜱ.'
+      - '&7'
+      - '&#ffdd00ᴄóᴍᴏ ꜰᴜɴᴄɪᴏɴᴀ:'
+      - '&8&l | &fɢᴀɴᴀ ᴅɪɴᴇʀᴏ, ᴇxᴘᴇʀɪᴇɴᴄɪᴀ ʏ ᴘᴜɴᴛᴏꜱ'
+      - '&8&l | &fᴀʟ ᴄᴏᴍᴘʟᴇᴛᴀʀ ᴍɪꜱɪᴏɴᴇꜱ.'
+      - '&f'
+      - '&#ffdd00ɴᴏᴛᴀ:'
+      - '&8&l | &fʟᴀꜱ ᴍɪꜱɪᴏɴᴇꜱ ꜱᴇ ʀᴇɪɴɪᴄɪᴀɴ ᴀ ʟᴀꜱ 00:00.'
+      - '&f'
+      - '&#ffdd00ᴀᴄᴄɪᴏɴᴇꜱ ᴅɪꜱᴘᴏɴɪʙʟᴇꜱ'
+      - '&8&l | &fᴄʟɪᴄ ᴘᴀʀᴀ ᴠᴇʀ'
+    left_click_commands:
+      - '[player] jobs quests'
+    right_click_commands:
+      - '[player] jobs quests'
+
+  'close':
+    material: RED_DYE
+    slot: 53
+    display_name: '&c&lᴄᴇʀʀᴀʀ ᴍᴇɴú'
+    lore:
+      - '&7'
+      - '&8&l➤ &cᴄʟɪᴄ ᴘᴀʀᴀ ᴄᴇʀʀᴀʀ ᴇꜱᴛᴇ ᴍᴇɴú.'
+    left_click_commands:
+      - '[close]'
+    right_click_commands:
+      - '[close]'
+
+
+
+
+  'fillitem': # Fillers
+    material: black_STAINED_GLASS_PANE
+    display_name: '&f '
+    slots:
+      - 0-11
+      - 15-19
+      - 25-29
+      - 33-44
+      - 46-48
+      - 50-52

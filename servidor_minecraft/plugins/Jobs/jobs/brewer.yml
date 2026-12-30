@@ -1,0 +1,102 @@
+﻿Brewer:
+  fullname: Brewer
+  shortname: Brew
+  FullDescription:
+  - "Master the alchemical arts and earn wealth brewing magical potions."
+  - "Craft potent elixirs from mystical ingredients to level up and increase your income."
+  ChatColour: LIGHT_PURPLE
+  chat-display: full
+  max-level: 200
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Quests:
+    '1':
+      Name: Heavy drinker
+      Objectives:
+      - Brew;glowstone_dust;2
+      - Brew;redstone;2
+      - Brew;sugar;2
+      RewardCommands:
+      - eco give [playerName] 100
+      - msg [playerName] Completed quest!
+      RewardDesc:
+      - Brew some stuff and get money
+      - Get 100 for this!
+  Gui:
+    ItemStack: brewing_stand
+  Brew:
+    nether_wart:
+      income: 5.004
+      points: 5.004
+      experience: 5.004
+    redstone:
+      income: 5.004
+      points: 5.004
+      experience: 5.004
+    glowstone_dust:
+      income: 6.672
+      points: 6.672
+      experience: 6.672
+    fermented_spider_eye:
+      income: 10.008
+      points: 10.008
+      experience: 10.008
+    gunpowder:
+      income: 5.004
+      points: 5.004
+      experience: 5.004
+    dragon_breath:
+      income: 20.85
+      points: 20.85
+      experience: 20.85
+    sugar:
+      income: 5.838
+      points: 5.838
+      experience: 5.838
+    rabbit_foot:
+      income: 15.012
+      points: 15.012
+      experience: 15.012
+    glistering_melon_slice:
+      income: 8.34
+      points: 8.34
+      experience: 8.34
+    spider_eye:
+      income: 7.506
+      points: 7.506
+      experience: 7.506
+    pufferfish:
+      income: 11.676
+      points: 11.676
+      experience: 11.676
+    magma_cream:
+      income: 10.008
+      points: 10.008
+      experience: 10.008
+    golden_carrot:
+      income: 11.676
+      points: 11.676
+      experience: 11.676
+    blaze_powder:
+      income: 10.008
+      points: 10.008
+      experience: 10.008
+    ghast_tear:
+      income: 18.348
+      points: 18.348
+      experience: 18.348
+    turtle_helmet:
+      income: 10.008
+      points: 10.008
+      experience: 10.008
+    phantom_membrane:
+      income: 10.008
+      points: 10.008
+      experience: 10.008
+

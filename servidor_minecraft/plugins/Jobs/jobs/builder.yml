@@ -1,0 +1,710 @@
+﻿Builder:
+  fullname: Builder
+  shortname: B
+  FullDescription:
+  - "Earns money for building structures."
+  ChatColour: WHITE
+  chat-display: full
+  max-level: 200
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Quests:
+    '1':
+      Name: Architect
+      Objectives:
+      - Place;spruce_planks;50
+      - Place;birch_planks;50
+      - Place;wool;50
+      RewardCommands:
+      - eco give [playerName] 100
+      - msg [playerName] Completed quest!
+      RewardDesc:
+      - Place blocks and get money
+      - Get 100 for this!
+  Gui:
+    ItemStack: brick_stairs
+  Place:
+    stone:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.668
+    andesite:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.668
+    granite:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.668
+    diorite:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.668
+    cobblestone:
+      income: 0.5838
+      points: 0.5838
+      experience: 1.668
+    oak_planks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_planks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_planks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_planks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_planks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_planks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    wool:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    gold_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    iron_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    oak_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    spruce_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    birch_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    jungle_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    acacia_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    dark_oak_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    stone_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    sandstone_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    petrified_oak_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    cobblestone_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    brick_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    stone_brick_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    nether_brick_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    quartz_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    red_sandstone_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    purpur_slab:
+      income: 0.6672
+      points: 0.6672
+      experience: 1.668
+    bricks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    bookshelf:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    mossy_cobblestone:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    obsidian:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cobblestone_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    brick_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_prismarine_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    oak_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    prismarine_brick_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    prismarine_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    purpur_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    quartz_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    red_sandstone_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    sandstone_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    stone_brick_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    chest:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    diamond_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    crafting_table:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    furnace:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    ladder:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    ice:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    snow_block:
+      income: 0.834
+      points: 0.834
+      experience: 1.668
+    jukebox:
+      income: 0.834
+      points: 0.834
+      experience: 1.668
+    oak_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    oak_fence_gate:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_fence_gate:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_fence_gate:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_fence_gate:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_fence_gate:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_fence_gate:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    glowstone:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    white_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    orange_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    magenta_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    light_blue_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    yellow_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    lime_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    pink_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    gray_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    light_gray_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cyan_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    purple_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    blue_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    brown_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    green_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    red_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    black_stained_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    tinted_glass:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    iron_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    oak_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_trapdoor:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    stone_bricks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    mossy_stone_bricks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cracked_stone_bricks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    chiseled_stone_bricks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    iron_bars:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    white_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    orange_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    magenta_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    light_blue_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    yellow_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    lime_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    pink_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    gray_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    light_gray_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cyan_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    purple_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    blue_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    brown_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    green_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    red_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    black_stained_glass_pane:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    nether_bricks:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    nether_brick_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    nether_brick_stairs:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    enchanting_table:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    end_portal_frame:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    redstone_lamp:
+      income: 0.834
+      points: 0.834
+      experience: 1.668
+    ender_chest:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    emerald_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cobblestone_wall:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    mossy_cobblestone_wall:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    trapped_chest:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    redstone_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    hopper:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    quartz_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    smooth_quartz:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    quartz_pillar:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    chiseled_quartz_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    white_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    orange_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    magenta_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    light_blue_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    yellow_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    lime_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    pink_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    gray_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    light_gray_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cyan_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    purple_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    blue_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    brown_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    green_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    red_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    black_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    oak_leaves:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_leaves:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_leaves:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_leaves:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_leaves:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_leaves:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    prismarine:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.5846
+    prismarine_bricks:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.5846
+    dark_prismarine:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.5846
+    sea_lantern:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    hay_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    coal_block:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    packed_ice:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    red_sandstone:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    chiseled_red_sandstone:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    cut_red_sandstone:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+  Kill:
+    Player:
+      income: 6.255
+      points: 6.255
+      experience: 6.255
+

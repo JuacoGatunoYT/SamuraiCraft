@@ -1,0 +1,491 @@
+﻿Crafter:
+  fullname: Crafter
+  shortname: Cr
+  FullDescription:
+  - "Earns money from crafting items."
+  ChatColour: RED
+  chat-display: full
+  max-level: 200
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Quests:
+    '1':
+      Name: Master Crafter
+      Objectives:
+      - Craft;dispenser;10
+      - Craft;chest;10
+      - Craft;ladder;30
+      RewardCommands:
+      - eco give [playerName] 100
+      - msg [playerName] Completed quest!
+      RewardDesc:
+      - Craft and get money
+      - Get 100 for this!
+  Gui:
+    ItemStack: crafting_table
+  Craft:
+    stick:
+      income: 0.0834
+      points: 0.0834
+      experience: 0.0834
+    dispenser:
+      income: 3.336
+      points: 3.336
+      experience: 3.336
+    note_block:
+      income: 1.251
+      points: 1.251
+      experience: 2.502
+    powered_rail:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    detector_rail:
+      income: 4.17
+      points: 3.336
+      experience: 4.17
+    sticky_piston:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    tnt:
+      income: 3.336
+      points: 3.336
+      experience: 3.336
+    chest:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.0842
+    crafting_table:
+      income: 0.5838
+      points: 0.5838
+      experience: 0.834
+    furnace:
+      income: 0.834
+      points: 0.834
+      experience: 0.834
+    ladder:
+      income: 0.0834
+      points: 0.0834
+      experience: 0.0834
+    rail:
+      income: 0.9174
+      points: 0.834
+      experience: 0.9174
+    jukebox:
+      income: 8.34
+      points: 8.34
+      experience: 16.68
+    white_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    orange_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    magenta_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    light_blue_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    yellow_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    lime_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    pink_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    gray_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    light_gray_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    cyan_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    purple_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    blue_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    brown_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    green_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    red_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    black_stained_glass:
+      income: 0.2502
+      points: 0.2502
+      experience: 0.2502
+    cobblestone_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    acacia_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    birch_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    brick_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    dark_oak_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    dark_prismarine_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    jungle_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    nether_brick_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    oak_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    prismarine_brick_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    prismarine_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    purpur_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    quartz_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    red_sandstone_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    sandstone_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    spruce_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    stone_brick_stairs:
+      income: 2.085
+      points: 2.085
+      experience: 2.502
+    enchanting_table:
+      income: 25.02
+      points: 25.02
+      experience: 33.36
+    beacon:
+      income: 83.4
+      points: 83.4
+      experience: 250.2
+    anvil:
+      income: 16.68
+      points: 16.68
+      experience: 20.85
+    trapped_chest:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    stone_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    oak_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    spruce_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    birch_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    jungle_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    acacia_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    dark_oak_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    light_weighted_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    heavy_weighted_pressure_plate:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    daylight_detector:
+      income: 2.085
+      points: 2.085
+      experience: 2.085
+    hopper:
+      income: 5.838
+      points: 5.838
+      experience: 5.838
+    activator_rail:
+      income: 3.336
+      points: 3.336
+      experience: 3.336
+    dropper:
+      income: 1.668
+      points: 1.668
+      experience: 2.502
+    terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    white_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    orange_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    magenta_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    light_blue_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    yellow_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    lime_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    pink_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    gray_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    light_gray_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    cyan_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    purple_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    blue_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    brown_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    green_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    red_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    black_terracotta:
+      income: 1.251
+      points: 1.251
+      experience: 1.251
+    glass:
+      income: 0.1668
+      points: 0.1668
+      experience: 0.1668
+    slime_block:
+      income: 0.834
+      points: 0.834
+      experience: 0.834
+    prismarine:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    prismarine_bricks:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    dark_prismarine:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    sea_lantern:
+      income: 8.34
+      points: 8.34
+      experience: 8.34
+    oak_fence_gate:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    spruce_fence_gate:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    birch_fence_gate:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    jungle_fence_gate:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    acacia_fence_gate:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    dark_oak_fence_gate:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    oak_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    spruce_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    birch_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    jungle_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    acacia_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    dark_oak_fence:
+      income: 1.251
+      points: 1.251
+      experience: 1.668
+    oak_door:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    spruce_door:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    birch_door:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    jungle_door:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    acacia_door:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    dark_oak_door:
+      income: 0.417
+      points: 0.417
+      experience: 0.417
+    iron_door:
+      income: 6.672
+      points: 6.672
+      experience: 6.672
+    book:
+      income: 0.834
+      points: 0.834
+      experience: 0.834
+    compass:
+      income: 3.336
+      points: 3.336
+      experience: 5.838
+    clock:
+      income: 5.838
+      points: 5.838
+      experience: 5.838
+    cake:
+      income: 6.672
+      points: 6.672
+      experience: 8.34
+    bed:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    brewing_stand:
+      income: 2.3352
+      points: 2.3352
+      experience: 2.919
+    cauldron:
+      income: 5.838
+      points: 5.838
+      experience: 5.838
+  Smelt:
+    cooked_chicken:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+  Kill:
+    Player:
+      income: 6.255
+      points: 6.255
+      experience: 6.255
+

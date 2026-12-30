@@ -1,0 +1,312 @@
+---
+chat:
+  wrong-command-usage: <error>Wrong command usage!
+  missing-permission: '<error>No permission! Required permission node: <highlight>%PERMISSION%'
+  too-many-arguments: <error>Too many arguments!
+  quest-successfully-accepted: |2
+
+    <CENTER><main>[Quest Accepted]
+    <CENTER><highlight><BOLD>%QUESTNAME%
+    <EMPTY>
+  quest-description: '<main>Quest description: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Quest already accepted.
+  quest-failed: |2
+
+    <CENTER><negative>[Quest Failed]
+    <CENTER><highlight><BOLD>%QUESTNAME%
+    <EMPTY>
+  quest-aborted: ''
+  quest-completed-and-rewards-given: |2
+
+    <CENTER><positive>[Quest Completed]
+    <CENTER><highlight><BOLD>%QUESTNAME%
+    <EMPTY>
+  quest-completed-rewards-prefix: '    <highlight>Rewards:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>You do not fulfill all the requirements this quest needs! Requirement still needed:'
+  action-not-all-conditions-fulfilled: '<negative>You do not fulfill all the conditions this action needs! Conditions still needed:'
+  missing-quest-description: <unimportant>This quest has no quest description.
+  objectives-label-after-quest-accepting: '<highlight>Objectives:'
+  questpoints:
+    query: <main>You currently have <highlight>%QUESTPOINTS%</highlight> quest points.
+    none: <error>Seems like you don't have any quest points!
+    notify-when-changed:
+      set: '<main>Your quest points have been set to <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.'
+      add: '<highlight>+%QUESTPOINTSTOADD% <success>quest points!'
+      remove: '<highlight>-%QUESTPOINTSTOREMOVE% <negative>quest points!'
+  no-quests-accepted: <error>Seems like you don't have any active quests!
+  quest-does-not-exist: <error>Quest <highlight>%QUESTNAME%</highlight> does not exist!
+  quest-not-found-or-does-not-exist: <error>Quest <highlight>%QUESTNAME%</highlight> not found or not active!
+  active-quests-label: '<highlight>Active quests:'
+  take-disabled: <error>Accepting or previewing the quest <highlight>%QUESTNAME%</highlight> is disabled.
+  abort-disabled: <error>Aborting the quest <highlight>%QUESTNAME%</highlight> is disabled.
+  quest-not-active-error: '<error>Error: <highlight>%QUESTNAME%</highlight> is not an active Quest!'
+  force-add-active-quest-accepted: '<success>Successfully accepted the quest (Forced).'
+  add-active-quest-player-object-not-found: '<warn>Error: Player object not found. Please report this to the plugin developer.'
+  reached-max-accepts-limit: '<red>You have accepted this quest too many times already. You can only accept it <highlight>%MAXACCEPTS%</highlight> times, but you have already accepted it <highlight>%ACCEPTEDAMOUNT%</highlight> times.'
+  reached-max-fails-limit: '<red>You have failed this quest too many times already. You can only fail it <highlight>%MAXFAILS%</highlight> times, but you have already failed it <highlight>%FAILEDAMOUNT%</highlight> times.'
+  reached-max-completions-limit: '<red>You have completed this quest too many times already. You can only complete it <highlight>%MAXCOMPLETIONS%</highlight> times, but you have already completed it <highlight>%COMPLETEDAMOUNT%</highlight> times.'
+  reached-max-active-quests-per-player-limit: '<red>You can not accept more than <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> Quests.'
+  quest-on-cooldown:
+    minute: '<red>This quest is on a cooldown! You have to wait another <highlight>1 minute</highlight> until you can take it again.'
+    minutes: '<red>This quest is on a cooldown! You have to wait another <highlight>%MINUTES% minutes</highlight> until you can take it again.'
+    hour: '<red>This quest is on a cooldown! You have to wait another <highlight>1 hour</highlight> until you can take it again.'
+    hours: '<red>This quest is on a cooldown! You have to wait another <highlight>%HOURS% hours</highlight> until you can take it again.'
+    day: '<red>This quest is on a cooldown! You have to wait another <highlight>1 day</highlight> until you can take it again.'
+    days: '<red>This quest is on a cooldown! You have to wait another <highlight>%DAYS% days</highlight> until you can take it again.'
+  profiles:
+    list-current: '<highlight>Current profile: <main>%PROFILENAME% (%QUESTPOINTS% quest points)'
+    list-other-heading: '<highlight>Other profiles:'
+    list-other-none: '  <main>You have no more profiles.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% quest points)'
+    change-same-profile: '<error>You are already using that profile!'
+    change-profile-doesnt-exist: '<error>That profile does not exist.'
+    changed-successfully: '<success>You have successfully changed your profile from %OLDPROFILENAME% to <highlight>%NEWPROFILENAME%</highlight>!'
+    create-already-exists: '<error>A profile with the name <highlight>%NEWPROFILENAME%</highlight> already exists.'
+    create-invalid-characters: '<error>The profile name you provided contains invalid characters.'
+    created-successfully: '<success>You have successfully created the profile <highlight>%NEWPROFILENAME%</highlight>! To switch to it, use <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>'
+  conversations:
+    choose-answer-prefix: |-
+      <EMPTY>
+      <main>Choose your answer:</main>
+    choose-answer-answer-hover-text: '<highlight>Click to answer'
+    ended-previous-conversation: '<main>You have ended your previous conversation!'
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[HIDDEN]
+    description: '    <veryUnimportant>└─ <unimportant>Description: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Progress: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: |2
+
+      <CENTER><success>[Objective Completed]
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <!i><main>(%QUESTNAME%)
+      <EMPTY>
+    successfully-completed-rewards-prefix: '    <highlight>Rewards:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Break Blocks: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Breed Mobs: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Feed Mobs: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Pickup Items: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Consume Items: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Craft Items: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Deliver Items: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Deliver it to <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>The delivery NPC is currently not available!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Enchant Items with %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: 'Escort <main>%NPCNAME%</main> to <main>%DESTINATIONNPCNAME%'
+      fishItems:
+        base: 'Fish Items: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Kill mobs: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Complete Quest: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Place Blocks: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Reach Location: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: 'Talk to <main>%NAME%'
+        npc-not-available: '    <GRAY>The target NPC is currently not available!'
+      triggerCommand:
+        base: 'Goal: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Kill Elite Mob: <main>%ELITEMOBNAME%'
+        any: 'Kill any Elite Mob!'
+      runCommand:
+        base: 'Run command: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% Location: <main>%COORDINATES% <main>in world %WORLDNAME%'
+      jump:
+        base: 'Jump <main>%AMOUNTOFJUMPS%</main> times'
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: 'Sneak <main>%AMOUNTOFSNEAKS%</main> times'
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Smelt Items: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: 'Open buried treasures'
+      shearSheep:
+        base: 'Shear <main>%AMOUNTOFSHEEP%</main> sheep'
+      milkCow:
+        base: 'Milk <main>%AMOUNTOFCOWS%</main> cows'
+      townyReachResidentCount:
+        base: 'Reach resident amount: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Reach town amount with your nation: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: 'Reach job level <main>%AMOUNT%</main> with job <main>%JOB%'
+      SlimefunResearch:
+        base: 'Spend on research'
+      ProjectKorraUseAbility:
+        base: 'Use Ability: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Finish Objective: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: "<warn>Following needs to be %BOOLEANREQUIREMENT%: <highlight>%VARIABLESINGULAR%</highlight>."
+      variable-not-found: "<error>Error: variable <highlight>%VARIABLENAME%</highlight> not found. Report this to the Server owner."
+      wrong-operator: "<error>Error: variable operator <highlight>%OPERATOR%/highlight> is invalid. Report this to the Server owner."
+objective-tracking:
+  actionbar-progress-update:
+    default: "<positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)"
+    only-one-max-progress: "<positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)"
+  bossbar-progress-update:
+    default: "<positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)"
+    only-one-max-progress: "<positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)"
+titles:
+  quest-accepted:
+    title: <main>Quest accepted
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Quest Completed
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Quest Failed
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: '1 minute'
+    minutes: '%MINUTES% minutes'
+    hour: '1 hour'
+    hours: '%HOURS% hours'
+    day: '1 day'
+    days: '%DAYS% days'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: "<!i><red>Abort Quest <dark_gray>- <dark_red>Are you sure?"
+    button:
+      cancelabort:
+        name: "<!i><red>Click to cancel"
+        lore:
+          - "<!i><gray>Cancels the abortion of the quest "
+      confirmabort:
+        name: "<!i><dark_red>Click to abort quest"
+        lore:
+          - "<!i><gray>Aborts the quest "
+          - "<!i><dark_red>All progress will be lost!"
+  active-quest-info:
+    title: "<main>Questinfo <gray>- <green>%QUESTNAME%"
+    button:
+      infobook:
+        name: "<!i><green>%QUESTNAME%"
+        lore:
+          - "<!i><gray>%QUESTDESCRIPTION%"
+      abort:
+        name: "<!i><red>Abort quest"
+        lore:
+          - "<!i><red>Click to abort quest"
+      back:
+        name: "<!i><red>Back to previous page"
+  category-take:
+    title: "<main>Take new quest"
+    button:
+      return:
+        name: "<!i><red>Back"
+      quests:
+        name: "<!i><!i><green>%QUESTNAME%"
+        lore:
+          - "<!i><gray>%QUESTDESCRIPTION%"
+      back:
+        name: "<!i><gray>Previous page"
+      forward:
+        name: "<!i><gray>Next page"
+  main-base:
+    title: "<main>Questmenu"
+    button:
+      questpoints:
+        name: "<!i><main>Questpoints"
+        lore:
+          - "<!i><gray>Your questpoints: <yellow>%QUESTPOINTS%"
+      tab1:
+        name: "<!i><main>Active quests"
+        lore:
+          - "<!i><gray>See your active quests"
+      tab2:
+        name: "<!i><main>Take a new quest"
+        lore:
+          - "<!i><gray>See available quests"
+  main-active:
+    title: "<main>Questmenu <gray>- <highlight>Active quests"
+    button:
+      quests:
+        name: "<!i><green>%QUESTNAME%"
+        lore:
+          - "<!i><gray>%QUESTDESCRIPTION%"
+      back:
+        name: "<!i><gray>Previous page"
+      forward:
+        name: "<!i><gray>Next page"
+  main-take:
+    title: "<main>Questmenu <gray>- <highlight>Take a new quest"
+    button:
+      categories:
+        name: "<!i><yellow>%CATEGORYNAME%"
+        lore:
+          - "<!i><gray>Click to view available"
+          - "<!i><gray>quests in category"
+      back:
+        name: "<!i><gray>Previous page"
+      forward:
+        name: "<!i><gray>Next page"
+  npc-available-quests:
+    title: "<!i><main>Available quests"
+    button:
+      quest:
+        name: "<!i><green>%QUESTNAME%"
+        lore:
+          - "<!i><gray>%QUESTDESCRIPTION%"
+      back:
+        name: "<!i><gray>Previous page"
+      forward:
+        name: "<!i><gray>Next page"
+  quest-preview:
+    title: "<main>Quest preview"
+    button:
+      info:
+        name: "<!i><green>%QUESTNAME%"
+        lore:
+          - "<!i><gray>%QUESTDESCRIPTION%"
+      accept:
+        name: "<!i><green>Accept quest"
+      decline:
+        name: "<!i><red>Decline quest"
+
+
+
+

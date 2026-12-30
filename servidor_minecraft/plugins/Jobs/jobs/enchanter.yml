@@ -1,0 +1,386 @@
+﻿Enchanter:
+  fullname: Enchanter
+  shortname: E
+  FullDescription:
+  - "Earns money enchanting weapons."
+  ChatColour: DARK_BLUE
+  chat-display: full
+  max-level: 200
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Quests:
+    '1':
+      Name: Harry the wizard
+      Objectives:
+      - Enchant;wood_sword;1
+      - Enchant;diamond_sword;1
+      - Enchant;ARROW_DAMAGE;1
+      RewardCommands:
+      - eco give [playerName] 100
+      - msg [playerName] Completed quest!
+      RewardDesc:
+      - Be a wizard and get money
+      - Get 100 for this!
+  Gui:
+    ItemStack: enchanting_table
+  Enchant:
+    wood_sword:
+      income: 1.251
+      points: 1.251
+      experience: 2.502
+    leather_boots:
+      income: 0.834
+      points: 0.834
+      experience: 5.004
+    leather_chestplate:
+      income: 1.668
+      points: 1.668
+      experience: 5.004
+    leather_helmet:
+      income: 0.834
+      points: 0.834
+      experience: 5.004
+    leather_leggings:
+      income: 1.668
+      points: 1.668
+      experience: 5.004
+    iron_sword:
+      income: 2.502
+      points: 2.502
+      experience: 5.004
+    iron_boots:
+      income: 2.085
+      points: 2.085
+      experience: 7.506
+    iron_chestplate:
+      income: 3.753
+      points: 3.753
+      experience: 7.506
+    iron_helmet:
+      income: 2.085
+      points: 2.085
+      experience: 7.506
+    iron_leggings:
+      income: 3.753
+      points: 3.753
+      experience: 7.506
+    gold_sword:
+      income: 3.753
+      points: 3.753
+      experience: 12.51
+    gold_boots:
+      income: 2.085
+      points: 2.085
+      experience: 12.51
+    gold_chestplate:
+      income: 4.587
+      points: 4.587
+      experience: 12.51
+    gold_helmet:
+      income: 2.085
+      points: 2.085
+      experience: 12.51
+    gold_leggings:
+      income: 4.587
+      points: 4.587
+      experience: 12.51
+    diamond_sword:
+      income: 7.506
+      points: 7.506
+      experience: 25.02
+    diamond_spade:
+      income: 4.17
+      points: 4.17
+      experience: 25.02
+    diamond_pickaxe:
+      income: 8.34
+      points: 8.34
+      experience: 25.02
+    diamond_axe:
+      income: 8.34
+      points: 8.34
+      experience: 25.02
+    diamond_helmet:
+      income: 5.004
+      points: 5.004
+      experience: 25.02
+    diamond_chestplate:
+      income: 10.008
+      points: 10.008
+      experience: 41.7
+    diamond_leggings:
+      income: 10.008
+      points: 10.008
+      experience: 41.7
+    diamond_boots:
+      income: 5.004
+      points: 5.004
+      experience: 25.02
+    Efficiency-1:
+      income: 0.834
+      experience: 0.834
+    Efficiency-2:
+      income: 1.668
+      experience: 1.668
+    Efficiency-3:
+      income: 2.502
+      experience: 2.502
+    Efficiency-4:
+      income: 3.336
+      experience: 3.336
+    Unbreaking-1:
+      income: 0.834
+      experience: 0.834
+    Unbreaking-2:
+      income: 1.668
+      experience: 1.668
+    Unbreaking-3:
+      income: 2.502
+      experience: 2.502
+    SILK_TOUCH:
+      income: 5.004
+      experience: 5.004
+    LOOT_BONUS_BLOCKS-1:
+      income: 3.336
+      experience: 3.336
+    LOOT_BONUS_BLOCKS-2:
+      income: 4.17
+      experience: 4.17
+    LOOT_BONUS_BLOCKS-3:
+      income: 5.004
+      experience: 5.004
+    PROTECTION_ENVIRONMENTAL-1:
+      income: 0.834
+      experience: 1.668
+    PROTECTION_ENVIRONMENTAL-2:
+      income: 1.668
+      experience: 3.336
+    PROTECTION_ENVIRONMENTAL-3:
+      income: 1.668
+      experience: 4.17
+    PROTECTION_ENVIRONMENTAL-4:
+      income: 2.502
+      experience: 8.34
+    DEPTH_STRIDER:
+      income: 1.668
+      experience: 4.17
+    OXYGEN-1:
+      income: 1.668
+      experience: 2.502
+    OXYGEN-2:
+      income: 1.668
+      experience: 3.336
+    OXYGEN-3:
+      income: 1.668
+      experience: 4.17
+    PROTECTION_PROJECTILE-1:
+      income: 0.834
+      experience: 1.668
+    PROTECTION_PROJECTILE-2:
+      income: 1.668
+      experience: 2.502
+    PROTECTION_PROJECTILE-3:
+      income: 2.502
+      experience: 4.17
+    PROTECTION_PROJECTILE-4:
+      income: 4.17
+      experience: 8.34
+    PROTECTION_FIRE-1:
+      income: 0.834
+      experience: 1.668
+    PROTECTION_FIRE-2:
+      income: 1.668
+      experience: 2.502
+    PROTECTION_FIRE-3:
+      income: 2.502
+      experience: 4.17
+    PROTECTION_FIRE-4:
+      income: 4.17
+      experience: 8.34
+    PROTECTION_FALL-1:
+      income: 0.834
+      experience: 1.668
+    PROTECTION_FALL-2:
+      income: 1.668
+      experience: 2.502
+    PROTECTION_FALL-3:
+      income: 2.502
+      experience: 4.17
+    PROTECTION_FALL-4:
+      income: 4.17
+      experience: 8.34
+    THORNS-1:
+      income: 1.668
+      experience: 1.668
+    THORNS-2:
+      income: 2.502
+      experience: 2.502
+    KNOCKBACK-1:
+      income: 2.502
+      experience: 2.502
+    KNOCKBACK-2:
+      income: 5.004
+      experience: 5.004
+    DAMAGE_ALL-1:
+      income: 1.668
+      experience: 1.668
+    DAMAGE_ALL-2:
+      income: 2.502
+      experience: 2.502
+    DAMAGE_ALL-3:
+      income: 3.336
+      experience: 3.336
+    DAMAGE_ALL-4:
+      income: 4.17
+      experience: 4.17
+    DAMAGE_UNDEAD-1:
+      income: 2.502
+      experience: 2.502
+    DAMAGE_UNDEAD-2:
+      income: 3.336
+      experience: 3.336
+    DAMAGE_UNDEAD-3:
+      income: 4.17
+      experience: 4.17
+    DAMAGE_UNDEAD-4:
+      income: 5.004
+      experience: 5.004
+    DAMAGE_ARTHROPODS-1:
+      income: 2.502
+      experience: 2.502
+    DAMAGE_ARTHROPODS-2:
+      income: 3.336
+      experience: 3.336
+    DAMAGE_ARTHROPODS-3:
+      income: 4.17
+      experience: 4.17
+    DAMAGE_ARTHROPODS-4:
+      income: 5.004
+      experience: 5.004
+    SWEEPING_EDGE-1:
+      income: 3.336
+      experience: 3.336
+    SWEEPING_EDGE-2:
+      income: 4.17
+      experience: 4.17
+    SWEEPING_EDGE-3:
+      income: 5.004
+      experience: 5.004
+    FIRE_ASPECT-1:
+      income: 4.17
+      experience: 4.17
+    FIRE_ASPECT-2:
+      income: 5.004
+      experience: 5.004
+    LOOT_BONUS_MOBS-1:
+      income: 3.336
+      experience: 3.336
+    LOOT_BONUS_MOBS-2:
+      income: 4.17
+      experience: 4.17
+    LOOT_BONUS_MOBS-3:
+      income: 5.004
+      experience: 5.004
+    ARROW_DAMAGE-1:
+      income: 0.834
+      experience: 0.834
+    ARROW_DAMAGE-2:
+      income: 1.668
+      experience: 1.668
+    ARROW_DAMAGE-3:
+      income: 2.502
+      experience: 2.502
+    ARROW_DAMAGE-4:
+      income: 3.336
+      experience: 3.336
+    ARROW_FIRE:
+      income: 3.336
+      experience: 3.336
+    ARROW_INFINITE:
+      income: 5.004
+      experience: 5.004
+    ARROW_KNOCKBACK-1:
+      income: 3.336
+      experience: 3.336
+    ARROW_KNOCKBACK-2:
+      income: 5.004
+      experience: 5.004
+    LURE-1:
+      income: 3.336
+      experience: 3.336
+    LURE-2:
+      income: 4.17
+      experience: 4.17
+    LURE-3:
+      income: 5.004
+      experience: 5.004
+    LUCK-1:
+      income: 3.336
+      experience: 3.336
+    LUCK-2:
+      income: 4.17
+      experience: 4.17
+    LUCK-3:
+      income: 5.004
+      experience: 5.004
+    LOYALTY-1:
+      income: 1.668
+      experience: 1.668
+    LOYALTY-2:
+      income: 2.502
+      experience: 2.502
+    LOYALTY-3:
+      income: 3.336
+      experience: 3.336
+    CHANNELING:
+      income: 5.004
+      experience: 5.004
+    RIPTIDE-1:
+      income: 3.336
+      experience: 3.336
+    RIPTIDE-2:
+      income: 4.17
+      experience: 4.17
+    RIPTIDE-3:
+      income: 5.004
+      experience: 5.004
+    IMPALING-1:
+      income: 1.668
+      experience: 1.668
+    IMPALING-2:
+      income: 2.502
+      experience: 2.502
+    IMPALING-3:
+      income: 3.336
+      experience: 3.336
+    IMPALING-4:
+      income: 4.17
+      experience: 4.17
+    IMPALING-5:
+      income: 5.004
+      experience: 5.004
+    PIERCING-1:
+      income: 2.502
+      experience: 2.502
+    PIERCING-2:
+      income: 3.336
+      experience: 3.336
+    PIERCING-3:
+      income: 4.17
+      experience: 4.17
+    QUICK_CHARGE-1:
+      income: 3.336
+      experience: 3.336
+    QUICK_CHARGE-2:
+      income: 4.17
+      experience: 4.17
+    MULTISHOT:
+      income: 5.004
+      experience: 5.004
+

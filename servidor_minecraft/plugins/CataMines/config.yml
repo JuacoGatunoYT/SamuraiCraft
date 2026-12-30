@@ -1,0 +1,60 @@
+# CataMines settings. Wiki: https://catalysmrl.github.io/CataMines/
+
+# en, a file you added to lang/ (like de), or auto (each player's game language)
+language: en
+
+# Without FastAsyncWorldEdit: milliseconds per tick (of 50) resets may use. Lower = smoother, higher = faster.
+reset-ms-per-tick: 10
+
+# true: blocks players place in a mine give no rewards, rules or drops when broken. false: they count like mine blocks.
+track-placed-blocks: true
+
+# Tells the console and players with catamines.updates (operators) when a new version is out on Hangar or Modrinth.
+update-check: true
+
+# /cm worldguard <mine>: the WorldGuard region it creates, so players can mine there. Afterwards, change a
+# region with /rg flag like any other (its name is catamines_<mine>_<region>).
+worldguard:
+  priority: 10                     # higher than your spawn or world region
+  flags:                           # any WorldGuard flags, like in /rg flag
+    block-break: allow
+    # block-place: allow           # to let players place blocks in mines too
+
+# Defaults for every mine (settings, and rules like on-reset). A mine's own settings override them.
+mine-defaults:
+  settings:
+    reset-teleport: top            # top, location or none
+    reset-style: instant           # instant, rising, falling, from-north/east/south/west, outward, inward or random
+    reset-time: 3s                 # how long filling takes when it isn't instant
+    regenerate: none               # mined blocks: none (gone until the reset), instant, or a time like 5s
+    regenerate-block: roll         # what grows back: roll (a new pick from the step) or same
+    regenerate-placeholder: none   # a block like bedrock that stands in while a block grows back, or none
+    drops-to: ground               # ground or inventory
+    full-inventory: drop           # with drops-to: inventory: drop, owned (only they can pick it up) or stop
+    xp: vanilla                    # experience from mine blocks: vanilla, 5, a range like 2-6, or 0 for none
+    # Items from mine blocks are multiplied by this. Boosters: "cm var set global.booster 1 for 1h" doubles drops
+    # for everyone for an hour, "cm var set player.booster 0.5 for 30m Steve" gives Steve 50% more. 1 = no boosters.
+    drop-multiplier: "(1 + <var.global.booster>) * (1 + <var.player.booster>)"
+    warnings: false                # true or false: chat warnings before a timer reset
+    warning-times: [60s, 20s, 5s]
+    reset-message: false           # true or false: a message after each reset
+    countdown: none                # none, actionbar or bossbar
+    bossbar-color: green           # the boss bar: pink, blue, red, green, yellow, purple or white
+    bossbar-style: progress        # progress (solid), notched-6, notched-10, notched-12 or notched-20
+    # Who gets the warnings and reset message, and who sees the countdown: any targeter, like @playersInMine,
+    # @playersNearMine{d=10} (in the mine or 10 blocks around it), @world (the mine's world) or @server
+    messages-to: "@playersNearMine{d=5}"
+    countdown-to: "@playersNearMine{d=5}"
+    hit-display: text              # text, bossbar, actionbar or none: hits left on blocks with hits:
+    # hit-range: 16                # players this close to a hit block see its hits left too, not only the players hitting it
+    glow-range: 64                 # how close players must be to a glowing block to see its glow, in blocks
+    glow-limit: 500                # how many glowing blocks a player sees at most, the nearest ones (1 to 5000)
+    # Own texts instead of the language files (<mine>, <time>, <time-short>, <time-long>):
+    # warning-text: "<aqua><mine> <gray>resets in <green><time>"
+    # reset-text: "<aqua><mine> <gray>has been reset!"
+    # countdown-text: "<green><time>"
+    # hit-text: "<bar> <gray><hp>/<max-hp>"
+  # Extra drops for every block of every mine, on top of the blocks' own drops. Tables come from drop-tables.yml.
+  # drops:
+  #   - table: keys
+  #   - { item: "@vote_key", chance: 0.5, owner: 30s }

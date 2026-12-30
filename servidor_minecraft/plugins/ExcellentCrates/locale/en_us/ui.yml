@@ -1,0 +1,104 @@
+extension:
+  packetevents:
+    dialog:
+      hologram_settings:
+        title: <gold><u>Hologram Settings</u></gold>
+        body:
+        - Adjust the hologram settings as needed.
+        input:
+          billboard: Billboard
+          shadow: Shadow
+          see_through: See Through
+          scale: Scale
+          line_width: Line Width
+          text_opacity: Text Opacity
+          background_color: Background Color (R, G, B, A)
+effect:
+  extension:
+    button:
+      name: <c:#F5CF27><b>Block Effects</b></c>
+      lore:
+      - '<gray><dark_gray>» </dark_gray>State: <white>%state%</white></gray>'
+      - ''
+      - <gray>Configure visual <orange>particle effects</orange> emitted</gray>
+      - <gray>by this crate's blocks in the world.</gray>
+      - ''
+      - <gradient:#FF4500:#FF8C00>→ <u>Click to navigate</u></gradient>
+  effect:
+    component:
+      editor:
+        ui:
+          inventory:
+            component:
+              title: Crate Editor • Block Effects
+  inventory:
+    editor:
+      button:
+        state:
+          name: <c:#F5CF27><b>State</b></c>
+          lore:
+          - '<gray><dark_gray>» </dark_gray>Current: <white>%state%</white></gray>'
+          - ''
+          - <gray>Toggles the block effects feature.</gray>
+          - ''
+          - <c:#F5CF27>→ <u>Click to toggle</u></c>
+        model_set:
+          name: <c:#F5CF27><b>Effect Model</b></c>
+          lore:
+          - '<gray><dark_gray>» </dark_gray>Current: <white>%name%</white></gray>'
+          - ''
+          - <gray>Determines the visual appearance</gray>
+          - <gray>and particle styling of the effect.</gray>
+          - ''
+          - <c:#F5CF27>→ <u>Click to change</u></c>
+        model_unset:
+          name: <c:#F5CF27><b>Effect Model</b></c>
+          lore:
+          - <red>No model selected or the</red>
+          - <red>selected model is invalid.</red>
+          - ''
+          - <c:#F5CF27>→ <u>Click to change</u></c>
+        settings:
+          name: <c:#F5CF27><b>Model Settings</b></c>
+          lore:
+          - <gray>Opens the model settings for this effect.</gray>
+          - ''
+          - <c:#F5CF27>→ <u>Click to open</u></c>
+  dialog:
+    model:
+      select:
+        title: <gold><u>Select Effect Model</u></gold>
+        body:
+        - Select the desired <gold>effect model</gold>.
+        - ''
+        - The selected model defines the overall visual style, motion, and particle composition.
+        button:
+          model:
+            unselected:
+              label: '%name%'
+              tooltip: Click to select.
+            selected:
+              label: <green><u>%name%</u></green>
+              tooltip: This effect profile is currently selected.
+      editor:
+        title: <gold><u>Effect Model Settings</u></gold>
+        body_main:
+        - Edit the settings for the selected <gold>effect model</gold>.
+        - ''
+        - For <gold>Particle fields</gold>, you need a valid particle NBT string, which you can generate using online tools.
+        - 'A few examples: <green><u><hover:show_text:"Click to navigate"><click:open_url:"https://www.mc-craft.com/blog/en/particle-generator">MC-Craft.com</click></hover></u></green>, <green><u><hover:show_text:"Click to navigate"><click:open_url:"https://mccommand.net/particle">MCCommand.net</click></hover></u></green>'
+        body_error:
+        - <red>%error%</red>
+        input:
+          base_particle: <sprite:"particles":"flame"> Base Particle
+    spawn:
+      options:
+        title: <gold><u>Spawn Options</u></gold>
+        body:
+        - Configure the particle spawn options for the selected <gold>effect model</gold>.
+        input:
+          count: Count
+          spread_x: Spread X
+          spread_y: Spread Y
+          spread_z: Spread Z
+          speed: Speed

@@ -1,0 +1,8 @@
+base:
+  name: <gold>Legendary</gold>
+  weight: 4.0
+  color:
+    red: 255
+    green: 165
+    blue: 0
+    alpha: 255

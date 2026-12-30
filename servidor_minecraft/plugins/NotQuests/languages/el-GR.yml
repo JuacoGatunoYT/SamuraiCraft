@@ -1,0 +1,310 @@
+---
+chat:
+  wrong-command-usage: <error>Λανθασμένη χρήση εντολών!
+  missing-permission: '<error>Ανεπαρκής άδεια! Απαιτούμενο node άδειας:  <highlight>%PERMISSION%'
+  too-many-arguments: <error>Υπερβολικές μεταβλητές!
+  quest-successfully-accepted: '<success>Αναλάβατε επιτυχώς την αποστολή <highlight>%QUESTNAME%<success>.
+
+    '
+  quest-description: '<main>Περιγραφή αποστολής: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Έχετε ήδη αναλάβει αυτή την αποστολή.
+  quest-failed: '<error><bold>Aποτύχατε <warn>στην αποστολή <highlight>%QUESTNAME%<warn>!
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '<CENTER><success>[Η αποστολή ολοκληρώθηκε]
+
+    <CENTER><highlight><bold>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>Ανταμοιβές:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>Δεν πληροίς όλες τις απαιτήσεις που χρειάζεται αυτή η αποστολή! Απαίτηση που λείπει ακόμη:'
+  action-not-all-conditions-fulfilled: '<negative>Δεν πληρείτε όλες τις προϋποθέσεις που χρειάζεται αυτή η ενέργεια! Απαιτούνται ακόμα προϋποθέσεις:'
+  missing-quest-description: <warn>Αυτή η αποστολή δεν έχει περιγραφή.
+  objectives-label-after-quest-accepting: '<main>Στόχοι:'
+  questpoints:
+    query: <warn>Αυτήν τη στιγμή έχετε <highlight>%QUESTPOINTS% <warn>πόντους αποστολής.
+    none: <error>Δεν έχετε πόντους αναζήτησης!
+    notify-when-changed:
+      set: <main>Οι πόντοι αποστολής σου ορίστηκαν σε <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>πόντοι αποστολής!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>πόντοι αποστολής!
+  no-quests-accepted: <error>Δεν έχετε ενεργές αποστολές!
+  quest-does-not-exist: <error>Η αποστολή <highlight>%QUESTNAME% <error>δεν υπάρχει!
+  quest-not-found-or-does-not-exist: <error>Η αποστολή <highlight>%QUESTNAME% <error>δεν βρέθηκε ή δεν είναι ενεργή!
+  active-quests-label: '<warn>Ενεργές αποστολές:'
+  take-disabled: <error>Η αποδοχή ή η προεπισκόπηση της αποστολής <highlight>%QUESTNAME%</highlight> είναι απενεργοποιημένη.
+  abort-disabled: <error>Η ακύρωση της αποστολής <highlight>%QUESTNAME%</highlight> είναι απενεργοποιημένη.
+  quest-not-active-error: '<error>Σφάλμα: Η <highlight>%QUESTNAME% <error>δεν είναι ενεργή αποστολή!'
+  force-add-active-quest-accepted: <success>Η αποστολή έγινε αποδεκτή με επιτυχία (Εξαναγκασμένη).
+  add-active-quest-player-object-not-found: '<warn>Σφάλμα: Το αντικείμενο του παίκτη δε βρέθηκε. Αναφέρετέ το στον προγραμματιστή του πρόσθετου.'
+  reached-max-accepts-limit: <red>Έχεις ήδη αποδεχτεί αυτή την αποστολή πάρα πολλές φορές. Μπορείς να την αποδεχτείς μόνο <highlight>%MAXACCEPTS%</highlight> φορές, αλλά την έχεις ήδη αποδεχτεί <highlight>%ACCEPTEDAMOUNT%</highlight> φορές.
+  reached-max-fails-limit: <red>Έχεις ήδη αποτύχει σε αυτή την αποστολή πάρα πολλές φορές. Μπορείς να αποτύχεις μόνο <highlight>%MAXFAILS%</highlight> φορές, αλλά έχεις ήδη αποτύχει <highlight>%FAILEDAMOUNT%</highlight> φορές.
+  reached-max-completions-limit: <red>Έχεις ήδη ολοκληρώσει αυτή την αποστολή πάρα πολλές φορές. Μπορείς να την ολοκληρώσεις μόνο <highlight>%MAXCOMPLETIONS%</highlight> φορές, αλλά την έχεις ήδη ολοκληρώσει <highlight>%COMPLETEDAMOUNT%</highlight> φορές.
+  reached-max-active-quests-per-player-limit: <red>Δεν μπορείς να αποδεχτείς περισσότερες από <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> αποστολές.
+  quest-on-cooldown:
+    minute: <red>Αυτή η αποστολή είναι σε αναμονή! Πρέπει να περιμένεις άλλο <highlight>1 λεπτό</highlight> μέχρι να μπορέσεις να την πάρεις ξανά.
+    minutes: <red>Αυτή η αποστολή είναι σε αναμονή! Πρέπει να περιμένεις άλλα <highlight>%MINUTES% λεπτά</highlight> μέχρι να μπορέσεις να την πάρεις ξανά.
+    hour: <red>Αυτή η αποστολή είναι σε αναμονή! Πρέπει να περιμένεις άλλη <highlight>1 ώρα</highlight> μέχρι να μπορέσεις να την πάρεις ξανά.
+    hours: <red>Αυτή η αποστολή είναι σε αναμονή! Πρέπει να περιμένεις άλλες <highlight>%HOURS% ώρες</highlight> μέχρι να μπορέσεις να την πάρεις ξανά.
+    day: <red>Αυτή η αποστολή είναι σε αναμονή! Πρέπει να περιμένεις άλλη <highlight>1 ημέρα</highlight> μέχρι να μπορέσεις να την πάρεις ξανά.
+    days: <red>Αυτή η αποστολή είναι σε αναμονή! Πρέπει να περιμένεις άλλες <highlight>%DAYS% ημέρες</highlight> μέχρι να μπορέσεις να την πάρεις ξανά.
+  profiles:
+    list-current: '<highlight>Τρέχον προφίλ: <main>%PROFILENAME% (%QUESTPOINTS% πόντοι αποστολής)'
+    list-other-heading: '<highlight>Άλλα προφίλ:'
+    list-other-none: '  <main>Δεν έχετε άλλα προφίλ.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% πόντοι αποστολής)'
+    change-same-profile: <error>Χρησιμοποιείς ήδη αυτό το προφίλ!
+    change-profile-doesnt-exist: <error>Αυτό το προφίλ δεν υπάρχει.
+    changed-successfully: <success>Έχετε αλλάξει με επιτυχία το προφίλ σας από %OLDPROFILENAME% σε <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>Υπάρχει ήδη ένα προφίλ με το όνομα <highlight>%NEWPROFILENAME%</highlight>.
+    create-invalid-characters: <error>Το όνομα προφίλ που δώσατε περιέχει μη έγκυρους χαρακτήρες.
+    created-successfully: <success>Δημιούργησες με επιτυχία το προφίλ <highlight>%NEWPROFILENAME%</highlight>! Για να μεταβείς σε αυτό, χρησιμοποίησε <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>Επιλέξτε την απάντησή σας:</main>'
+    choose-answer-answer-hover-text: <highlight>Κάντε κλικ για να απαντήσετε
+    ended-previous-conversation: <main>Έχετε τερματίσει την προηγούμενη συνομιλία σας!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <warn>%OBJECTIVEID%. <unimportant><bold>[HIDDEN]
+    description: '    <veryUnimportant>└─ <unimportant>Περιγραφή: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Πρόοδος: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>Ανταμοιβές:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Σπάσε μπλοκ: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Αναπαραγωγή πλασμάτων: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Τάισμα πλασμάτων: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Μάζεψε αντικείμενα: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Κατανάλωσε αντικείμενα: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Κατασκεύασε αντικείμενα: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Παράδωσε αντικείμενα: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Παράδωσέ το στον <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>Ο NPC παράδοσης δεν είναι διαθέσιμος αυτή τη στιγμή!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Μαγέψε αντικείμενα με %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: Συνόδευσε τον <main>%NPCNAME%</main> στον <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'Ψάρεψε αντικείμενα: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Σκότωσε πλάσματα: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Ολοκλήρωσε την αποστολή: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Τοποθέτησε μπλοκ: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Φτάσε στην τοποθεσία: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: Μίλησε με τον <main>%NAME%
+        npc-not-available: '    <GRAY>Ο NPC-στόχος δεν είναι διαθέσιμος αυτή τη στιγμή!'
+      triggerCommand:
+        base: 'Στόχος: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Σκότωσε Elite πλάσμα: <main>%ELITEMOBNAME%'
+        any: Σκότωσε οποιοδήποτε Elite πλάσμα!
+      runCommand:
+        base: 'Εκτέλεσε εντολή: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% Τοποθεσία: <main>%COORDINATES% <main>στον κόσμο %WORLDNAME%'
+      jump:
+        base: Πήδα <main>%AMOUNTOFJUMPS%</main> φορές
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: Σύρσου <main>%AMOUNTOFSNEAKS%</main> φορές
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Λιώσε αντικείμενα: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: Άνοιξε θαμμένους θησαυρούς
+      shearSheep:
+        base: Κούρεψε <main>%AMOUNTOFSHEEP%</main> πρόβατα
+      milkCow:
+        base: 'Άρμεξε <main>%AMOUNTOFCOWS%</main> αγελάδες'
+      townyReachResidentCount:
+        base: 'Φτάσε αριθμό κατοίκων: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Φτάσε αριθμό πόλεων με το έθνος σου: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: Φτάσε επίπεδο επαγγέλματος <main>%AMOUNT%</main> με το επάγγελμα <main>%JOB%
+      SlimefunResearch:
+        base: Ξόδεψε σε έρευνα
+      ProjectKorraUseAbility:
+        base: 'Χρησιμοποίησε ικανότητα: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Ολοκλήρωσε τον στόχο: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>Το ακόλουθο πρέπει να είναι %BOOLEANREQUIREMENT%: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>Σφάλμα: η μεταβλητή <highlight>%VARIABLENAME%</highlight> δεν βρέθηκε. Ανάφερέ το στον ιδιοκτήτη του διακομιστή.'
+      wrong-operator: '<error>Σφάλμα: ο τελεστής μεταβλητής <highlight>%OPERATOR%/highlight> δεν είναι έγκυρος. Ανάφερέ το στον ιδιοκτήτη του διακομιστή.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>Αναλάβατε την αποστολή
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Η αποστολή ολοκληρώθηκε
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Η αποστολή απέτυχε
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: 1 λεπτό
+    minutes: '%MINUTES% λεπτά'
+    hour: 1 ώρα
+    hours: '%HOURS% ώρες'
+    day: 1 ημέρα
+    days: '%DAYS% ημέρες'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>Ακύρωση αποστολής <dark_gray>- <dark_red>Είσαι σίγουρος;
+    button:
+      cancelabort:
+        name: <!i><red>Κάνε κλικ για ακύρωση
+        lore:
+        - '<!i><gray>Ακυρώνει τη ματαίωση της αποστολής '
+      confirmabort:
+        name: <!i><dark_red>Κάνε κλικ για ματαίωση αποστολής
+        lore:
+        - '<!i><gray>Ματαιώνει την αποστολή '
+        - <!i><dark_red>Όλη η πρόοδος θα χαθεί!
+  active-quest-info:
+    title: <main>Πληροφορίες αποστολής <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>Ματαίωση αποστολής
+        lore:
+        - <!i><red>Κάνε κλικ για ματαίωση αποστολής
+      back:
+        name: <!i><red>Πίσω στην προηγούμενη σελίδα
+  category-take:
+    title: <main>Πάρε νέα αποστολή
+    button:
+      return:
+        name: <!i><red>Πίσω
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Προηγούμενη σελίδα
+      forward:
+        name: <!i><gray>Επόμενη σελίδα
+  main-base:
+    title: <main>Μενού αποστολών
+    button:
+      questpoints:
+        name: <!i><main>Πόντοι αποστολής
+        lore:
+        - '<!i><gray>Οι πόντοι αποστολής σου: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>Ενεργές αποστολές
+        lore:
+        - <!i><gray>Δες τις ενεργές αποστολές σου
+      tab2:
+        name: <!i><main>Πάρε νέα αποστολή
+        lore:
+        - <!i><gray>Δες τις διαθέσιμες αποστολές
+  main-active:
+    title: <main>Μενού αποστολών <gray>- <highlight>Ενεργές αποστολές
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Προηγούμενη σελίδα
+      forward:
+        name: <!i><gray>Επόμενη σελίδα
+  main-take:
+    title: <main>Μενού αποστολών <gray>- <highlight>Πάρε νέα αποστολή
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>Κάνε κλικ για να δεις τις διαθέσιμες
+        - <!i><gray>αποστολές στην κατηγορία
+      back:
+        name: <!i><gray>Προηγούμενη σελίδα
+      forward:
+        name: <!i><gray>Επόμενη σελίδα
+  npc-available-quests:
+    title: <!i><main>Διαθέσιμες αποστολές
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Προηγούμενη σελίδα
+      forward:
+        name: <!i><gray>Επόμενη σελίδα
+  quest-preview:
+    title: <main>Προεπισκόπηση αποστολής
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>Αποδοχή αποστολής
+      decline:
+        name: <!i><red>Απόρριψη αποστολής

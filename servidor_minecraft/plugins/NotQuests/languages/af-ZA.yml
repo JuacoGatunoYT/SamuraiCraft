@@ -1,0 +1,324 @@
+---
+chat:
+  wrong-command-usage: <error>Verkeerde bevelgebruik!
+  missing-permission: '<error>Geen toestemming nie! Vereiste toestemming: <highlight>%PERMISSION%'
+  too-many-arguments: <error>Te veel argumente!
+  quest-successfully-accepted: '
+
+    <CENTER><main>[Soektog aanvaar]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-description: '<main>Soektogbeskrywing: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Soektog reeds aanvaar.
+  quest-failed: '
+
+    <CENTER><negative>[Soektog misluk]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '
+
+    <CENTER><positive>[Soektog voltooi]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>Belonings:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>Jy voldoen nie aan al die vereistes wat hierdie soektog benodig nie! Vereiste steeds nodig:'
+  action-not-all-conditions-fulfilled: '<negative>Jy voldoen nie aan al die voorwaardes wat hierdie aksie benodig nie! Voorwaardes steeds nodig:'
+  missing-quest-description: <unimportant>Hierdie soektog het geen soektogbeskrywing nie.
+  objectives-label-after-quest-accepting: '<highlight>Doelwitte:'
+  questpoints:
+    query: <main>Jy het tans <highlight>%QUESTPOINTS%</highlight> soektogpunte.
+    none: <error>Dit lyk asof jy geen soektogpunte het nie!
+    notify-when-changed:
+      set: <main>Jou soektogpunte is gestel op <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>soektogpunte!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>soektogpunte!
+  no-quests-accepted: <error>Dit lyk asof jy geen aktiewe soektogte het nie!
+  quest-does-not-exist: <error>Soektog <highlight>%QUESTNAME%</highlight> bestaan nie!
+  quest-not-found-or-does-not-exist: <error>Soektog <highlight>%QUESTNAME%</highlight> nie gevind of nie aktief nie!
+  active-quests-label: '<highlight>Aktiewe soektogte:'
+  take-disabled: <error>Om die soektog <highlight>%QUESTNAME%</highlight> te aanvaar of voor te skou is gedeaktiveer.
+  abort-disabled: <error>Om die soektog <highlight>%QUESTNAME%</highlight> te staak is gedeaktiveer.
+  quest-not-active-error: '<error>Fout: <highlight>%QUESTNAME%</highlight> is nie ''n aktiewe soektog nie!'
+  force-add-active-quest-accepted: <success>Soektog suksesvol aanvaar (Geforseer).
+  add-active-quest-player-object-not-found: '<warn>Fout: Spelerobjek nie gevind nie. Rapporteer dit asseblief aan die inpropontwikkelaar.'
+  reached-max-accepts-limit: <red>Jy het hierdie soektog reeds te veel kere aanvaar. Jy kan dit net <highlight>%MAXACCEPTS%</highlight> kere aanvaar, maar jy het dit reeds <highlight>%ACCEPTEDAMOUNT%</highlight> kere aanvaar.
+  reached-max-fails-limit: <red>Jy het reeds te veel kere by hierdie soektog misluk. Jy kan net <highlight>%MAXFAILS%</highlight> kere daarby misluk, maar jy het reeds <highlight>%FAILEDAMOUNT%</highlight> kere daarby misluk.
+  reached-max-completions-limit: <red>Jy het hierdie soektog reeds te veel kere voltooi. Jy kan dit net <highlight>%MAXCOMPLETIONS%</highlight> kere voltooi, maar jy het dit reeds <highlight>%COMPLETEDAMOUNT%</highlight> kere voltooi.
+  reached-max-active-quests-per-player-limit: <red>Jy kan nie meer as <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> soektogte aanvaar nie.
+  quest-on-cooldown:
+    minute: <red>Hierdie soektog is op 'n afkoeltyd! Jy moet nog <highlight>1 minuut</highlight> wag voordat jy dit weer kan neem.
+    minutes: <red>Hierdie soektog is op 'n afkoeltyd! Jy moet nog <highlight>%MINUTES% minute</highlight> wag voordat jy dit weer kan neem.
+    hour: <red>Hierdie soektog is op 'n afkoeltyd! Jy moet nog <highlight>1 uur</highlight> wag voordat jy dit weer kan neem.
+    hours: <red>Hierdie soektog is op 'n afkoeltyd! Jy moet nog <highlight>%HOURS% ure</highlight> wag voordat jy dit weer kan neem.
+    day: <red>Hierdie soektog is op 'n afkoeltyd! Jy moet nog <highlight>1 dag</highlight> wag voordat jy dit weer kan neem.
+    days: <red>Hierdie soektog is op 'n afkoeltyd! Jy moet nog <highlight>%DAYS% dae</highlight> wag voordat jy dit weer kan neem.
+  profiles:
+    list-current: '<highlight>Huidige profiel: <main>%PROFILENAME% (%QUESTPOINTS% soektogpunte)'
+    list-other-heading: '<highlight>Ander profiele:'
+    list-other-none: '  <main>Jy het geen verdere profiele nie.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% soektogpunte)'
+    change-same-profile: <error>Jy gebruik reeds daardie profiel!
+    change-profile-doesnt-exist: <error>Daardie profiel bestaan nie.
+    changed-successfully: <success>Jy het jou profiel suksesvol verander van %OLDPROFILENAME% na <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>'n Profiel met die naam <highlight>%NEWPROFILENAME%</highlight> bestaan reeds.
+    create-invalid-characters: <error>Die profielnaam wat jy verskaf het, bevat ongeldige karakters.
+    created-successfully: <success>Jy het die profiel <highlight>%NEWPROFILENAME%</highlight> suksesvol geskep! Om daarna oor te skakel, gebruik <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>Kies jou antwoord:</main>'
+    choose-answer-answer-hover-text: <highlight>Klik om te antwoord
+    ended-previous-conversation: <main>Jy het jou vorige gesprek beëindig!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[VERSTEEK]
+    description: '    <veryUnimportant>└─ <unimportant>Beskrywing: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Vordering: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>Belonings:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Breek blokke: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Teel wesens: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Voer wesens: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Tel items op: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Verbruik items: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Vervaardig items: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Lewer items af: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Lewer dit af by <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>Die aflewerings-NPC is tans nie beskikbaar nie!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Betower items met %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: Begelei <main>%NPCNAME%</main> na <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'Visvang items: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Maak wesens dood: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Voltooi soektog: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Plaas blokke: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Bereik ligging: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: Praat met <main>%NAME%
+        npc-not-available: '    <GRAY>Die teiken-NPC is tans nie beskikbaar nie!'
+      triggerCommand:
+        base: 'Doelwit: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Maak Elite-wese dood: <main>%ELITEMOBNAME%'
+        any: Maak enige Elite-wese dood!
+      runCommand:
+        base: 'Voer bevel uit: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% ligging: <main>%COORDINATES% <main>in wêreld %WORLDNAME%'
+      jump:
+        base: Spring <main>%AMOUNTOFJUMPS%</main> keer
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: Sluip <main>%AMOUNTOFSNEAKS%</main> keer
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Smelt items: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: Maak begrawe skatte oop
+      shearSheep:
+        base: Skeer <main>%AMOUNTOFSHEEP%</main> skape
+      milkCow:
+        base: 'Melk <main>%AMOUNTOFCOWS%</main> koeie'
+      townyReachResidentCount:
+        base: 'Bereik aantal inwoners: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Bereik aantal dorpe met jou nasie: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: Bereik werkvlak <main>%AMOUNT%</main> met werk <main>%JOB%
+      SlimefunResearch:
+        base: Spandeer op navorsing
+      ProjectKorraUseAbility:
+        base: 'Gebruik vermoë: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Voltooi doelwit: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>Die volgende moet %BOOLEANREQUIREMENT% wees: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>Fout: veranderlike <highlight>%VARIABLENAME%</highlight> nie gevind nie. Rapporteer dit aan die bedienereienaar.'
+      wrong-operator: '<error>Fout: veranderlike-operateur <highlight>%OPERATOR%/highlight> is ongeldig. Rapporteer dit aan die bedienereienaar.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>Soektog aanvaar
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Soektog voltooi
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Soektog misluk
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: 1 minuut
+    minutes: '%MINUTES% minute'
+    hour: 1 uur
+    hours: '%HOURS% ure'
+    day: 1 dag
+    days: '%DAYS% dae'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>Staak soektog <dark_gray>- <dark_red>Is jy seker?
+    button:
+      cancelabort:
+        name: <!i><red>Klik om te kanselleer
+        lore:
+        - '<!i><gray>Kanselleer die staking van die soektog '
+      confirmabort:
+        name: <!i><dark_red>Klik om soektog te staak
+        lore:
+        - '<!i><gray>Staak die soektog '
+        - <!i><dark_red>Alle vordering sal verlore gaan!
+  active-quest-info:
+    title: <main>Soektoginfo <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>Staak soektog
+        lore:
+        - <!i><red>Klik om soektog te staak
+      back:
+        name: <!i><red>Terug na vorige bladsy
+  category-take:
+    title: <main>Neem nuwe soektog
+    button:
+      return:
+        name: <!i><red>Terug
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Vorige bladsy
+      forward:
+        name: <!i><gray>Volgende bladsy
+  main-base:
+    title: <main>Soektogkieslys
+    button:
+      questpoints:
+        name: <!i><main>Soektogpunte
+        lore:
+        - '<!i><gray>Jou soektogpunte: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>Aktiewe soektogte
+        lore:
+        - <!i><gray>Sien jou aktiewe soektogte
+      tab2:
+        name: <!i><main>Neem 'n nuwe soektog
+        lore:
+        - <!i><gray>Sien beskikbare soektogte
+  main-active:
+    title: <main>Soektogkieslys <gray>- <highlight>Aktiewe soektogte
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Vorige bladsy
+      forward:
+        name: <!i><gray>Volgende bladsy
+  main-take:
+    title: <main>Soektogkieslys <gray>- <highlight>Neem 'n nuwe soektog
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>Klik om beskikbare
+        - <!i><gray>soektogte in kategorie te sien
+      back:
+        name: <!i><gray>Vorige bladsy
+      forward:
+        name: <!i><gray>Volgende bladsy
+  npc-available-quests:
+    title: <!i><main>Beskikbare soektogte
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Vorige bladsy
+      forward:
+        name: <!i><gray>Volgende bladsy
+  quest-preview:
+    title: <main>Soektogvoorskou
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>Aanvaar soektog
+      decline:
+        name: <!i><red>Weier soektog

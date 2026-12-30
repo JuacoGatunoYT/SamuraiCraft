@@ -1,0 +1,6 @@
+# Sets the maximum batch size.
+max_batch_size: 20
+# Whether to trigger in fast mode only.
+trigger_in_fast_mode_only: true
+# Whether to show selection in fast mode.
+fast_mode_show_selection: true

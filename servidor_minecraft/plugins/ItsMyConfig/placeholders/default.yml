@@ -1,0 +1,51 @@
+# Your server's style. Change the values below, or paste one of the presets over this file.
+# Refer to the placeholders/example.yml file for more examples.
+# MiniMessage format: https://docs.papermc.io/adventure/minimessage/format/
+# ItsMyConfig: https://builtbybit.com/resources/24606/
+# Support: https://discord.gg/MRZMvs24uV
+
+custom-placeholder:
+  # colored_text only supports MiniMessage and custom tags like SmallCaps or Placeholder (p)
+  server-name:
+    value: "<gradient:#A41623:#FF8D85><bold>ꜱᴀᴍᴜʀᴀɪᴄʀᴀꜰᴛ</bold></gradient>"
+    type: colored_text
+  
+  # Use MiniMessage here too 
+  prefix:
+    value: "<p:server-name> <p:text-color>┃"
+  error-prefix:
+    value: "<red><bold>Error</bold></red> <p:text-color>┃"
+    
+  # Can be #RRGGBB or color names: black, dark_blue, dark_green, dark_aqua, dark_red, dark_purple, gold, gray, dark_gray, blue, green, aqua, red, light_purple, yellow, or white.
+  primary-color:
+    value: "yellow"
+    type: color
+    bold: false
+  secondary-color:
+    value: "gold"
+    type: color
+  text-color:
+    value: "white"
+    type: color
+  dark-color:
+    value: "gray"
+    type: color
+  darkest-color:
+    value: "dark_gray"
+    type: color
+    
+  # Just put the link without https://
+  discord:
+    value: "discord.gg/example"
+  store:
+    value: "store.example.net"
+  ip:
+    value: "play.example.net"
+  
+  # Use MiniMessage here too, {0} refers to the amount
+  exp-format:
+    value: "<#F15BB5>{0}◎</#F15BB5>"
+    type: colored_text
+  eco-format:
+    value: "<yellow>{0}⛁</yellow>"
+    type: colored_text

@@ -1,0 +1,53 @@
+2026-12-30 00:43:24 [INFO]: Loading Overrides...
+2026-12-30 00:43:24 [INFO]: Loading World Types...
+2026-12-30 00:43:24 [INFO]: - World Type for 'world' set to 'NORMAL'
+2026-12-30 00:43:24 [INFO]: - World Type for 'world_nether' set to 'NETHER'
+2026-12-30 00:43:24 [INFO]: - World Type for 'world_the_end' set to 'NORMAL'
+2026-12-30 00:43:24 [INFO]: Loading Defaults...
+2026-12-30 00:43:24 [INFO]: Loading Custom Worlds...
+2026-12-30 00:43:24 [INFO]: [WARN] - Custom World 'custom_world_1' was not registered because world does NOT exist
+2026-12-30 00:43:24 [INFO]: [WARN] - Custom World 'other_custom_world' was not registered because world does NOT exist
+2026-12-30 00:43:24 [SEVERE]: The particle 'EXPLOSION_NORMAL' created a fatal error when loading particles! Your MC version isn't supported!
+2026-12-30 00:43:32 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2026-12-30 00:43:32 [INFO]: Database QUEUE:Queue configured and loaded!
+2026-12-30 00:43:32 [INFO]: Database PLAYERS:Players configured and loaded!
+2026-12-30 00:43:32 [INFO]: Database COOLDOWN:world configured and loaded!
+2026-12-30 00:43:32 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2026-12-30 00:43:32 [INFO]: Database COOLDOWN:world_the_end configured and loaded!
+2026-12-30 00:43:32 [INFO]: Database COOLDOWN:spawn configured and loaded!
+2026-12-30 00:43:33 [INFO]: Attempting to queue up some more safe locations...
+2026-12-30 00:43:34 [WARNING]: Seems like the world `spawn` does not have a `WorldType` declared. Please add/fix this in the config.yml file! This world will be treated as an overworld! If this world is a nether world, configure it to NETHER (example: `- spawn: NETHER`
+2026-12-30 00:43:37 [INFO]: Queue position generated: id= default_spawn, database_ID= 44, location= x: -38, y: 97, z: -156, world: spawn
+2026-12-30 00:43:49 [INFO]: Queue position generated: id= default_spawn, database_ID= 45, location= x: -49, y: 115, z: -132, world: spawn
+2026-12-30 00:44:16 [INFO]: Queue position generated: id= default_spawn, database_ID= 46, location= x: -22, y: 109, z: -157, world: spawn
+2026-12-30 00:44:22 [INFO]: Queue position generated: id= default_spawn, database_ID= 47, location= x: 38, y: 120, z: 85, world: spawn
+2026-12-30 00:44:30 [INFO]: Max attempts to create a Queue reached for default_spawn (amount: 4)
+2026-12-30 00:44:30 [INFO]: Queueing paused, all targets filled or retry limits reached!
+2026-12-30 02:08:10 [INFO]: New world `contrucciones` detected! Reloaded Databases!
+2026-12-30 02:08:10 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database PLAYERS:Players configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database QUEUE:Queue configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database COOLDOWN:world configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database COOLDOWN:world_the_end configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database COOLDOWN:spawn configured and loaded!
+2026-12-30 02:08:10 [INFO]: Database COOLDOWN:contrucciones configured and loaded!
+2026-12-30 02:08:34 [INFO]: New world `construcciones` detected! Reloaded Databases!
+2026-12-30 02:08:34 [INFO]: Database COOLDOWN:world configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database COOLDOWN:world_the_end configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database COOLDOWN:spawn configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database PLAYERS:Players configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database QUEUE:Queue configured and loaded!
+2026-12-30 02:08:34 [INFO]: Database COOLDOWN:construcciones configured and loaded!
+2026-12-30 02:10:45 [INFO]: New world `LL12` detected! Reloaded Databases!
+2026-12-30 02:10:45 [INFO]: Database COOLDOWN:world configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database PLAYERS:Players configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database QUEUE:Queue configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database COOLDOWN:world_the_end configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database COOLDOWN:spawn configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database COOLDOWN:construcciones configured and loaded!
+2026-12-30 02:10:45 [INFO]: Database COOLDOWN:LL12 configured and loaded!

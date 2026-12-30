@@ -1,0 +1,158 @@
+﻿Hunter:
+  fullname: Hunter
+  shortname: H
+  FullDescription:
+  - "Earns money killing animals and monsters."
+  ChatColour: RED
+  chat-display: full
+  max-level: 200
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Quests:
+    '1':
+      Name: Predator
+      Objectives:
+      - Kill;Wolf;10
+      - Kill;Creeper;3
+      - Kill;Skeleton;10
+      RewardCommands:
+      - eco give [playerName] 100
+      - msg [playerName] Completed quest!
+      RewardDesc:
+      - Kill everything what moves and get money
+      - Get 100 for this!
+  Gui:
+    ItemStack: bow
+  Tame:
+    Wolf:
+      income: 16.68
+      points: 16.68
+      experience: 12.51
+    Ocelot:
+      income: 16.68
+      points: 16.68
+      experience: 12.51
+    Horse:
+      income: 16.68
+      points: 16.68
+      experience: 12.51
+  Kill:
+    Chicken:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    Cow:
+      income: 5.004
+      points: 4.17
+      experience: 4.17
+    Pig:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    Sheep:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    Wolf:
+      income: 8.34
+      points: 8.34
+      experience: 4.17
+    Creeper:
+      income: 12.51
+      points: 12.51
+      experience: 12.51
+    Skeleton:
+      income: 8.34
+      points: 8.34
+      experience: 12.51
+    Spider:
+      income: 8.34
+      points: 8.34
+      experience: 12.51
+    Zombie:
+      income: 8.34
+      points: 8.34
+      experience: 12.51
+    BLAZE:
+      income: 16.68
+      points: 16.68
+      experience: 12.51
+    CAVE_SPIDER:
+      income: 16.68
+      points: 16.68
+      experience: 12.51
+    ENDERMAN:
+      income: 1.668
+      points: 1.668
+      experience: 1.668
+    GHAST:
+      income: 25.02
+      points: 25.02
+      experience: 25.02
+    GIANT:
+      income: 208.5
+      points: 208.5
+      experience: 83.4
+    IRON_GOLEM:
+      income: 25.02
+      points: 25.02
+      experience: 25.02
+    mushroom_cow:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    SILVERFISH:
+      income: 2.502
+      points: 2.502
+      experience: 4.17
+    SNOWMAN:
+      income: 1.668
+      points: 1.668
+      experience: 3.336
+    SQUID:
+      income: 1.668
+      points: 1.668
+      experience: 1.668
+    RABBIT:
+      income: 1.668
+      points: 1.668
+      experience: 1.668
+    GUARDIAN:
+      income: 1.668
+      points: 1.668
+      experience: 1.668
+    SHULKER:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    PHANTOM:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    DROWNED:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    HUSK:
+      income: 4.17
+      points: 4.17
+      experience: 4.17
+    WITHER:
+      income: 41.7
+      points: 41.7
+      experience: 100.08
+    ENDER_DRAGON:
+      income: 1668.0
+      points: 1668.0
+      experience: 1668.0
+    Player:
+      income: 7.506
+      points: 7.506
+      experience: 6.255
+

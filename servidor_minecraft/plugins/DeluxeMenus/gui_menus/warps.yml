@@ -1,0 +1,360 @@
+# ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 
+#
+# CONFIG BY DARK_NESS
+# 
+# ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+
+menu_title: '&8&lMENU &8| Lista de warps '
+open_command:
+  - warps
+  - warp
+size: 54
+open_commands:
+  - "[sound] BLOCK_STONE_BREAK 1 1"
+items:
+  border-blue:
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+      - 0
+      - 8
+      - 36
+      - 44
+      - 45
+      - 46
+      - 52
+      - 53
+    display_name: ""
+    left_click_commands:
+      - "[sound] BLOCK_STONE_PLACE 1 1"
+    right_click_commands:
+      - "[sound] BLOCK_STONE_PLACE 1 1"
+  background-light-blue:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 9
+      - 10
+      - 16
+      - 17
+      - 18
+      - 26
+      - 27
+      - 28
+      - 29
+      - 30
+      - 31
+      - 32
+      - 33
+      - 34
+      - 35
+      - 37
+      - 38
+      - 42
+      - 43
+      - 47
+      - 48
+      - 49
+      - 50
+      - 51
+    display_name: "&f"
+    left_click_commands:
+      - "[sound] BLOCK_STONE_PLACE 1 1"
+    right_click_commands:
+      - "[sound] BLOCK_STONE_PLACE 1 1"
+  warp_magia:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RhMGJjYzFiMmM4ODlmZjVhNGFiODM5NzhlMzQ4MmU2MmI1NDcyNmFhYTI0ZmQ1OTk2MjZlMmY1MjExZWUifX19
+    slot: 19
+    priority: 1
+    display_name: '&fWarps &8• §x§D§A§7§0§D§6Magia &8(&7✨&8)'
+    lore:
+      - ''
+      - ' &7Zona de Mejoras.'
+      - ' &7Mesas de encantamiento nivel 30'
+      - ' &7y yunques públicos disponibles.'
+      - ''
+      - ' §x§D§A§7§0§D§6✎ Información del warp'
+      - '  &8· &fTipo &8» §x§D§A§7§0§D§6Zona de mejoras'
+      - '  &8· &fPvP &8» §x§D§A§7§0§D§6Desactivado'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] essentials:warp encantamientos'
+      - '[close]'
+  warp_proteccion:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjc1NTg0ZTZmZDU0Y2EwMWRmNGVmZmQ1Zjc0NmIyZDgzYTU4OWRlNjc3NzU1NzU2YmI1OGQ5ZWEyODQ1MTYifX19
+    slot: 20
+    priority: 1
+    display_name: '&fWarps &8• §x§1§E§9§0§F§FProtección &8(&7🛡&8)'
+    lore:
+      - ''
+      - ' &7Seguridad de Tu Hogar.'
+      - ' &7Aprende a usar bloques de protección'
+      - ' &7y evita robos o grifeos en tu base.'
+      - ''
+      - ' §x§1§E§9§0§F§F✎ Información del warp'
+      - '  &8· &fTipo &8» §x§1§E§9§0§F§FTutorial y venta'
+      - '  &8· &fPvP &8» §x§1§E§9§0§F§FDesactivado'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] essentials:warp proteccion'
+      - '[close]'
+  warp_mina_pvp:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdhMzcwMzgzODc1NThkYjY1ZmRlOTMyNGMxZTU3MjlmYmIzNDkwYWM2YWFkZDc3MjVmZjJjN2ExZmU2In19fQ==
+    slot: 21
+    priority: 1
+    display_name: '&fWarps &8• §x§2§2§8§B§2§2Mina PvP &8(&7⛏&8)'
+    lore:
+      - ''
+      - ' &7Recursos de Alto Riesgo.'
+      - ' &7Consigue Esmeraldas rápidamente'
+      - ' &7para cambiarlas por monedas.'
+      - ''
+      - ' §x§2§2§8§B§2§2✎ Información del warp'
+      - '  &8· &fTipo &8» §x§2§2§8§B§2§2Mina de esmeraldas'
+      - '  &8· &fPvP &8» &c⚠ Activado, puedes morir'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] warp minapvp'
+      - '[close]'
+  arena:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOThjOGY4MmNjZjhkMmFjYjc5MDA4ZTE3ODM0MDAyZThkYzU2ZTczMmVhODljYzFkYjNiZGU0MjA2NjU4ZWY3ZCJ9fX0=
+    slot: 22
+    priority: 1
+    display_name: '&fWarps &8• §x§D§C§1§4§3§CArena PvP &8(&7⚔&8)'
+    lore:
+      - ''
+      - ' &7Combate a Muerte.'
+      - ' &7La zona más peligrosa del servidor,'
+      - ' &7entra solo si estás preparado.'
+      - ''
+      - ' §x§D§C§1§4§3§C✎ Información del warp'
+      - '  &8· &fTipo &8» §x§D§C§1§4§3§CTodos contra todos'
+      - '  &8· &fPvP &8» &c⚠ Activado, pierdes items'
+      - ''
+      - ' &7▲ ¡Click para luchar!'
+    click_commands:
+      - '[player] essentials:warp pvp'
+      - '[close]'  
+  warp_bosses:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI2YTk4ZDQwMzhlYWJhNDdlMDJlZWUxNTUxZGE5OTJhYTVhZDQ2NzA1YTc4MWY0NjE0NzA0MmQyOWNhZjEwNCJ9fX0=
+    slot: 23
+    priority: 1
+    display_name: '&fWarps &8• §x§F§F§D§7§0§0Zona de bosses &8(&7☠&8)'
+    lore:
+      - ''
+      - ' &7Combate contra Jefes.'
+      - ' &7La zona mas dificil del servidor,'
+      - ' &7entra solo si estas preparado.'
+      - ''
+      - ' §x§F§F§D§7§0§0✎ Informacion del warp'
+      - '  &8· &fTipo &8» §x§F§F§D§7§0§0Jefes por fases'
+      - '  &8· &fPvP &8» &a✔ Desactivado, no pierdes items'
+      - ''
+      - ' &7▲ ¡Click para luchar!'
+    click_commands:
+      - '[player] essentials:warp bosses'
+      - '[close]'  
+  koth:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNiYzk2NWQ1NzljM2M2MDM5ZjBhMTdlYjdjMmU2ZmFmNTM4YzdhNWRlOGU2MGVjN2E3MTkzNjBkMGE4NTdhOSJ9fX0=
+    slot: 24
+    priority: 1
+    display_name: '&fWarps &8• §x§4§1§6§9§E§1Arena KOTH &8(&7♚&8)'
+    lore:
+      - ''
+      - ' &7Captura el punto.'
+      - ' &7Domina la colina y consigue la corona,'
+      - ' &7entra solo si estas preparado.'
+      - ''
+      - ' §x§4§1§6§9§E§1✎ Informacion del warp'
+      - '  &8· &fTipo &8» §x§4§1§6§9§E§1Rey de la colina'
+      - '  &8· &fPvP &8» &e⚠ Activado, sin perdida de items'
+      - ''
+      - ' &7▲ ¡Click para luchar!'
+    click_commands:
+      - '[player] essentials:warp koth'
+      - '[close]'  
+  auction-house:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2UzZGViNTdlYWEyZjRkNDAzYWQ1NzI4M2NlOGI0MTgwNWVlNWI2ZGU5MTJlZTJiNGVhNzM2YTlkMWY0NjVhNyJ9fX0=
+    slot: 25
+    priority: 1
+    display_name: '&fWarps &8• §x§9§9§3§2§C§CTrade de Fragmentos &8(&7◆&8)'
+    lore:
+      - ''
+      - ' &7Intercambia tus fragmentos.'
+      - ' &7Consigue objetos unicos y exclusivos,'
+      - ' &7acumula fragmentos y canjealos aqui.'
+      - ''
+      - ' §x§9§9§3§2§C§C✎ Informacion del warp'
+      - '  &8· &fTipo &8» §x§9§9§3§2§C§CTienda de canje'
+      - '  &8· &fPvP &8» &a✔ Desactivado, zona segura'
+      - ''
+      - ' &7▲ ¡Click para canjear!'
+    click_commands:
+      - '[player] essentials:warp fragmentos'
+      - '[close]'
+  warp_monedas:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmRkZTU5NGRlYWQ4OGIzNWJjMjFhZDFhYjIzOGRjYWU0MTEyNTNlMzRhNTg1ZDkyNTI1OGNlNjc0YzY0MjYxNyJ9fX0=
+    slot: 11
+    priority: 1
+    display_name: '&fWarps &8• §x§F§F§8§C§0§0Monedas &8(&7💰&8)'
+    lore:
+      - ''
+      - ' &7Casa de Cambio Oficial.'
+      - ' &7Canjea tus Esmeraldas por Monedas Físicas'
+      - ' &7para comerciar con otros jugadores.'
+      - ''
+      - ' §x§F§F§8§C§0§0✎ Información del warp'
+      - '  &8· &fTipo &8» §x§F§F§8§C§0§0Casa de cambio'
+      - '  &8· &fPvP &8» §x§F§F§8§C§0§0Desactivado'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] essentials:warps monedas'
+      - '[close]'
+  warp_shop:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FkNWZhZGUzNjViZTJlOGU3MWRjODkxMTVjYjdlNTljNWQ4ZTE3NmVmODJiMDFiNjM4MDZmZmRkOGM2N2JhMiJ9fX0=
+    slot: 12
+    priority: 1
+    display_name: '&fWarps &8• §x§0§0§E§6§7§6Tienda &8(&7🛒&8)'
+    lore:
+      - ''
+      - ' &7Mercado General del servidor.'
+      - ' &7Materiales, comida, bloques y herramientas'
+      - ' &7a precios económicos y justos.'
+      - ''
+      - ' §x§0§0§E§6§7§6✎ Información del warp'
+      - '  &8· &fTipo &8» §x§0§0§E§6§7§6Tienda general'
+      - '  &8· &fPvP &8» §x§0§0§E§6§7§6Desactivado'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] essentials:warps shop'
+      - '[close]'
+  warp_tradeos:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODIyMjkyZDkxODNlMzhmM2JlOWYwNmY5NjYzOTRlMmRhZmYzNjJmNzBhZTQ1Y2RlNDEyYjg3YmNkYjg5YzE1OCJ9fX0=
+    slot: 13
+    priority: 1
+    display_name: '&fWarps &8• §x§9§B§3§0§F§FTradeos &8(&7💎&8)'
+    lore:
+      - ''
+      - ' &7Mercado de Aldeanos, zona exclusiva'
+      - ' &7de intercambio de alto nivel.'
+      - ' &7Usa Monedas Físicas por equipo GOD/OP.'
+      - ''
+      - ' §x§9§B§3§0§F§F✎ Información del warp'
+      - '  &8· &fTipo &8» §x§9§B§3§0§F§FMercado premium'
+      - '  &8· &fPvP &8» §x§9§B§3§0§F§FDesactivado'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] essentials:warps tradeos'
+      - '[close]'
+  warp_tops:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTk4ZGY0MmY0NzdmMjEzZmY1ZTlkN2ZhNWE0Y2M0YTY5ZjIwZDljZWYyYjkwYzRhZTRmMjliZDE3Mjg3YjUifX19
+    slot: 14
+    priority: 1
+    display_name: '&fWarps &8• §x§F§F§C§3§0§0Tops &8(&7🏆&8)'
+    lore:
+      - ''
+      - ' &7Salón de la Fama del servidor.'
+      - ' &7Conoce quiénes dominan cada categoría'
+      - ' &7de kills, economía y actividad.'
+      - ''
+      - ' §x§F§F§C§3§0§0✎ Información del warp'
+      - '  &8· &fTipo &8» §x§F§F§C§3§0§0Tablas de posiciones'
+      - '  &8· &fPvP &8» §x§F§F§C§3§0§0Desactivado'
+      - ''
+      - ' &7▲ ¡Click para teletransportarte!'
+    click_commands:
+      - '[player] essentials:warp tops'
+      - '[close]'  
+  rtp:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTYzMTU5N2RjZTRlNDA1MWU4ZDVhNTQzNjQxOTY2YWI1NGZiZjI1YTBlZDYwNDdmMTFlNjE0MGQ4OGJmNDhmIn19fQ==
+    slot: 15
+    priority: 1
+    display_name: '&fWarps &8• §x§0§0§C§E§D§1RTP &8(&7🌍&8)'
+    lore:
+      - ''
+      - ' &7Exploración Salvaje.'
+      - ' &7Te lleva a coordenadas totalmente'
+      - ' &7aleatorias del mundo survival.'
+      - ''
+      - ' §x§0§0§C§E§D§1✎ Información del warp'
+      - '  &8· &fTipo &8» §x§0§0§C§E§D§1Teletransporte aleatorio'
+      - '  &8· &fPeligro &8» §x§0§0§C§E§D§1Medio'
+      - ''
+      - ' &7▲ ¡Click para saltar!'
+    click_commands:
+      - '[player] rtp'
+      - '[sound] BLOCK_BEACON_ACTIVATE'
+      - '[close]'
+  discord:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTNiMTgzYjE0OGI5YjRlMmIxNTgzMzRhZmYzYjViYjZjMmMyZGJiYzRkNjdmNzZhN2JlODU2Njg3YTJiNjIzIn19fQ==
+    slot: 39
+    priority: 1
+    display_name: "&f➥ &x&0&0&7&C&E&0Discord Oficial &7(&8🔔&7)"
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - "&7『Menu』"
+      - ""
+      - " &8➢ &fForma parte de nuestra "
+      - "    &fcomunidad y estate al dia."
+      - ""
+      - "&x&0&0&7&C&E&0✡ ¡Click para abrir el menú!"
+    click_commands:
+      - "[message] &a&lSURVIVAL &f► &fIngresa a nuestro discord oficial: &9https://discord.gg/sGRctazkSR "
+      - "[sound] BLOCK_PISTON_CONTRACT 1 1"
+  player-stats:
+    material: head-%player_name%
+    slot: 40
+    priority: 1
+    display_name: "&fPerfil &8• §x§F§F§E§E§5§8Estadísticas &8(&7☀&8)"
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - ''
+      - ' §x§F§F§E§E§5§8✎ Información del jugador'
+      - '  &8· &f%player_name% &8➜ %luckperms_prefix%'
+      - '  &8· &f⚔ Kills &8» &60'
+      - '  &8· &f☠ Muertes &8» &c%statistic_deaths%'
+      - '  &8· &f⛏ Bloques minados &8» &2%statistic_mine_block%'
+      - '  &8· &f🗡 Mobs eliminados &8» &d%statistic_mob_kills%'
+      - '  &8· &f⌛ Horas jugadas &8» &b%statistic_hours_played%'
+      - ''
+      - '  &8· &f💰 Dinero &8» &#e6e46e$%vault_eco_balance_formatted%'
+      - '  &8· &f💼 Trabajos &8» &b%jobsr_user_jobs%'
+      - ''
+    update: true
+    left_click_commands:
+      - "[sound] BLOCK_PISTON_CONTRACT 1 1"
+    right_click_commands:
+      - "[sound] BLOCK_PISTON_CONTRACT 1 1"
+  store:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzRjY2I1Mjc1MGU5N2U4MzBhZWJmYThhMjFkNWRhMGQzNjRkMGZkYWQ5ZmIwY2MyMjBmZTJjYTg0MTE4NDJjMyJ9fX0=
+    slot: 41
+    priority: 1
+    display_name: "&f➥ &x&E&D&F&3&8&4Tienda Oficial &7(&8🔔&7)"
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - "&7『Menu』"
+      - ""
+      - " &8➢ &fAdquiere ventajas en "
+      - "    &fnuestra tienda online."
+      - ""
+      - "&x&E&D&F&3&8&4✡ ¡Click para abrir el menú!"
+    click_commands:
+      - "[message] &a&lSURVIVAL &f► &fIngresa a nuestra tienda oficial: &astorywars.tebex.io "
+      - "[sound] BLOCK_PISTON_CONTRACT 1 1"

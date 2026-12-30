@@ -1,0 +1,8 @@
+$<br> <p:server-name>
+$<br>   <p:primary-color><bold>BIENVENIDO
+$      <p:text-color>¡Feliz de tenerte de vuelta con nosotros!
+$      <p:text-color>Contacta al <p:primary-color>staff</p> si tienes algún problema.
+$<br>   <p:secondary-color><bold>ÚLTIMA ACTUALIZACIÓN
+$      <p:text-color>Descubre nuestra actualización de <p:secondary-color>cosméticos</p>,
+$      <p:text-color>se han añadido muchos trajes nuevos.
+$<br>    <click:open_url:'https://<p:store>'><p:primary-color>[➥ Tienda]</p></click> ▪ <click:open_url:'https://<p:discord>'><#8198FB>[➥ Discord]</click>

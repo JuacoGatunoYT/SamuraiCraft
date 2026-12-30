@@ -1,0 +1,438 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  rtp:
+    type: TEXT
+    location:
+      world: spawn
+      x: 8.5
+      y: 122.12000274658203
+      z: 0.5
+      yaw: -91.72095
+      pitch: -7.3500223
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#55C98A><bold>ᴛᴇʟᴇᴛʀᴀɴꜱᴘᴏʀᴛᴇ</bold>
+    - ''
+    - <white>Explora el mundo de supervivencia.
+    - <white>También utiliza <#FFD166>/rtp
+    - ''
+    - <#FFD166>ᴄʟɪᴄ ᴘᴀʀᴀ ᴠɪᴀᴊᴀʀ
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+    linkedNpc: rtp
+  
+  tienda:
+    type: TEXT
+    location:
+      world: spawn
+      x: 5.5
+      y: 122.12000274658203
+      z: 5.5
+      yaw: 137.39929
+      pitch: 1.800002
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#FFD166><bold>ᴛɪᴇɴᴅᴀ</bold>
+    - ''
+    - <white>Compra y vende diferentes recursos.
+    - <white>También utiliza <#FFD166>/shop
+    - ''
+    - <#FFD166>ᴄʟɪᴄ ᴘᴀʀᴀ ᴠɪꜱᴜᴀʟɪᴢᴀʀ
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+    linkedNpc: tienda
+  
+  trabajos:
+    type: TEXT
+    location:
+      world: spawn
+      x: 5.5
+      y: 122.12000274658203
+      z: -4.5
+      yaw: 43.130737
+      pitch: 3.109319
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#4EA8DE><bold>ᴛʀᴀʙᴀᴊᴏꜱ</bold>
+    - ''
+    - <white>Consigue dinero trabajando.
+    - <white>También utiliza <#FFD166>/trabajos
+    - ''
+    - <#FFD166>ᴄʟɪᴄ ᴘᴀʀᴀ ᴠɪꜱᴜᴀʟɪᴢᴀʀ
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+    linkedNpc: trabajos
+  
+  misiones:
+    type: TEXT
+    location:
+      world: spawn
+      x: -4.5
+      y: 122.12000274658203
+      z: -4.5
+      yaw: -42.21875
+      pitch: 3.259321
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B983FF><bold>ᴍɪꜱɪᴏɴᴇꜱ</bold>
+    - ''
+    - <white>Completa misiones y obtén recompensas.
+    - <white>También utiliza <#FFD166>/quest
+    - ''
+    - <#FFD166>ᴄʟɪᴄ ᴘᴀʀᴀ ᴠɪꜱᴜᴀʟɪᴢᴀʀ
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+    linkedNpc: misiones
+  
+  recompensas:
+    type: TEXT
+    location:
+      world: spawn
+      x: -4.5
+      y: 122.12000274658203
+      z: 5.5
+      yaw: -135.00061
+      pitch: 2.3999913
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#E63946><bold>ʀᴇᴄᴏᴍᴘᴇɴꜱᴀꜱ</bold>
+    - ''
+    - <white>Reclama tus recompensas
+    - <white>diarias, semanales y mensuales.
+    - <white>También utiliza <#FFD166>/rewards
+    - ''
+    - <#FFD166>ᴄʟɪᴄ ᴘᴀʀᴀ ʀᴇᴄʟᴀᴍᴀʀ
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+    linkedNpc: recompensas
+  
+  bienvenida:
+    type: TEXT
+    location:
+      world: spawn
+      x: 0.3654419183731079
+      y: 120.5
+      z: 0.41244325041770935
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#E63946><bold>ꜱᴀᴍᴜʀᴀɪᴄʀᴀꜰᴛ</bold>
+    - ''
+    - <white>¡Bienvenido, %luckperms_prefix%<reset><white> %player_name%!
+    - <white>Disfruta de nuestro servidor :D.
+    - ''
+    - <white>Descubre nuestros sistemas con <#FFD166>/menu<white>,
+    - <white>explora el mundo con <#FFD166>/rtp <white>y establece
+    - <white>tu hogar utilizando <#FFD166>/sethome<white>.
+    - ''
+    - <white>Si un jugador incumple las normas, utiliza <#FFD166>/report<white>.
+    - ''
+    - <#9299A6>Únete a nuestra comunidad
+    - <#FFD166>ᴅɪꜱᴄᴏʀᴅ.ꜱᴀᴍᴜʀᴀɪᴄʀᴀꜰᴛ.ᴇꜱ
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+  cajas:
+    type: TEXT
+    location:
+      world: spawn
+      x: -0.7531972527503967
+      y: 121.0
+      z: 8.341700553894043
+      yaw: -105.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 2.5
+    scale_y: 2.5
+    scale_z: 2.5
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#FFD166<&m--&#FFD166 &lᴄᴀᴊᴀꜱ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  
+  leaderboard:
+    type: TEXT
+    location:
+      world: spawn
+      x: -9.645101547241211
+      y: 121.0
+      z: 0.4868108928203583
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 2.5
+    scale_y: 2.5
+    scale_z: 2.5
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#FFD166&lʟᴇᴀᴅᴇʀʙᴏᴀʀᴅꜱ'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  
+  top_01:
+    type: TEXT
+    location:
+      world: spawn
+      x: -48.470497131347656
+      y: 120.5
+      z: 4.5081071853637695
+      yaw: -105.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#F59E42><bold>⛏ TOP MINADORES ⛏</bold></#F59E42>
+    - <white> </white>
+    - <#F59E42><bold>♡ 1.</bold></#F59E42> <white><bold>%ajlb_lb_statistic_mine_block_1_alltime_name%</bold></white>
+      <#F59E42><bold>%ajlb_lb_statistic_mine_block_1_alltime_value_formatted%</bold></#F59E42>
+    - <#E5E7EB>✽ 2.</#E5E7EB> <white>%ajlb_lb_statistic_mine_block_2_alltime_name%</white>
+      <#F59E42>%ajlb_lb_statistic_mine_block_2_alltime_value_formatted%</#F59E42>
+    - <#CD7F32>♧ 3.</#CD7F32> <white>%ajlb_lb_statistic_mine_block_3_alltime_name%</white>
+      <#F59E42>%ajlb_lb_statistic_mine_block_3_alltime_value_formatted%</#F59E42>
+    - <gray>4.</gray> <white>%ajlb_lb_statistic_mine_block_4_alltime_name%</white>
+      <#F59E42>%ajlb_lb_statistic_mine_block_4_alltime_value_formatted%</#F59E42>
+    - <gray>5.</gray> <white>%ajlb_lb_statistic_mine_block_5_alltime_name%</white>
+      <#F59E42>%ajlb_lb_statistic_mine_block_5_alltime_value_formatted%</#F59E42>
+    - <gray>6.</gray> <white>%ajlb_lb_statistic_mine_block_6_alltime_name%</white>
+      <#F59E42>%ajlb_lb_statistic_mine_block_6_alltime_value_formatted%</#F59E42>
+    - <white> </white>
+    - <#F8C94C><bold>💰 TOP RICOS 💰</bold></#F8C94C>
+    - <white> </white>
+    - <#F8C94C><bold>♡ 1.</bold></#F8C94C> <white><bold>%ajlb_lb_vault_eco_balance_1_alltime_name%</bold></white>
+      <#F8C94C><bold>$%ajlb_lb_vault_eco_balance_1_alltime_value_formatted%</bold></#F8C94C>
+    - <#E5E7EB>✽ 2.</#E5E7EB> <white>%ajlb_lb_vault_eco_balance_2_alltime_name%</white>
+      <#F8C94C>$%ajlb_lb_vault_eco_balance_2_alltime_value_formatted%</#F8C94C>
+    - <#CD7F32>♧ 3.</#CD7F32> <white>%ajlb_lb_vault_eco_balance_3_alltime_name%</white>
+      <#F8C94C>$%ajlb_lb_vault_eco_balance_3_alltime_value_formatted%</#F8C94C>
+    - <gray>4.</gray> <white>%ajlb_lb_vault_eco_balance_4_alltime_name%</white> <#F8C94C>$%ajlb_lb_vault_eco_balance_4_alltime_value_formatted%</#F8C94C>
+    - <gray>5.</gray> <white>%ajlb_lb_vault_eco_balance_5_alltime_name%</white> <#F8C94C>$%ajlb_lb_vault_eco_balance_5_alltime_value_formatted%</#F8C94C>
+    - <gray>6.</gray> <white>%ajlb_lb_vault_eco_balance_6_alltime_name%</white> <#F8C94C>$%ajlb_lb_vault_eco_balance_6_alltime_value_formatted%</#F8C94C>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: vertical
+  top_02:
+    type: TEXT
+    location:
+      world: spawn
+      x: -48.62457275390625
+      y: 120.5
+      z: -3.5287537574768066
+      yaw: -105.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#38BDF8><bold>⏱ TOP TIEMPO DE JUEGO ⏱</bold></#38BDF8>
+    - <white> </white>
+    - <#38BDF8><bold>♡ 1.</bold></#38BDF8> <white><bold>%ajlb_lb_statistic_time_played_1_alltime_name%</bold></white>
+      <#7DD3FC><bold>%ajlb_lb_statistic_time_played_1_alltime_value%</bold></#7DD3FC>
+    - <#E5E7EB>✽ 2.</#E5E7EB> <white>%ajlb_lb_statistic_time_played_2_alltime_name%</white>
+      <#7DD3FC>%ajlb_lb_statistic_time_played_2_alltime_value%</#7DD3FC>
+    - <#CD7F32>♧ 3.</#CD7F32> <white>%ajlb_lb_statistic_time_played_3_alltime_name%</white>
+      <#7DD3FC>%ajlb_lb_statistic_time_played_3_alltime_value%</#7DD3FC>
+    - <gray>4.</gray> <white>%ajlb_lb_statistic_time_played_4_alltime_name%</white>
+      <#BAE6FD>%ajlb_lb_statistic_time_played_4_alltime_value%</#BAE6FD>
+    - <gray>5.</gray> <white>%ajlb_lb_statistic_time_played_5_alltime_name%</white>
+      <#BAE6FD>%ajlb_lb_statistic_time_played_5_alltime_value%</#BAE6FD>
+    - <gray>6.</gray> <white>%ajlb_lb_statistic_time_played_6_alltime_name%</white>
+      <#BAE6FD>%ajlb_lb_statistic_time_played_6_alltime_value%</#BAE6FD>
+    - <white> </white>
+    - <#FB4B6B><bold>⚔ TOP ASESINOS ⚔</bold></#FB4B6B>
+    - <white> </white>
+    - <#FB4B6B><bold>♡ 1.</bold></#FB4B6B> <white><bold>%ajlb_lb_statistic_player_kills_1_alltime_name%</bold></white>
+      <#FF758F><bold>%ajlb_lb_statistic_player_kills_1_alltime_value_formatted%</bold></#FF758F>
+    - <#E5E7EB>✽ 2.</#E5E7EB> <white>%ajlb_lb_statistic_player_kills_2_alltime_name%</white>
+      <#FF758F>%ajlb_lb_statistic_player_kills_2_alltime_value_formatted%</#FF758F>
+    - <#CD7F32>♧ 3.</#CD7F32> <white>%ajlb_lb_statistic_player_kills_3_alltime_name%</white>
+      <#FF758F>%ajlb_lb_statistic_player_kills_3_alltime_value_formatted%</#FF758F>
+    - <gray>4.</gray> <white>%ajlb_lb_statistic_player_kills_4_alltime_name%</white>
+      <#FDA4AF>%ajlb_lb_statistic_player_kills_4_alltime_value_formatted%</#FDA4AF>
+    - <gray>5.</gray> <white>%ajlb_lb_statistic_player_kills_5_alltime_name%</white>
+      <#FDA4AF>%ajlb_lb_statistic_player_kills_5_alltime_value_formatted%</#FDA4AF>
+    - <gray>6.</gray> <white>%ajlb_lb_statistic_player_kills_6_alltime_name%</white>
+      <#FDA4AF>%ajlb_lb_statistic_player_kills_6_alltime_value_formatted%</#FDA4AF>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: vertical
+  top_03:
+    type: TEXT
+    location:
+      world: spawn
+      x: -40.48406982421875
+      y: 120.5
+      z: -3.5440611839294434
+      yaw: -105.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#22C55E><bold>🧟 TOP CAZADORES 🧟</bold></#22C55E>
+    - <white> </white>
+    - <#22C55E><bold>♡ 1.</bold></#22C55E> <white><bold>%ajlb_lb_statistic_mob_kills_1_alltime_name%</bold></white>  <#4ADE80><bold>%ajlb_lb_statistic_mob_kills_1_alltime_value_formatted%</bold></#4ADE80>
+    - <#E5E7EB>✽ 2.</#E5E7EB> <white>%ajlb_lb_statistic_mob_kills_2_alltime_name%</white>  <#4ADE80>%ajlb_lb_statistic_mob_kills_2_alltime_value_formatted%</#4ADE80>
+    - <#CD7F32>♧ 3.</#CD7F32> <white>%ajlb_lb_statistic_mob_kills_3_alltime_name%</white>  <#4ADE80>%ajlb_lb_statistic_mob_kills_3_alltime_value_formatted%</#4ADE80>
+    - <gray>4.</gray> <white>%ajlb_lb_statistic_mob_kills_4_alltime_name%</white>  <#86EFAC>%ajlb_lb_statistic_mob_kills_4_alltime_value_formatted%</#86EFAC>
+    - <gray>5.</gray> <white>%ajlb_lb_statistic_mob_kills_5_alltime_name%</white>  <#86EFAC>%ajlb_lb_statistic_mob_kills_5_alltime_value_formatted%</#86EFAC>
+    - <gray>6.</gray> <white>%ajlb_lb_statistic_mob_kills_6_alltime_name%</white>  <#86EFAC>%ajlb_lb_statistic_mob_kills_6_alltime_value_formatted%</#86EFAC>
+    - <white> </white>
+    - <#8B5CF6><bold>💀 TOP MUERTES 💀</bold></#8B5CF6>
+    - <white> </white>
+    - <#8B5CF6><bold>♡ 1.</bold></#8B5CF6> <white><bold>%ajlb_lb_statistic_deaths_1_alltime_name%</bold></white>
+      <#A78BFA><bold>%ajlb_lb_statistic_deaths_1_alltime_value_formatted%</bold></#A78BFA>
+    - <#E5E7EB>✽ 2.</#E5E7EB> <white>%ajlb_lb_statistic_deaths_2_alltime_name%</white>
+      <#A78BFA>%ajlb_lb_statistic_deaths_2_alltime_value_formatted%</#A78BFA>
+    - <#CD7F32>♧ 3.</#CD7F32> <white>%ajlb_lb_statistic_deaths_3_alltime_name%</white>
+      <#A78BFA>%ajlb_lb_statistic_deaths_3_alltime_value_formatted%</#A78BFA>
+    - <gray>4.</gray> <white>%ajlb_lb_statistic_deaths_4_alltime_name%</white> <#C4B5FD>%ajlb_lb_statistic_deaths_4_alltime_value_formatted%</#C4B5FD>
+    - <gray>5.</gray> <white>%ajlb_lb_statistic_deaths_5_alltime_name%</white> <#C4B5FD>%ajlb_lb_statistic_deaths_5_alltime_value_formatted%</#C4B5FD>
+    - <gray>6.</gray> <white>%ajlb_lb_statistic_deaths_6_alltime_name%</white> <#C4B5FD>%ajlb_lb_statistic_deaths_6_alltime_value_formatted%</#C4B5FD>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: vertical

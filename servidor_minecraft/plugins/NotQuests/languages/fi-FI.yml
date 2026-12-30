@@ -1,0 +1,324 @@
+---
+chat:
+  wrong-command-usage: <error>Väärä komennon käyttö!
+  missing-permission: '<error>Ei oikeuksia! Vaadittu oikeus: <highlight>%PERMISSION%'
+  too-many-arguments: <error>Liian monta argumenttia!
+  quest-successfully-accepted: '
+
+    <CENTER><main>[Tehtävä hyväksytty]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-description: '<main>Tehtävän kuvaus: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Tehtävä on jo hyväksytty.
+  quest-failed: '
+
+    <CENTER><negative>[Tehtävä epäonnistui]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '
+
+    <CENTER><positive>[Tehtävä suoritettu]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>Palkinnot:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>Et täytä kaikkia tämän tehtävän vaatimuksia! Yhä tarvittava vaatimus:'
+  action-not-all-conditions-fulfilled: '<negative>Et täytä kaikkia tämän toiminnon ehtoja! Yhä tarvittavat ehdot:'
+  missing-quest-description: <unimportant>Tällä tehtävällä ei ole kuvausta.
+  objectives-label-after-quest-accepting: '<highlight>Tavoitteet:'
+  questpoints:
+    query: <main>Sinulla on tällä hetkellä <highlight>%QUESTPOINTS%</highlight> tehtäväpistettä.
+    none: <error>Näyttää siltä, ettei sinulla ole yhtään tehtäväpistettä!
+    notify-when-changed:
+      set: <main>Tehtäväpisteesi on asetettu arvoon <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>tehtäväpistettä!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>tehtäväpistettä!
+  no-quests-accepted: <error>Näyttää siltä, ettei sinulla ole yhtään aktiivista tehtävää!
+  quest-does-not-exist: <error>Tehtävää <highlight>%QUESTNAME%</highlight> ei ole olemassa!
+  quest-not-found-or-does-not-exist: <error>Tehtävää <highlight>%QUESTNAME%</highlight> ei löytynyt tai se ei ole aktiivinen!
+  active-quests-label: '<highlight>Aktiiviset tehtävät:'
+  take-disabled: <error>Tehtävän <highlight>%QUESTNAME%</highlight> hyväksyminen tai esikatselu on poistettu käytöstä.
+  abort-disabled: <error>Tehtävän <highlight>%QUESTNAME%</highlight> keskeyttäminen on poistettu käytöstä.
+  quest-not-active-error: '<error>Virhe: <highlight>%QUESTNAME%</highlight> ei ole aktiivinen tehtävä!'
+  force-add-active-quest-accepted: <success>Tehtävä hyväksyttiin onnistuneesti (Pakotettu).
+  add-active-quest-player-object-not-found: '<warn>Virhe: Pelaajaobjektia ei löytynyt. Ilmoita tästä lisäosan kehittäjälle.'
+  reached-max-accepts-limit: <red>Olet jo hyväksynyt tämän tehtävän liian monta kertaa. Voit hyväksyä sen vain <highlight>%MAXACCEPTS%</highlight> kertaa, mutta olet jo hyväksynyt sen <highlight>%ACCEPTEDAMOUNT%</highlight> kertaa.
+  reached-max-fails-limit: <red>Olet jo epäonnistunut tässä tehtävässä liian monta kertaa. Voit epäonnistua siinä vain <highlight>%MAXFAILS%</highlight> kertaa, mutta olet jo epäonnistunut <highlight>%FAILEDAMOUNT%</highlight> kertaa.
+  reached-max-completions-limit: <red>Olet jo suorittanut tämän tehtävän liian monta kertaa. Voit suorittaa sen vain <highlight>%MAXCOMPLETIONS%</highlight> kertaa, mutta olet jo suorittanut sen <highlight>%COMPLETEDAMOUNT%</highlight> kertaa.
+  reached-max-active-quests-per-player-limit: <red>Et voi hyväksyä enempää kuin <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> tehtävää.
+  quest-on-cooldown:
+    minute: <red>Tämä tehtävä on jäähdytysajalla! Sinun on odotettava vielä <highlight>1 minuutti</highlight> ennen kuin voit ottaa sen uudelleen.
+    minutes: <red>Tämä tehtävä on jäähdytysajalla! Sinun on odotettava vielä <highlight>%MINUTES% minuuttia</highlight> ennen kuin voit ottaa sen uudelleen.
+    hour: <red>Tämä tehtävä on jäähdytysajalla! Sinun on odotettava vielä <highlight>1 tunti</highlight> ennen kuin voit ottaa sen uudelleen.
+    hours: <red>Tämä tehtävä on jäähdytysajalla! Sinun on odotettava vielä <highlight>%HOURS% tuntia</highlight> ennen kuin voit ottaa sen uudelleen.
+    day: <red>Tämä tehtävä on jäähdytysajalla! Sinun on odotettava vielä <highlight>1 päivä</highlight> ennen kuin voit ottaa sen uudelleen.
+    days: <red>Tämä tehtävä on jäähdytysajalla! Sinun on odotettava vielä <highlight>%DAYS% päivää</highlight> ennen kuin voit ottaa sen uudelleen.
+  profiles:
+    list-current: '<highlight>Nykyinen profiili: <main>%PROFILENAME% (%QUESTPOINTS% tehtäväpistettä)'
+    list-other-heading: '<highlight>Muut profiilit:'
+    list-other-none: '  <main>Sinulla ei ole enempää profiileja.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% tehtäväpistettä)'
+    change-same-profile: <error>Käytät jo kyseistä profiilia!
+    change-profile-doesnt-exist: <error>Kyseistä profiilia ei ole olemassa.
+    changed-successfully: <success>Vaihdoit profiilisi onnistuneesti profiilista %OLDPROFILENAME% profiiliin <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>Profiili nimellä <highlight>%NEWPROFILENAME%</highlight> on jo olemassa.
+    create-invalid-characters: <error>Antamasi profiilin nimi sisältää virheellisiä merkkejä.
+    created-successfully: <success>Loit onnistuneesti profiilin <highlight>%NEWPROFILENAME%</highlight>! Vaihtaaksesi siihen käytä <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>Valitse vastauksesi:</main>'
+    choose-answer-answer-hover-text: <highlight>Klikkaa vastataksesi
+    ended-previous-conversation: <main>Lopetit edellisen keskustelusi!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[PIILOTETTU]
+    description: '    <veryUnimportant>└─ <unimportant>Kuvaus: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Edistyminen: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>Palkinnot:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Riko lohkoja: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Lisää eläimiä: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Ruoki eläimiä: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Poimi esineitä: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Käytä esineitä: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Valmista esineitä: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Toimita esineitä: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Toimita se hahmolle <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>Toimitushahmo ei ole tällä hetkellä saatavilla!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Lumoa esineitä lumouksella %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: Saata <main>%NPCNAME%</main> kohteeseen <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'Kalasta esineitä: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Tapa olentoja: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Suorita tehtävä: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Aseta lohkoja: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Saavu sijaintiin: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: Puhu hahmolle <main>%NAME%
+        npc-not-available: '    <GRAY>Kohdehahmo ei ole tällä hetkellä saatavilla!'
+      triggerCommand:
+        base: 'Tavoite: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Tapa eliittiolento: <main>%ELITEMOBNAME%'
+        any: Tapa mikä tahansa eliittiolento!
+      runCommand:
+        base: 'Suorita komento: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% Sijainti: <main>%COORDINATES% <main>maailmassa %WORLDNAME%'
+      jump:
+        base: Hyppää <main>%AMOUNTOFJUMPS%</main> kertaa
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: Hiivi <main>%AMOUNTOFSNEAKS%</main> kertaa
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Sulata esineitä: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: Avaa haudattuja aarteita
+      shearSheep:
+        base: Keritse <main>%AMOUNTOFSHEEP%</main> lammasta
+      milkCow:
+        base: 'Lypsä <main>%AMOUNTOFCOWS%</main> lehmää'
+      townyReachResidentCount:
+        base: 'Saavuta asukasmäärä: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Saavuta kaupunkimäärä kansakunnallasi: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: Saavuta ammattitaso <main>%AMOUNT%</main> ammatilla <main>%JOB%
+      SlimefunResearch:
+        base: Käytä tutkimukseen
+      ProjectKorraUseAbility:
+        base: 'Käytä kykyä: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Suorita tavoite: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>Seuraavan on oltava %BOOLEANREQUIREMENT%: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>Virhe: muuttujaa <highlight>%VARIABLENAME%</highlight> ei löytynyt. Ilmoita tästä palvelimen omistajalle.'
+      wrong-operator: '<error>Virhe: muuttujan operaattori <highlight>%OPERATOR%/highlight> on virheellinen. Ilmoita tästä palvelimen omistajalle.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>Tehtävä hyväksytty
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Tehtävä suoritettu
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Tehtävä epäonnistui
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: 1 minuutti
+    minutes: '%MINUTES% minuuttia'
+    hour: 1 tunti
+    hours: '%HOURS% tuntia'
+    day: 1 päivä
+    days: '%DAYS% päivää'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>Keskeytä tehtävä <dark_gray>- <dark_red>Oletko varma?
+    button:
+      cancelabort:
+        name: <!i><red>Klikkaa peruuttaaksesi
+        lore:
+        - '<!i><gray>Peruuttaa tehtävän keskeyttämisen '
+      confirmabort:
+        name: <!i><dark_red>Klikkaa keskeyttääksesi tehtävän
+        lore:
+        - '<!i><gray>Keskeyttää tehtävän '
+        - <!i><dark_red>Kaikki edistyminen menetetään!
+  active-quest-info:
+    title: <main>Tehtävän tiedot <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>Keskeytä tehtävä
+        lore:
+        - <!i><red>Klikkaa keskeyttääksesi tehtävän
+      back:
+        name: <!i><red>Takaisin edelliselle sivulle
+  category-take:
+    title: <main>Ota uusi tehtävä
+    button:
+      return:
+        name: <!i><red>Takaisin
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Edellinen sivu
+      forward:
+        name: <!i><gray>Seuraava sivu
+  main-base:
+    title: <main>Tehtävävalikko
+    button:
+      questpoints:
+        name: <!i><main>Tehtäväpisteet
+        lore:
+        - '<!i><gray>Tehtäväpisteesi: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>Aktiiviset tehtävät
+        lore:
+        - <!i><gray>Katso aktiiviset tehtäväsi
+      tab2:
+        name: <!i><main>Ota uusi tehtävä
+        lore:
+        - <!i><gray>Katso saatavilla olevat tehtävät
+  main-active:
+    title: <main>Tehtävävalikko <gray>- <highlight>Aktiiviset tehtävät
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Edellinen sivu
+      forward:
+        name: <!i><gray>Seuraava sivu
+  main-take:
+    title: <main>Tehtävävalikko <gray>- <highlight>Ota uusi tehtävä
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>Klikkaa nähdäksesi saatavilla olevat
+        - <!i><gray>tehtävät kategoriassa
+      back:
+        name: <!i><gray>Edellinen sivu
+      forward:
+        name: <!i><gray>Seuraava sivu
+  npc-available-quests:
+    title: <!i><main>Saatavilla olevat tehtävät
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Edellinen sivu
+      forward:
+        name: <!i><gray>Seuraava sivu
+  quest-preview:
+    title: <main>Tehtävän esikatselu
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>Hyväksy tehtävä
+      decline:
+        name: <!i><red>Hylkää tehtävä

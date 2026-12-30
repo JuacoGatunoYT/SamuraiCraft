@@ -1,0 +1,324 @@
+---
+chat:
+  wrong-command-usage: <error>Feil kommandobruk!
+  missing-permission: '<error>Ingen tillatelse! Påkrevd tillatelse: <highlight>%PERMISSION%'
+  too-many-arguments: <error>For mange argumenter!
+  quest-successfully-accepted: '
+
+    <CENTER><main>[Oppdrag akseptert]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-description: '<main>Oppdragsbeskrivelse: <unimportant>%QUESTDESCRIPTION%'
+  quest-already-accepted: <error>Oppdraget er allerede akseptert.
+  quest-failed: '
+
+    <CENTER><negative>[Oppdrag mislyktes]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-aborted: ''
+  quest-completed-and-rewards-given: '
+
+    <CENTER><positive>[Oppdrag fullført]
+
+    <CENTER><highlight><BOLD>%QUESTNAME%
+
+    <EMPTY>
+
+    '
+  quest-completed-rewards-prefix: '    <highlight>Belønninger:'
+  quest-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+  quest-completed-rewards-suffix: <EMPTY>
+  quest-not-all-requirements-fulfilled: '<negative>Du oppfyller ikke alle kravene dette oppdraget trenger! Krav som fortsatt mangler:'
+  action-not-all-conditions-fulfilled: '<negative>Du oppfyller ikke alle betingelsene denne handlingen trenger! Betingelser som fortsatt mangler:'
+  missing-quest-description: <unimportant>Dette oppdraget har ingen oppdragsbeskrivelse.
+  objectives-label-after-quest-accepting: '<highlight>Mål:'
+  questpoints:
+    query: <main>Du har for øyeblikket <highlight>%QUESTPOINTS%</highlight> oppdragspoeng.
+    none: <error>Det ser ut til at du ikke har noen oppdragspoeng!
+    notify-when-changed:
+      set: <main>Oppdragspoengene dine er satt til <highlight>%NEWQUESTPOINTSAMOUNT%</highlight>.
+      add: <highlight>+%QUESTPOINTSTOADD% <success>oppdragspoeng!
+      remove: <highlight>-%QUESTPOINTSTOREMOVE% <negative>oppdragspoeng!
+  no-quests-accepted: <error>Det ser ut til at du ikke har noen aktive oppdrag!
+  quest-does-not-exist: <error>Oppdraget <highlight>%QUESTNAME%</highlight> finnes ikke!
+  quest-not-found-or-does-not-exist: <error>Oppdraget <highlight>%QUESTNAME%</highlight> ble ikke funnet eller er ikke aktivt!
+  active-quests-label: '<highlight>Aktive oppdrag:'
+  take-disabled: <error>Å akseptere eller forhåndsvise oppdraget <highlight>%QUESTNAME%</highlight> er deaktivert.
+  abort-disabled: <error>Å avbryte oppdraget <highlight>%QUESTNAME%</highlight> er deaktivert.
+  quest-not-active-error: '<error>Feil: <highlight>%QUESTNAME%</highlight> er ikke et aktivt oppdrag!'
+  force-add-active-quest-accepted: <success>Oppdraget ble akseptert (Tvunget).
+  add-active-quest-player-object-not-found: '<warn>Feil: Spillerobjekt ikke funnet. Rapporter dette til plugin-utvikleren.'
+  reached-max-accepts-limit: <red>Du har allerede akseptert dette oppdraget for mange ganger. Du kan bare akseptere det <highlight>%MAXACCEPTS%</highlight> ganger, men du har allerede akseptert det <highlight>%ACCEPTEDAMOUNT%</highlight> ganger.
+  reached-max-fails-limit: <red>Du har allerede mislyktes med dette oppdraget for mange ganger. Du kan bare mislykkes med det <highlight>%MAXFAILS%</highlight> ganger, men du har allerede mislyktes med det <highlight>%FAILEDAMOUNT%</highlight> ganger.
+  reached-max-completions-limit: <red>Du har allerede fullført dette oppdraget for mange ganger. Du kan bare fullføre det <highlight>%MAXCOMPLETIONS%</highlight> ganger, men du har allerede fullført det <highlight>%COMPLETEDAMOUNT%</highlight> ganger.
+  reached-max-active-quests-per-player-limit: <red>Du kan ikke akseptere mer enn <highlight>%MAXACTIVEQUESTSPERPLAYER%</highlight> oppdrag.
+  quest-on-cooldown:
+    minute: <red>Dette oppdraget har nedkjøling! Du må vente <highlight>1 minutt</highlight> til før du kan ta det igjen.
+    minutes: <red>Dette oppdraget har nedkjøling! Du må vente <highlight>%MINUTES% minutter</highlight> til før du kan ta det igjen.
+    hour: <red>Dette oppdraget har nedkjøling! Du må vente <highlight>1 time</highlight> til før du kan ta det igjen.
+    hours: <red>Dette oppdraget har nedkjøling! Du må vente <highlight>%HOURS% timer</highlight> til før du kan ta det igjen.
+    day: <red>Dette oppdraget har nedkjøling! Du må vente <highlight>1 dag</highlight> til før du kan ta det igjen.
+    days: <red>Dette oppdraget har nedkjøling! Du må vente <highlight>%DAYS% dager</highlight> til før du kan ta det igjen.
+  profiles:
+    list-current: '<highlight>Nåværende profil: <main>%PROFILENAME% (%QUESTPOINTS% oppdragspoeng)'
+    list-other-heading: '<highlight>Andre profiler:'
+    list-other-none: '  <main>Du har ingen flere profiler.'
+    list-other: '  <highlight>- <main>%PROFILENAME% (%QUESTPOINTS% oppdragspoeng)'
+    change-same-profile: <error>Du bruker allerede den profilen!
+    change-profile-doesnt-exist: <error>Den profilen finnes ikke.
+    changed-successfully: <success>Du har byttet profil fra %OLDPROFILENAME% til <highlight>%NEWPROFILENAME%</highlight>!
+    create-already-exists: <error>En profil med navnet <highlight>%NEWPROFILENAME%</highlight> finnes allerede.
+    create-invalid-characters: <error>Profilnavnet du oppga inneholder ugyldige tegn.
+    created-successfully: <success>Du har opprettet profilen <highlight>%NEWPROFILENAME%</highlight>! For å bytte til den, bruk <highlight2>/nq profiles change %NEWPROFILENAME%</highlight2>
+  conversations:
+    choose-answer-prefix: '<EMPTY>
+
+      <main>Velg svaret ditt:</main>'
+    choose-answer-answer-hover-text: <highlight>Klikk for å svare
+    ended-previous-conversation: <main>Du har avsluttet den forrige samtalen din!
+    speaker-line-format: '%SPEAKERCOLOR%[%SPEAKER%] <GRAY>%MESSAGE%'
+    answer-option-line-format: ' <main>%OPTIONNUMBER%. <gray>%MESSAGE%'
+  objectives:
+    counter: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVENAME%:'
+    counterForObjectiveObjective: '<highlight>%OBJECTIVEIDWITHSUBID%.</highlight> <main>%OBJECTIVEHOLDERNAME%:'
+    subObjectivePrefixAppend: '    '
+    hidden: <highlight>%OBJECTIVEID%.</highlight> <unimportant><BOLD>[SKJULT]
+    description: '    <veryUnimportant>└─ <unimportant>Beskrivelse: <main>%OBJECTIVEDESCRIPTION%'
+    progress: '    <veryUnimportant>└─ <unimportant>Fremdrift: <main>%ACTIVEOBJECTIVEPROGRESS% / %OBJECTIVEPROGRESSNEEDED%'
+    successfully-completed: '
+
+      <CENTER><success>[Objective Completed]
+
+      <CENTER><highlight><bold>%OBJECTIVENAME%</bold> <RESET><main>(%QUESTNAME%)
+
+      <EMPTY>
+
+      '
+    successfully-completed-rewards-prefix: '    <highlight>Belønninger:'
+    successfully-completed-rewards-rewardformat: '    <highlight> - <unimportant>%reward%'
+    successfully-completed-rewards-suffix: <EMPTY>
+    taskDescription:
+      global:
+        prefix: '    <veryUnimportant>└─ <unimportant>'
+        suffix: ''
+      breakBlocks:
+        base: 'Bryt blokker: <main>%BLOCKTOBREAK%'
+      breed:
+        base: 'Avl mobs: <main>%ENTITYTOBREED%'
+      feedMobs:
+        base: 'Fôr mobs: <main>%ENTITYTOFEED%'
+      tameMobs:
+        base: 'Tame Mobs: <main>%ENTITYTOTAME%'
+      harvest:
+        base: 'Harvest: <main>%CROPTOHARVEST%'
+      pickupItems:
+        base: 'Plukk opp gjenstander: <main>%ITEMTOPICKUPTYPE% %(%%ITEMTOPICKUPNAME%%)%'
+      consumeItems:
+        base: 'Forbruk gjenstander: <main>%ITEMTOCONSUMETYPE% %(%%ITEMTOCONSUMENAME%%)%'
+      craftItems:
+        base: 'Lag gjenstander: <main>%ITEMTOCRAFTTYPE% %(%%ITEMTOCRAFTNAME%%)%'
+      deliverItems:
+        base: 'Lever gjenstander: <main>%ITEMTODELIVERTYPE% %(%%ITEMTODELIVERNAME%%(%'
+        deliver-to-npc: '      <GRAY>Lever det til <WHITE>%NPCNAME%'
+        deliver-to-npc-not-available: '      <GRAY>Leverings-NPC-en er for øyeblikket ikke tilgjengelig!'
+      tradeWithVillager:
+        base: 'Trade with Villager: <main>%ITEMTOTRADETYPE% %(%%ITEMTOTRADENAME%%)%'
+      enchant:
+        base: 'Forheks gjenstander med %ENCHANTMENT%: <main>%ITEMTOENCHANTTYPE% %(%%ITEMTOENCHANTNAME%%(%'
+      escortNPC:
+        base: Eskorter <main>%NPCNAME%</main> til <main>%DESTINATIONNPCNAME%
+      fishItems:
+        base: 'Fisk gjenstander: <main>%ITEMTOFISHTYPE% %(%%ITEMTOFISHNAME%%)%'
+      killMobs:
+        base: 'Drep mobs: <main>%MOBTOKILL%'
+      otherQuest:
+        base: 'Fullfør oppdrag: <main>%OTHERQUESTNAME%'
+      placeBlocks:
+        base: 'Plasser blokker: <main>%BLOCKTOPLACE%'
+      reachLocation:
+        base: 'Nå sted: <main>%LOCATIONNAME%'
+      talkToNPC:
+        base: Snakk med <main>%NAME%
+        npc-not-available: '    <GRAY>Mål-NPC-en er for øyeblikket ikke tilgjengelig!'
+      triggerCommand:
+        base: 'Mål: <main>%TRIGGERNAME%'
+      killEliteMobs:
+        base: 'Drep Elite-mob: <main>%ELITEMOBNAME%'
+        any: Drep en hvilken som helst Elite-mob!
+      runCommand:
+        base: 'Kjør kommando: <main>%COMMANDTORUN%'
+      shootArrow:
+        base: 'Shoot Arrow: <main>%COORDINATES%</main> in world <main>%WORLDNAME%</main> within <main>%RADIUS%</main> blocks'
+      interact:
+        base: '%INTERACTTYPE% sted: <main>%COORDINATES% <main>i verdenen %WORLDNAME%'
+      jump:
+        base: Hopp <main>%AMOUNTOFJUMPS%</main> ganger
+      objective:
+        base: '%OBJECTIVEHOLDERNAME%'
+      sneak:
+        base: Snik <main>%AMOUNTOFSNEAKS%</main> ganger
+      die:
+        base: 'Die: <main>%DAMAGETYPE%'
+      smelt:
+        base: 'Smelt gjenstander: <main>%ITEMTOSMELTTYPE% %(%%ITEMTOSMELTNAME%%)%'
+      brewItems:
+        base: 'Brew Items: <main>%ITEMTOBREWTYPE% %(%%ITEMTOBREWNAME%%)%'
+      smithItems:
+        base: 'Smith Items: <main>%ITEMTOSMITHTYPE% %(%%ITEMTOSMITHNAME%%)%'
+      openBuriedTreasure:
+        base: Åpne begravde skatter
+      shearSheep:
+        base: Klipp <main>%AMOUNTOFSHEEP%</main> sauer
+      milkCow:
+        base: 'Melk <main>%AMOUNTOFCOWS%</main> kyr'
+      townyReachResidentCount:
+        base: 'Nå antall innbyggere: <main>%AMOUNT%'
+      townyNationReachTownCount:
+        base: 'Nå antall byer med nasjonen din: <main>%AMOUNT%'
+      jobsRebornReachJobLevel:
+        base: Nå jobbnivå <main>%AMOUNT%</main> med jobben <main>%JOB%
+      SlimefunResearch:
+        base: Bruk på forskning
+      ProjectKorraUseAbility:
+        base: 'Bruk evne: <main>%ABILITY%'
+      BetonQuestCompleteObjective:
+        base: 'Fullfør mål: <main>%BETONQUESTOBJECTIVENAME%'
+  conditions:
+    boolean:
+      not-fulfilled: '<warn>Følgende må være %BOOLEANREQUIREMENT%: <highlight>%VARIABLESINGULAR%</highlight>.'
+      variable-not-found: '<error>Feil: variabelen <highlight>%VARIABLENAME%</highlight> ble ikke funnet. Rapporter dette til servereieren.'
+      wrong-operator: '<error>Feil: variabeloperatoren <highlight>%OPERATOR%/highlight> er ugyldig. Rapporter dette til servereieren.'
+objective-tracking:
+  actionbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+  bossbar-progress-update:
+    default: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<positive>%ACTIVEOBJECTIVEPROGRESS% <unimportant>/ <main>%OBJECTIVEPROGRESSNEEDED% <unimportant>- <highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+    only-one-max-progress: <positive>%QUESTNAME%</positive> <unimportant>- <main>%OBJECTIVENAME%</main> <unimportant>(<highlight>%OBJECTIVEPROGRESSPERCENTAGE%%<unimportant>)
+titles:
+  quest-accepted:
+    title: <main>Oppdrag akseptert
+    subtitle: <highlight>%QUESTNAME%
+  quest-completed:
+    title: <positive>Oppdrag fullført
+    subtitle: <highlight>%QUESTNAME%
+  quest-failed:
+    title: <negative>Oppdrag mislyktes
+    subtitle: <highlight>%QUESTNAME%
+placeholders:
+  questcooldownleftformatted:
+    prefix: ''
+    minute: 1 minutt
+    minutes: '%MINUTES% minutter'
+    hour: 1 time
+    hours: '%HOURS% timer'
+    day: 1 dag
+    days: '%DAYS% dager'
+    no-cooldown: ''
+gui:
+  abort-quest-confirm:
+    title: <!i><red>Avbryt oppdrag <dark_gray>- <dark_red>Er du sikker?
+    button:
+      cancelabort:
+        name: <!i><red>Klikk for å avbryte
+        lore:
+        - '<!i><gray>Avbryter avslutningen av oppdraget '
+      confirmabort:
+        name: <!i><dark_red>Klikk for å avbryte oppdrag
+        lore:
+        - '<!i><gray>Avbryter oppdraget '
+        - <!i><dark_red>All fremdrift vil gå tapt!
+  active-quest-info:
+    title: <main>Oppdragsinfo <gray>- <green>%QUESTNAME%
+    button:
+      infobook:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      abort:
+        name: <!i><red>Avbryt oppdrag
+        lore:
+        - <!i><red>Klikk for å avbryte oppdrag
+      back:
+        name: <!i><red>Tilbake til forrige side
+  category-take:
+    title: <main>Ta nytt oppdrag
+    button:
+      return:
+        name: <!i><red>Tilbake
+      quests:
+        name: <!i><!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Neste side
+  main-base:
+    title: <main>Oppdragsmeny
+    button:
+      questpoints:
+        name: <!i><main>Oppdragspoeng
+        lore:
+        - '<!i><gray>Oppdragspoengene dine: <yellow>%QUESTPOINTS%'
+      tab1:
+        name: <!i><main>Aktive oppdrag
+        lore:
+        - <!i><gray>Se de aktive oppdragene dine
+      tab2:
+        name: <!i><main>Ta et nytt oppdrag
+        lore:
+        - <!i><gray>Se tilgjengelige oppdrag
+  main-active:
+    title: <main>Oppdragsmeny <gray>- <highlight>Aktive oppdrag
+    button:
+      quests:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Neste side
+  main-take:
+    title: <main>Oppdragsmeny <gray>- <highlight>Ta et nytt oppdrag
+    button:
+      categories:
+        name: <!i><yellow>%CATEGORYNAME%
+        lore:
+        - <!i><gray>Klikk for å se tilgjengelige
+        - <!i><gray>oppdrag i kategorien
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Neste side
+  npc-available-quests:
+    title: <!i><main>Tilgjengelige oppdrag
+    button:
+      quest:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      back:
+        name: <!i><gray>Forrige side
+      forward:
+        name: <!i><gray>Neste side
+  quest-preview:
+    title: <main>Forhåndsvisning av oppdrag
+    button:
+      info:
+        name: <!i><green>%QUESTNAME%
+        lore:
+        - <!i><gray>%QUESTDESCRIPTION%
+      accept:
+        name: <!i><green>Aksepter oppdrag
+      decline:
+        name: <!i><red>Avslå oppdrag

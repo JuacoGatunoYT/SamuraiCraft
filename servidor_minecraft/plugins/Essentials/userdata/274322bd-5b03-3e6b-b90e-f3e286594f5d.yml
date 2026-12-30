@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.219.214.47
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1798596172854
+  login: 1798595745205
+money: '0'
+last-account-name: Wilstone_
+lastlocation:
+  world: b0e5307d-c072-41e2-b34d-fdf66f67a14c
+  world-name: world
+  x: -434.8830836292935
+  y: 69.4
+  z: -96.68165183187412
+  yaw: 142.383544921875
+  pitch: 14.491327285766602
+logoutlocation:
+  world: d3be1e22-eba5-4ead-94a5-d4e6eb0177b1
+  world-name: spawn
+  x: -8.368138376837756
+  y: 120.0
+  z: -7.049255483441511
+  yaw: -24.322174072265625
+  pitch: 38.363426208496094

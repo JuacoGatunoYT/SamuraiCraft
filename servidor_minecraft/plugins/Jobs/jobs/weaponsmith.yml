@@ -1,0 +1,155 @@
+﻿Weaponsmith:
+  fullname: Weaponsmith
+  shortname: W
+  FullDescription:
+  - "Earns money from crafting and repairing weapons."
+  ChatColour: DARK_PURPLE
+  chat-display: full
+  max-level: 200
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Quests:
+    '1':
+      Name: War never ends
+      Objectives:
+      - Craft;wooden_sword;2
+      - Craft;iron_chestplate;2
+      - Craft;gold_leggings;2
+      RewardCommands:
+      - eco give [playerName] 100
+      - msg [playerName] Completed quest!
+      RewardDesc:
+      - Craft weapons and get money
+      - Get 100 for this!
+  Gui:
+    ItemStack: crafting_table
+  Craft:
+    wooden_sword:
+      income: 0.834
+      points: 0.834
+      experience: 1.668
+    leather_boots:
+      income: 2.502
+      points: 2.502
+      experience: 3.336
+    leather_chestplate:
+      income: 3.336
+      points: 3.336
+      experience: 6.672
+    leather_helmet:
+      income: 2.085
+      points: 2.085
+      experience: 4.17
+    leather_leggings:
+      income: 2.919
+      points: 2.919
+      experience: 5.838
+    iron_sword:
+      income: 3.336
+      points: 3.336
+      experience: 6.672
+    iron_boots:
+      income: 6.672
+      points: 6.672
+      experience: 13.344
+    iron_chestplate:
+      income: 13.344
+      points: 13.344
+      experience: 26.688
+    iron_helmet:
+      income: 8.34
+      points: 8.34
+      experience: 16.68
+    iron_leggings:
+      income: 11.676
+      points: 11.676
+      experience: 23.352
+    gold_sword:
+      income: 5.004
+      points: 5.004
+      experience: 10.008
+    gold_boots:
+      income: 10.008
+      points: 10.008
+      experience: 20.016
+    gold_chestplate:
+      income: 20.016
+      points: 20.016
+      experience: 40.032
+    gold_helmet:
+      income: 12.51
+      points: 12.51
+      experience: 25.02
+    gold_leggings:
+      income: 17.514
+      points: 17.514
+      experience: 35.028
+    diamond_sword:
+      income: 6.672
+      points: 6.672
+      experience: 13.344
+    diamond_pickaxe:
+      income: 10.008
+      points: 10.008
+      experience: 20.016
+    diamond_axe:
+      income: 10.008
+      points: 10.008
+      experience: 20.016
+    diamond_helmet:
+      income: 16.68
+      points: 16.68
+      experience: 33.36
+    diamond_chestplate:
+      income: 26.688
+      points: 26.688
+      experience: 53.376
+    diamond_leggings:
+      income: 23.352
+      points: 23.352
+      experience: 33.36
+    diamond_boots:
+      income: 13.344
+      points: 13.344
+      experience: 26.688
+    turtle_helmet:
+      income: 16.68
+      points: 16.68
+      experience: 33.36
+  Repair:
+    wood_sword:
+      income: 0.834
+      points: 0.834
+      experience: 0.834
+    iron_sword:
+      income: 1.668
+      points: 1.668
+      experience: 1.668
+    gold_sword:
+      income: 2.502
+      points: 2.502
+      experience: 2.502
+    diamond_sword:
+      income: 3.336
+      points: 3.336
+      experience: 3.336
+  Smelt:
+    iron_ingot:
+      income: 1.0842
+      points: 1.0842
+      experience: 1.668
+    gold_ingot:
+      income: 4.17
+      points: 4.17
+      experience: 8.34
+    diamond:
+      income: 5.838
+      points: 5.838
+      experience: 16.68
+

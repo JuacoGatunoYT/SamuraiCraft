@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.119.55.116
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1798597586611
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1798597592854
+  login: 1798594827224
+money: '0'
+last-account-name: _juaco1891
+lastlocation:
+  world: e129e7fc-4067-4b8c-8c02-7990784f36d1
+  world-name: LL12
+  x: 415.5600695645007
+  y: 123.0
+  z: -11.361907256944196
+  yaw: 125.2822265625
+  pitch: 20.249971389770508
+logoutlocation:
+  world: d3be1e22-eba5-4ead-94a5-d4e6eb0177b1
+  world-name: spawn
+  x: 15.502961620450508
+  y: 120.0
+  z: 0.4972519742048065
+  yaw: 90.75566101074219
+  pitch: 12.235886573791504

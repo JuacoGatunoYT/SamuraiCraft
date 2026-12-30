@@ -1,0 +1,851 @@
+menu_title: '          &#9660EFPlaytime &8| &0Menu'
+open_command:
+  - playtime
+  - ptime
+open_commands:
+  - '[sound] BLOCK_NOTE_BLOCK_PLING'
+size: 54
+items:
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 0-7
+    - 45-48
+    - 49-52
+    display_name: ' '
+
+  'info':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTcxYTIyODVjOTFjNmM3Mjc0NzYwNDgxOWVlNTIyM2E5MGFhNTFlNmU3OWU0ZjlhZjY2MjhlYzhmMGRkN2RmYyJ9fX0=
+    display_name: '&#9660EF&lTiempo &8| &#9660EFInfo'
+    slot: 8
+    lore:
+    - "&8ɪɴғᴏʀᴍᴀᴄɪóɴ"
+    - " "
+    - " &fEl menú de tiempo es una forma"
+    - " &afácil de canjear premios &fbasada"
+    - " &ben las horas &fque juegas aquí."
+    - " &fMientras más juegues, más"
+    - " &frecompensas podrás desbloquear!"
+    - " "
+    - " &fRevisa tu tiempo jugado y reclama"
+    - " &ftus premios bien merecidos."
+    - " "
+    - "&aplay.yourserver.com"
+  
+  'user':
+    material: head-%player_name%
+    update: true
+    display_name: '&f%player_name% &8| &#9660EFEstadísticas'
+    slot: 53
+    lore:
+    - "&8ᴇsᴛᴀᴅísᴛɪᴄᴀs"
+    - " "
+    - " &8• &#9660EFTiempo jugado: &a%statistic_hours_played%h"
+    - " "
+
+  'exit_button':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+    display_name: '&cSalir &8(&c✘&8)'
+    slot: 49
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[message] &#9660EF&lPLAYTIME &7• &cCerrando menú...'
+      - '[close]'
+  
+  'next_button':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNmYzUyMjY0ZDhhZDllNjU0ZjQxNWJlZjAxYTIzOTQ3ZWRiY2NjY2Y2NDkzNzMyODliZWE0ZDE0OTU0MWY3MCJ9fX0=
+    display_name: '&aSiguiente &8(&a→&8)'
+    slot: 50
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] playtime_es2'
+    
+##################
+#
+# Playtime #1
+#
+##################
+
+  'playtime-1-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#FFB6C12 Horas &8(&#FFB6C1⌚&8)'
+    slot: 20
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 1'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFB6C1Requisitos:"
+    - " &8• &fHoras &8→ &#FFB6C12h"
+    - " "
+    - "&8&l| &#FFB6C1Premios:"
+    - " &8• &fDinero &8→ &a$1.000"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-1-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#FFB6C12 Horas &8(&#FFB6C1⌚&8)'
+    slot: 20
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 2'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFB6C1Requisitos:"
+    - " &8• &fHoras &8→ &#FFB6C12h"
+    - " "
+    - "&8&l| &#FFB6C1Premios:"
+    - " &8• &fDinero &8→ &a$1.000"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#FFB6C12 Horas!'
+      - '[console] eco give %player_name% 1000'
+      - '[meta] set PlayTimeOrion INTEGER 1'
+      - '[refresh]'
+
+  'playtime-1-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#FFB6C12 Horas &8(&#FFB6C1⌚&8)'
+    slot: 20
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFB6C1Requisitos:"
+    - " &8• &fHoras &8→ &#FFB6C12h"
+    - " "
+    - "&8&l| &#FFB6C1Premios:"
+    - " &8• &fDinero &8→ &a$1.000"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #2
+#
+##################
+
+  'playtime-2-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#AED6F14 Horas &8(&#AED6F1⌚&8)'
+    slot: 21
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 2'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#AED6F1Requisitos:"
+    - " &8• &fHoras &8→ &#AED6F14h"
+    - " "
+    - "&8&l| &#AED6F1Premios:"
+    - " &8• &fDinero &8→ &a$2.500"
+    - " &8• &fDiamante &8→ &b+15"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-2-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#AED6F14 Horas &8(&#AED6F1⌚&8)'
+    slot: 21
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 4'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#AED6F1Requisitos:"
+    - " &8• &fHoras &8→ &#AED6F14h"
+    - " "
+    - "&8&l| &#AED6F1Premios:"
+    - " &8• &fDinero &8→ &a$2.500"
+    - " &8• &fDiamante &8→ &b+15"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#AED6F14 Horas!'
+      - '[console] eco give %player_name% 2500'
+      - '[console] give %player_name% diamond 15'
+      - '[meta] set PlayTimeOrion INTEGER 2'
+      - '[refresh]'
+
+  'playtime-2-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#AED6F14 Horas &8(&#AED6F1⌚&8)'
+    slot: 21
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#AED6F1Requisitos:"
+    - " &8• &fHoras &8→ &#AED6F14h"
+    - " "
+    - "&8&l| &#AED6F1Premios:"
+    - " &8• &fDinero &8→ &a$2.500"
+    - " &8• &fDiamante &8→ &b+15"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #3
+#
+##################
+
+  'playtime-3-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#FFCCCB6 Horas &8(&#FFCCCB⌚&8)'
+    slot: 22
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 3'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFCCCBRequisitos:"
+    - " &8• &fHoras &8→ &#FFCCCB6h"
+    - " "
+    - "&8&l| &#FFCCCBPremios:"
+    - " &8• &fDinero &8→ &a$4.000"
+    - " &8• &fEsmeralda &8→ &a+8"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-3-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#FFCCCB6 Horas &8(&#FFCCCB⌚&8)'
+    slot: 22
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 6'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFCCCBRequisitos:"
+    - " &8• &fHoras &8→ &#FFCCCB6h"
+    - " "
+    - "&8&l| &#FFCCCBPremios:"
+    - " &8• &fDinero &8→ &a$4.000"
+    - " &8• &fEsmeralda &8→ &a+8"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#FFCCCB6 Horas!'
+      - '[console] eco give %player_name% 4000'
+      - '[console] give %player_name% emerald 8'
+      - '[meta] set PlayTimeOrion INTEGER 3'
+      - '[refresh]'
+
+  'playtime-3-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#FFCCCB6 Horas &8(&#FFCCCB⌚&8)'
+    slot: 22
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFCCCBRequisitos:"
+    - " &8• &fHoras &8→ &#FFCCCB6h"
+    - " "
+    - "&8&l| &#FFCCCBPremios:"
+    - " &8• &fDinero &8→ &a$4.000"
+    - " &8• &fEsmeralda &8→ &a+8"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #4
+#
+##################
+
+  'playtime-4-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#FFE0B28 Horas &8(&#FFE0B2⌚&8)'
+    slot: 23
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 4'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFE0B2Requisitos:"
+    - " &8• &fHoras &8→ &#FFE0B28h"
+    - " "
+    - "&8&l| &#FFE0B2Premios:"
+    - " &8• &fDinero &8→ &a$6.000"
+    - " &8• &fLingote de Netherita &8→ &d+2"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-4-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#FFE0B28 Horas &8(&#FFE0B2⌚&8)'
+    slot: 23
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 8'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFE0B2Requisitos:"
+    - " &8• &fHoras &8→ &#FFE0B28h"
+    - " "
+    - "&8&l| &#FFE0B2Premios:"
+    - " &8• &fDinero &8→ &a$6.000"
+    - " &8• &fLingote de Netherita &8→ &d+2"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#FFE0B28 Horas!'
+      - '[console] eco give %player_name% 6000'
+      - '[console] give %player_name% netherite_ingot 2'
+      - '[meta] set PlayTimeOrion INTEGER 4'
+      - '[refresh]'
+
+  'playtime-4-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#FFE0B28 Horas &8(&#FFE0B2⌚&8)'
+    slot: 23
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFE0B2Requisitos:"
+    - " &8• &fHoras &8→ &#FFE0B28h"
+    - " "
+    - "&8&l| &#FFE0B2Premios:"
+    - " &8• &fDinero &8→ &a$6.000"
+    - " &8• &fLingote de Netherita &8→ &d+2"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #5
+#
+##################
+
+  'playtime-5-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#E1BEE710 Horas &8(&#E1BEE7⌚&8)'
+    slot: 24
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 5'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#E1BEE7Requisitos:"
+    - " &8• &fHoras &8→ &#E1BEE710h"
+    - " "
+    - "&8&l| &#E1BEE7Premios:"
+    - " &8• &fDinero &8→ &a$8.500"
+    - " &8• &fÉlitros &8→ &5+1"
+    - " &8• &fCaja Shulker &8→ &d+1"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-5-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#E1BEE710 Horas &8(&#E1BEE7⌚&8)'
+    slot: 24
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 10'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#E1BEE7Requisitos:"
+    - " &8• &fHoras &8→ &#E1BEE710h"
+    - " "
+    - "&8&l| &#E1BEE7Premios:"
+    - " &8• &fDinero &8→ &a$8.500"
+    - " &8• &fÉlitros &8→ &5+1"
+    - " &8• &fCaja Shulker &8→ &d+1"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#E1BEE710 Horas!'
+      - '[console] eco give %player_name% 8500'
+      - '[console] give %player_name% elytra 1'
+      - '[console] give %player_name% shulker_box 1'
+      - '[meta] set PlayTimeOrion INTEGER 5'
+      - '[refresh]'
+
+  'playtime-5-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#E1BEE710 Horas &8(&#E1BEE7⌚&8)'
+    slot: 24
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#E1BEE7Requisitos:"
+    - " &8• &fHoras &8→ &#E1BEE710h"
+    - " "
+    - "&8&l| &#E1BEE7Premios:"
+    - " &8• &fDinero &8→ &a$8.500"
+    - " &8• &fÉlitros &8→ &5+1"
+    - " &8• &fCaja Shulker &8→ &d+1"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #6
+#
+##################
+
+  'playtime-6-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#B5FFCA12 Horas &8(&#B5FFCA⌚&8)'
+    slot: 29
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 6'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#B5FFCARequisitos:"
+    - " &8• &fHoras &8→ &#B5FFCA12h"
+    - " "
+    - "&8&l| &#B5FFCAPremios:"
+    - " &8• &fDinero &8→ &a$12.000"
+    - " &8• &fLibro de Reparación &8→ &e+1"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-6-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#B5FFCA12 Horas &8(&#B5FFCA⌚&8)'
+    slot: 29
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 12'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#B5FFCARequisitos:"
+    - " &8• &fHoras &8→ &#B5FFCA12h"
+    - " "
+    - "&8&l| &#B5FFCAPremios:"
+    - " &8• &fDinero &8→ &a$12.000"
+    - " &8• &fLibro de Reparación &8→ &e+1"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#B5FFCA12 Horas!'
+      - '[console] eco give %player_name% 12000'
+      - '[console] minecraft:give %player_name% enchanted_book[stored_enchantments={mending:1}] 1'
+      - '[meta] set PlayTimeOrion INTEGER 6'
+      - '[refresh]'
+
+  'playtime-6-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#B5FFCA12 Horas &8(&#B5FFCA⌚&8)'
+    slot: 29
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#B5FFCARequisitos:"
+    - " &8• &fHoras &8→ &#B5FFCA12h"
+    - " "
+    - "&8&l| &#B5FFCAPremios:"
+    - " &8• &fDinero &8→ &a$12.000"
+    - " &8• &fLibro de Reparación &8→ &e+1"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #7
+#
+##################
+
+  'playtime-7-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#FFF2CC14 Horas &8(&#FFF2CC⌚&8)'
+    slot: 30
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 7'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFF2CCRequisitos:"
+    - " &8• &fHoras &8→ &#FFF2CC14h"
+    - " "
+    - "&8&l| &#FFF2CCPremios:"
+    - " &8• &fDinero &8→ &a$16.000"
+    - " &8• &fBaúl de Ender &8→ &5+1"
+    - " &8• &fManzana Dorada &8→ &6+5"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-7-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#FFF2CC14 Horas &8(&#FFF2CC⌚&8)'
+    slot: 30
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 14'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFF2CCRequisitos:"
+    - " &8• &fHoras &8→ &#FFF2CC14h"
+    - " "
+    - "&8&l| &#FFF2CCPremios:"
+    - " &8• &fDinero &8→ &a$16.000"
+    - " &8• &fBaúl de Ender &8→ &5+1"
+    - " &8• &fManzana Dorada &8→ &6+5"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#FFF2CC14 Horas!'
+      - '[console] eco give %player_name% 16000'
+      - '[console] give %player_name% ender_chest 1'
+      - '[console] give %player_name% golden_apple 5'
+      - '[meta] set PlayTimeOrion INTEGER 7'
+      - '[refresh]'
+
+  'playtime-7-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#FFF2CC14 Horas &8(&#FFF2CC⌚&8)'
+    slot: 30
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFF2CCRequisitos:"
+    - " &8• &fHoras &8→ &#FFF2CC14h"
+    - " "
+    - "&8&l| &#FFF2CCPremios:"
+    - " &8• &fDinero &8→ &a$16.000"
+    - " &8• &fBaúl de Ender &8→ &5+1"
+    - " &8• &fManzana Dorada &8→ &6+5"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #8
+#
+##################
+
+  'playtime-8-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#FFB3BA16 Horas &8(&#FFB3BA⌚&8)'
+    slot: 31
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 8'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFB3BARequisitos:"
+    - " &8• &fHoras &8→ &#FFB3BA16h"
+    - " "
+    - "&8&l| &#FFB3BAPremios:"
+    - " &8• &fDinero &8→ &a$20.000"
+    - " &8• &fFaro &8→ &e+1"
+    - " &8• &fTótem de Inmortalidad &8→ &6+1"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-8-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#FFB3BA16 Horas &8(&#FFB3BA⌚&8)'
+    slot: 31
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 16'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFB3BARequisitos:"
+    - " &8• &fHoras &8→ &#FFB3BA16h"
+    - " "
+    - "&8&l| &#FFB3BAPremios:"
+    - " &8• &fDinero &8→ &a$20.000"
+    - " &8• &fFaro &8→ &e+1"
+    - " &8• &fTótem de Inmortalidad &8→ &6+1"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#FFB3BA16 Horas!'
+      - '[console] eco give %player_name% 20000'
+      - '[console] give %player_name% beacon 1'
+      - '[console] give %player_name% totem_of_undying 1'
+      - '[meta] set PlayTimeOrion INTEGER 8'
+      - '[refresh]'
+
+  'playtime-8-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#FFB3BA16 Horas &8(&#FFB3BA⌚&8)'
+    slot: 31
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#FFB3BARequisitos:"
+    - " &8• &fHoras &8→ &#FFB3BA16h"
+    - " "
+    - "&8&l| &#FFB3BAPremios:"
+    - " &8• &fDinero &8→ &a$20.000"
+    - " &8• &fFaro &8→ &e+1"
+    - " &8• &fTótem de Inmortalidad &8→ &6+1"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #9
+#
+##################
+
+  'playtime-9-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#D4D4FF18 Horas &8(&#D4D4FF⌚&8)'
+    slot: 32
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 9'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#D4D4FFRequisitos:"
+    - " &8• &fHoras &8→ &#D4D4FF18h"
+    - " "
+    - "&8&l| &#D4D4FFPremios:"
+    - " &8• &fDinero &8→ &a$25.000"
+    - " &8• &fEstrella del Nether &8→ &f+2"
+    - " &8• &fCaja Shulker &8→ &d+2"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-9-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#D4D4FF18 Horas &8(&#D4D4FF⌚&8)'
+    slot: 32
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 18'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#D4D4FFRequisitos:"
+    - " &8• &fHoras &8→ &#D4D4FF18h"
+    - " "
+    - "&8&l| &#D4D4FFPremios:"
+    - " &8• &fDinero &8→ &a$25.000"
+    - " &8• &fEstrella del Nether &8→ &f+2"
+    - " &8• &fCaja Shulker &8→ &d+2"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#D4D4FF18 Horas!'
+      - '[console] eco give %player_name% 25000'
+      - '[console] give %player_name% nether_star 2'
+      - '[console] give %player_name% shulker_box 2'
+      - '[meta] set PlayTimeOrion INTEGER 9'
+      - '[refresh]'
+
+  'playtime-9-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#D4D4FF18 Horas &8(&#D4D4FF⌚&8)'
+    slot: 32
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#D4D4FFRequisitos:"
+    - " &8• &fHoras &8→ &#D4D4FF18h"
+    - " "
+    - "&8&l| &#D4D4FFPremios:"
+    - " &8• &fDinero &8→ &a$25.000"
+    - " &8• &fEstrella del Nether &8→ &f+2"
+    - " &8• &fCaja Shulker &8→ &d+2"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"
+
+##################
+#
+# Playtime #10
+#
+##################
+
+  'playtime-10-unlocked':
+    material: LIME_CANDLE
+    update: true
+    priority: 1
+    display_name: '&fTiempo &7⏵ &#F8BBD920 Horas &8(&#F8BBD9⌚&8)'
+    slot: 33
+    view_requirement:
+      requirements:
+        meta:
+          type: javascript
+          expression: '%deluxemenus_meta_PlayTimeOrion_INTEGER% >= 10'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#F8BBD9Requisitos:"
+    - " &8• &fHoras &8→ &#F8BBD920h"
+    - " "
+    - "&8&l| &#F8BBD9Premios:"
+    - " &8• &fDinero &8→ &a$35.000"
+    - " &8• &fCabeza de Dragón &8→ &5+1"
+    - " &8• &fÉlitros &8→ &5+1"
+    - " &8• &fCaja Shulker &8→ &d+3"
+    - " "
+    - "&#9FFFA2⏩ Desbloqueado"
+
+  'playtime-10-available':
+    material: YELLOW_CANDLE
+    update: true
+    priority: 2
+    display_name: '&fTiempo &7⏵ &#F8BBD920 Horas &8(&#F8BBD9⌚&8)'
+    slot: 33
+    view_requirement:
+      requirements:
+        hours:
+          type: javascript
+          expression: '%statistic_hours_played% >= 20'
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#F8BBD9Requisitos:"
+    - " &8• &fHoras &8→ &#F8BBD920h"
+    - " "
+    - "&8&l| &#F8BBD9Premios:"
+    - " &8• &fDinero &8→ &a$35.000"
+    - " &8• &fCabeza de Dragón &8→ &5+1"
+    - " &8• &fÉlitros &8→ &5+1"
+    - " &8• &fCaja Shulker &8→ &d+3"
+    - " "
+    - "&#FAFF9F⏩ Click para reclamar"
+    click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &#9660EF&lPLAYTIME &7• &aHas canjeado tu recompensa de &#F8BBD920 Horas!'
+      - '[console] eco give %player_name% 35000'
+      - '[console] give %player_name% dragon_head 1'
+      - '[console] give %player_name% elytra 1'
+      - '[console] give %player_name% shulker_box 3'
+      - '[meta] set PlayTimeOrion INTEGER 10'
+      - '[refresh]'
+
+  'playtime-10-locked':
+    material: RED_CANDLE
+    update: true
+    priority: 3
+    display_name: '&fTiempo &7⏵ &#F8BBD920 Horas &8(&#F8BBD9⌚&8)'
+    slot: 33
+    lore:
+    - "&8ʀᴇᴄᴏᴍᴘᴇɴsᴀs"
+    - " "
+    - "&8&l| &#F8BBD9Requisitos:"
+    - " &8• &fHoras &8→ &#F8BBD920h"
+    - " "
+    - "&8&l| &#F8BBD9Premios:"
+    - " &8• &fDinero &8→ &a$35.000"
+    - " &8• &fCabeza de Dragón &8→ &5+1"
+    - " &8• &fÉlitros &8→ &5+1"
+    - " &8• &fCaja Shulker &8→ &d+3"
+    - " "
+    - "&#FF8B8B⏩ Bloqueado"

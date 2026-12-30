@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:camel_husk_spawn_egg": 3,
+      "minecraft:stone_sword": 9
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 52141,
+      "minecraft:walk_one_cm": 9894,
+      "minecraft:leave_game": 3,
+      "minecraft:horse_one_cm": 578080,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 40,
+      "minecraft:play_time": 52141,
+      "minecraft:damage_dealt": 380,
+      "minecraft:jump": 143,
+      "minecraft:time_since_death": 52141,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 15458,
+      "minecraft:fall_one_cm": 3315,
+      "minecraft:total_world_time": 52141,
+      "minecraft:fly_one_cm": 44098,
+      "minecraft:crouch_one_cm": 981,
+      "minecraft:sneak_time": 260
+    },
+    "minecraft:dropped": {
+      "minecraft:stone_sword": 1
+    },
+    "minecraft:killed": {
+      "minecraft:camel_husk": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_sword": 1,
+      "minecraft:rotten_flesh": 3
+    }
+  },
+  "DataVersion": 4903
+}

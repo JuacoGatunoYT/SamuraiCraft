@@ -1,0 +1,1735 @@
+prefix: <gradient:#55ffff:#55ff55>CataMines</gradient> <dark_gray>»<reset>
+mine.warning: <aqua><mine> <gray>resets in <green><time><gray>!
+mine.reset: <aqua><mine> <gray>has been reset!
+mine.countdown: <green><time>
+mine.hit: <bar>
+mine.hit-many: <bar> <gray><hp>/<max-hp>
+mine.full-inventory: <red>Your inventory is full!
+mine.suspended: <red>This mine is closed right now.
+mine.suspended-admin: '<red>Mine <mine> has problems: <white>/cm reload <mine>'
+mine.hologram:
+- <mine.display-name>
+- <dark_gray><st>                    </st>
+- <gray>Resets in <green><mine.next-reset>
+update.available: <prefix> <gray>CataMines <green><version><gray> is out, you have <current>. <click:open_url:'https://catalysmrl.github.io/CataMines/download/'><hover:show_text:'<gray>Open the download page'><aqua><u>Download</u></hover></click>
+time.short.day: d
+time.short.hour: h
+time.short.minute: m
+time.short.second: s
+time.long.separator: ' '
+time.long.day.1: 1 day
+time.long.day.other: <n> days
+time.long.hour.1: 1 hour
+time.long.hour.other: <n> hours
+time.long.minute.1: 1 minute
+time.long.minute.other: <n> minutes
+time.long.second.1: 1 second
+time.long.second.other: <n> seconds
+error.save-failed: <prefix> <red>Could not save mine <mine>! Check the console.
+error.delete-failed: <prefix> <red>Could not delete the file of mine <mine>! Check the console.
+error.only-players: <prefix> <red>Only players can use this command.
+error.no-permission: <prefix> <red>You don't have permission to do that.
+error.no-nbt-permission: <prefix> <red>Blocks with NBT ({...}) need the permission catamines-admin.nbt.
+error.mine-not-found: <prefix> <red>That mine doesn't exist.
+error.invalid-target: <prefix> <gold><target> <red>isn't a valid target.
+error.no-mines: <prefix> <gray>There are no mines yet. Create one with <aqua>/cm create \<mine><gray>.
+error.no-pending-confirmation: <prefix> <gray>You have nothing to confirm.
+error.command-failed: <prefix> <red>Something went wrong for <gold><target><red>. Check the console.
+command.help.header: <bold><gradient:#55ffff:#55ff55>CataMines</gradient></bold>
+command.help.version-hover: <gray>Version <green><version>
+command.help.entry: <aqua>/cm <white><command> <dark_gray>▸ <gray><italic><description>
+command.help.entry-hover: <dark_gray>Click to type it
+command.help.footer: <previous> <gray><page>/<pages> <next>
+command.help.previous: «
+command.help.next: »
+command.help.page-hover: <gray>Page <page>
+command.help.no-access: <gray>Running version <green><version><gray>.
+command.help.unknown-command: <prefix> <gold><command> <red>isn't a command. See <aqua>/cm help<red>.
+command.help.command-description: <gray><italic><description>
+command.help.description: Lists the commands, or shows how to use one.
+command.help.summary: Lists the commands
+command.help.usage: /cm help [page|command]
+command.pages.footer: <previous> <gray>Page <page> of <pages> <next>
+command.list.header: <bold><gradient:#55ffff:#55ff55>Mines</gradient></bold> <dark_gray>(<gray><count><dark_gray>)
+command.list.entry: <aqua><mine> <dark_gray>▸ <display-name> <dark_gray>| <green><percent>% <gray>left
+command.list.entry-suspended: <red>✖ <mine> <dark_gray>▸ <display-name> <dark_gray>| <red>suspended, <problems> <problems:problem:problems>
+command.list.entry-broken: <red>✖ <mine> <dark_gray>▸ <red>file has errors, not loaded
+command.list.entry-hover: <gray>Click for the details of <aqua><mine>
+command.list.broken-hover: <gray>Click to load <aqua><mine> <gray>again
+command.list.description: Lists all mines, how much is left of them, and which can't run.
+command.list.summary: Lists all mines
+command.list.usage: /cm list [page]
+command.stats.header: '<prefix> <aqua><player> <gray>mined <green><blocks> <gray>blocks:'
+command.stats.entry: '<gray>- <aqua><mine><gray>: <green><blocks>'
+command.stats.none: <prefix> <aqua><player> <gray>hasn't mined in any mine yet.
+command.stats.unknown-player: <prefix> <red>No player called <player> has played here.
+command.stats.description: Shows how many blocks a player mined, in total and per mine.
+command.stats.summary: A player's mined blocks
+command.stats.usage: /cm stats [player]
+command.top.header: <bold><gradient:#55ffff:#55ff55>Top miners</gradient></bold>
+command.top.header-mine: <bold><gradient:#55ffff:#55ff55>Top miners</gradient></bold> <dark_gray>(<aqua><mine><dark_gray>)
+command.top.entry: <gold>#<place> <aqua><player> <dark_gray>▸ <green><blocks> <gray>blocks
+command.top.empty: <prefix> <gray>Nobody has mined here yet.
+command.top.description: Lists the players who mined the most blocks, everywhere or in one mine.
+command.top.summary: Who mined the most
+command.top.usage: /cm top [mine]
+command.version.header: <bold><gradient:#55ffff:#55ff55>CataMines</gradient></bold> <gray>versions
+command.version.line: '<gray><name>: <white><value>'
+command.version.copy: <aqua><u><hover:show_text:'<gray>Copies these lines, to paste them into a bug report'>Click to copy</hover></u>
+command.version.description: Shows the versions of CataMines, the server, WorldEdit and Java, for bug reports.
+command.version.summary: Versions for bug reports
+command.version.usage: /cm version
+command.reload.success: <prefix> <green>Reloaded <aqua><count> <green><count:mine:mines> without problems.
+command.reload.problems: '<prefix> <gray>Reloaded <aqua><count> <gray><count:mine:mines>. <red><files> <files:''file has'':''files have''> problems:'
+command.reload.suspended: '<red>✖ <mine> <gray>is suspended (no resets, no mining) until this is fixed:'
+command.reload.broken: '<red>✖ <mine>.yml <gray>couldn''t be loaded:'
+command.reload.defaults: '<red>✖ <gray>mine-defaults in config.yml or holograms.yml has problems (the previous ones stay in use):'
+command.reload.items: '<red>✖ items.yml <gray>has problems:'
+command.reload.rules: '<red>✖ rules.yml <gray>has problems:'
+command.reload.tables: '<red>✖ drop-tables.yml <gray>has problems:'
+command.reload.lang: '<red>✖ lang/ <gray>has problems:'
+command.reload.problem: <gray>   - <white><problem>
+command.reload.more: <gray>   ...and <count> more, see the console
+command.reload.mine-loaded: <prefix> <green>Reloaded <aqua><mine> <green>without problems.
+command.reload.mine-removed: <prefix> <gray><mine>.yml is gone, so mine <aqua><mine> <gray>was removed.
+command.reload.mine-not-found: <prefix> <red>There's no mine file <gold><mine>.yml<red>.
+command.reload.description: Reloads all mine files, or one mine.
+command.reload.summary: Reloads mine files
+command.reload.usage: /cm reload [mine]
+command.var.set: <prefix> <aqua><variable> <gray>is now <aqua><value><gray>.
+command.var.set-for: <prefix> <aqua><variable> <gray>is now <aqua><value> <gray>for <aqua><time><gray>.
+command.var.value: <prefix> <aqua><variable> <gray>is <aqua><value><gray>.
+command.var.value-for: <prefix> <aqua><variable> <gray>is <aqua><value> <gray>for <aqua><time> <gray>more.
+command.var.not-set: <prefix> <aqua><variable> <gray>isn't set (counts as 0).
+command.var.deleted: <prefix> <gray>Removed <aqua><variable><gray>.
+command.var.cleared: '<prefix> <gray>Removed <aqua><variable> <gray>everywhere: <aqua><count> <gray><count:value:values>.'
+command.var.invalid: <prefix> <red><reason>
+command.var.needs-mine: '<prefix> <gold><variable> <red>is per mine: put the mine at the end.'
+command.var.needs-player: '<prefix> <gold><variable> <red>is per player: put the player at the end.'
+command.var.needs-both: '<prefix> <gold><variable> <red>is per player in each mine: put the mine and the player at the end.'
+command.var.too-many: '<prefix> <red>Too much after <gold><variable><red>: global. needs nothing, mine. a mine, player. a player, mine.player. a mine and a player.'
+command.var.unknown-player: <prefix> <gold><player> <red>hasn't played on this server.
+command.var.bad-time: <prefix> <gold><time> <red>isn't a time, like 30m, 1h or 1d12h.
+command.var.not-a-number: <prefix> <gold><variable> <red>is <gold><value><red>, not a number.
+command.var.description: Sets, changes, removes or shows a variable.
+command.var.summary: Changes variables
+command.var.usage: /cm var set \<variable> \<value> [for \<time>] [mine] [player] | add \<variable> \<amount> [mine] [player] | delete|get \<variable> [mine] [player] | clear \<variable> [mine]
+command.item.list-header: <bold><gradient:#55ffff:#55ff55>Items</gradient></bold> <dark_gray>(<gray><count><dark_gray>)
+command.item.list-entry: <aqua>@<name> <dark_gray>▸ <gray><item>
+command.item.list-empty: <prefix> <gray>No saved items yet. Hold one and use <aqua>/cm item save \<name><gray>.
+command.item.saved: '<prefix> <green>Saved the item in your hand as <aqua>@<name><green>. Use it in mines as <gray>item: "@<name>"<green>.'
+command.item.replaced: <prefix> <green>Replaced <aqua>@<name> <green>with the item in your hand. Mines using it are updated.
+command.item.deleted: <prefix> <gray>Deleted <aqua>@<name><gray>. Mines still using it will show a problem on reload.
+command.item.given: <prefix> <gray>Gave <aqua><amount>x @<name> <gray>to <aqua><player><gray>.
+command.item.not-found: <prefix> <red>There's no saved item <gold>@<name><red>. See /cm item list.
+command.item.invalid-name: <prefix> <gold><name> <red>isn't a valid name. Use a-z, 0-9, - and _.
+command.item.empty-hand: <prefix> <red>Hold the item you want to save.
+command.item.description: Saves, gives and lists library items for drops and rewards.
+command.item.summary: Saved items for drops
+command.item.usage: /cm item save \<name> | give \<name> [players] [amount] | list [page] | delete \<name>
+command.confirm.header: <prefix> <red>⚠ This will affect <gold><count> <red><count:mine:mines>!
+command.confirm.footer: <prefix> <gold><click:run_command:'/cm confirm'>/cm confirm</click> <gray>to proceed.
+command.confirm.description: Confirms a pending action.
+command.confirm.summary: Confirms an action
+command.confirm.usage: /cm confirm
+command.undo.empty: <prefix> <gray>You have nothing to undo.
+command.undo.success: <prefix> <green>Undid <gray><change> <dark_gray>(<aqua><count> <gray><count:mine:mines><dark_gray>)
+command.undo.description: Undoes your last change.
+command.undo.summary: Undoes your last change
+command.undo.usage: /cm undo
+command.redo.empty: <prefix> <gray>You have nothing to redo.
+command.redo.success: <prefix> <green>Redid <gray><change> <dark_gray>(<aqua><count> <gray><count:mine:mines><dark_gray>)
+command.redo.description: Redoes your last undone change.
+command.redo.summary: Redoes an undone change
+command.redo.usage: /cm redo
+command.create.mine-exists: <prefix> <red>Mine <gold><mine> <red>already exists.
+command.create.incomplete-region: <prefix> <red>Select a region with WorldEdit first.
+command.create.unsupported-selection: <prefix> <red>This kind of WorldEdit selection isn't supported. Use cuboid, poly2d, ellipsoid, sphere, cylinder or convex.
+command.create.invalid-name: <prefix> <red>Invalid name. Use letters, numbers, - and _.
+command.create.invalid-schematic: <prefix> <red>No schematic <gold><schematic> <red>in plugins/CataMines/schematics/ or WorldEdit's schematics folder.
+command.create.schematic-copy-failed: <prefix> <red>Couldn't copy <gold><schematic> <red>from WorldEdit's schematics folder. The console has details.
+command.create.clipboard-empty: <prefix> <red>Your WorldEdit clipboard is empty. Copy something with <gold>//copy <red>first.
+command.create.clipboard-transform: <prefix> <red>Your clipboard is flipped or turned by an angle that isn't a multiple of 90. Copy it again.
+command.create.clipboard-save-failed: <prefix> <red>Couldn't save your clipboard as a schematic. The console has details.
+command.create.clipboard-saved: <prefix> <gray>Saved your clipboard as <aqua>schematics/<file><gray>, placed where <gold>//paste <gray>would put it.
+command.create.success: <prefix> <gray>Mine <aqua><mine> <gray>created. Add blocks with <gold>/cm set <mine> \<block> \<weight><gray>.
+command.create.description: Creates a mine from your selection, your clipboard or a schematic.
+command.create.summary: Creates a mine
+command.create.usage: /cm create \<mine> [clipboard|schematic]
+command.delete.success: <prefix> <gray>Mine <aqua><mine> <gray>has been deleted. <dark_gray>(/cm undo)
+command.delete.description: Deletes a mine.
+command.delete.summary: Deletes a mine
+command.delete.usage: /cm delete \<mine>
+command.rename.success: <prefix> <gray>Mine <aqua><mine> <gray>has been renamed to <green><new-name><gray>.
+command.rename.variant-success: <prefix> <gray>Variant <aqua><variant> <gray>of <aqua><mine> <gray>has been renamed to <green><new-name><gray>.
+command.rename.variant-exists: <prefix> <red>There is already a variant <gold><variant><red>.
+command.rename.description: Renames a mine or one of its variants.
+command.rename.summary: Renames a mine or variant
+command.rename.usage: /cm rename \<mine[:variant]> \<new-name>
+command.displayname.success: <prefix> <gray>Display name of <aqua><mine> <gray>set to <reset><display-name><gray>.
+command.displayname.description: Sets the display name of a mine.
+command.displayname.summary: Sets the display name
+command.displayname.usage: /cm displayname \<mine> \<display name>
+command.info.header: <display-name> <dark_gray>(<gray><mine><dark_gray>)
+command.info.region: '<gray>Region <aqua><region><gray>: <shape> in <world>'
+command.info.region-hover: <gray>Click to teleport to <aqua><region>
+command.info.region-here: ' <green>◀ you''re here'
+command.info.here-header: <bold><gradient:#55ffff:#55ff55>Mines here</gradient></bold>
+command.info.not-in-mine: <prefix> <gray>You're not in a mine. Use <aqua>/cm info \<mine><gray>, or <aqua>/cm list <gray>to see all mines.
+command.info.variant: <gray>Variant <aqua><variant> <gray>(weight <weight>, steps <steps>)
+command.info.step: '<dark_gray>  - <gray>fill <aqua><region><gray>: <content>'
+command.info.reset: '<gray>Resets: <conditions>'
+command.info.state: '<gray>Blocks left: <green><left><gray>/<green><total> <gray>(<percent>%) <dark_gray>| <gray>next reset: <next>'
+command.info.next-variant: '<gray>Next variant: <aqua><variant>'
+command.info.problem: <red>⚠ <problem>
+command.info.time.in: in <time>
+command.info.time.resetting: <yellow>resetting...
+command.info.time.none: '-'
+command.info.reset-conditions.manual: manually only
+command.info.reset-conditions.timer: every <time>
+command.info.reset-conditions.remaining: at <amount> blocks left
+command.info.content.empty: <dark_gray>no blocks yet
+command.info.content.pattern: pattern <pattern>
+command.info.content.schematic: schematic
+command.info.description: Shows a mine's regions, variants and state. Without a mine, the one you're in.
+command.info.summary: Shows a mine's details
+command.info.usage: /cm info [mine]
+command.reset.success: <prefix> <aqua><mine> <gray>has been reset.
+command.reset.already-resetting: <prefix> <aqua><mine> <gray>is already resetting.
+command.reset.cancelled: <prefix> <gray>Another plugin stopped the reset of <aqua><mine><gray>.
+command.reset.failed: '<prefix> <gold><mine> <red>can''t be reset: <gray><reason>'
+command.reset.description: Resets a mine. With a variant it fills that one, and the variant rolled for the next reset still comes after.
+command.reset.summary: Resets a mine
+command.reset.usage: /cm reset \<mine[:variant]>
+command.set.invalid-block: '<prefix> <red>Invalid block: <gray><block>'
+command.set.pattern-step: <prefix> <red><target> uses a pattern, change it with <gold>/cm pattern<red>.
+command.set.no-step: <prefix> <red>No matching step in <gold><target><red>.
+command.set.success: '<prefix> <gray>Set <aqua><block> <gray>to weight <green><weight> <gray>in <gold><target><gray>. Total weight: <green><total>'
+command.set.description: Adds a block to a mine or changes its weight.
+command.set.summary: Adds a block or its weight
+command.set.usage: /cm set \<mine[:variant[:region]]> \<block> [weight]
+command.unset.not-found: <prefix> <gold><block> <red>isn't in <gold><target><red>.
+command.unset.success: <prefix> <gray>Removed <aqua><block> <gray>from <gold><target><gray>.
+command.unset.all: <prefix> <gray>Removed every block from <gold><target><gray>.
+command.unset.empty: <prefix> <gold><target> <red>has no blocks to remove.
+command.unset.description: Removes a block from a mine, wherever it is in it, or every block with *. Name a variant or region to only look there.
+command.unset.summary: Removes a block
+command.unset.usage: /cm unset \<mine[:variant[:region]]> \<block|*>
+command.region.added: <prefix> <gray>Added region <aqua><region> <gray>(<type>) to <aqua><mine><gray>. Use it in a new step.
+command.region.removed: <prefix> <gray>Removed region <aqua><region> <gray>from <aqua><mine><gray>.
+command.region.exists: <prefix> <gold><mine> <red>already has a region <gold><region><red>.
+command.region.renamed: <prefix> <gray>Region <aqua><region> <gray>of <aqua><mine> <gray>has been renamed to <green><new-name><gray>, in its steps and rules too.
+command.region.last: <prefix> <red>The last region of <gold><mine> <red>can't be removed.
+command.region.in-use: '<prefix> <red>Region <gold><region> <red>is still used by: <gray><variants>'
+command.region.cut: <prefix> <gray>Region <aqua><region> <gray>of <aqua><mine> <gray>now goes from y <aqua><from> <gray>to <aqua><to><gray>.
+command.region.uncut: <prefix> <gray>Region <aqua><region> <gray>of <aqua><mine> <gray>is whole again.
+command.region.cut-not-sphere: <prefix> <red>Only sphere regions can be cut. <gray>For other shapes, select the height you want and use /cm redefine.
+command.region.cut-everything: '<prefix> <red>That would cut away all of <gold><region><red>: it goes from y <from> to <to>.'
+command.region.description: Adds, removes, renames or cuts regions of a mine.
+command.region.summary: Edits a mine's regions
+command.region.usage: /cm region add \<mine> \<name> [clipboard|schematic] | remove \<mine:region> | rename \<mine:region> \<new-name> | cut \<mine:region> below|above \<y|here> | cut \<mine:region> none
+command.variant.added: <prefix> <gray>Added variant <aqua><variant> <gray>to <aqua><mine><gray>. Fill it with <aqua>/cm set <mine>:<variant> \<block><gray>.
+command.variant.copied: <prefix> <gray>Added variant <aqua><variant> <gray>to <aqua><mine><gray>, a copy of <aqua><copy-of><gray>.
+command.variant.not-found: <prefix> <gold><mine> <red>has no variant <gold><variant><red>.
+command.variant.last: <prefix> <red>The last variant of <gold><mine> <red>can't be removed.
+command.variant.removed: <prefix> <gray>Removed variant <aqua><variant> <gray>from <aqua><mine><gray>.
+command.variant.weight: <prefix> <gold><target> <gray>now has the weight <aqua><weight><gray>.
+command.variant.description: Adds, removes, renames or weighs the variants of a mine.
+command.variant.summary: Edits a mine's variants
+command.variant.usage: /cm variant add \<mine> \<name> [copy-of] | remove \<mine:variant> | rename \<mine:variant> \<new-name> | weight \<mine[:variant]> \<weight>
+command.pattern.success: <prefix> <gold><target> <gray>now fills with <aqua><pattern><gray>.
+command.pattern.added: <prefix> <gray>Added a step to <aqua><mine><gray>'s variant <aqua><variant> <gray>that fills <aqua><region> <gray>with <aqua><pattern><gray>.
+command.pattern.invalid: '<prefix> <gold><pattern> <red>isn''t a valid pattern: <gray><reason>'
+command.pattern.description: Fills a step with a WorldEdit pattern instead of blocks.
+command.pattern.summary: Fills with a pattern
+command.pattern.usage: /cm pattern \<mine[:variant[:region]]> \<pattern>
+command.redefine.success: <prefix> <gray>Region <aqua><region> <gray>now uses your selection.
+command.redefine.description: Sets a region to your WorldEdit selection.
+command.redefine.summary: Moves a region
+command.redefine.usage: /cm redefine \<mine[:region]>
+command.copy.success: <prefix> <gray>Copied <aqua><mine> <gray>to <aqua><copy><gray>. It's being filled now.
+command.copy.failed: '<prefix> <red>Can''t copy <gold><mine><red>: <gray><reason>'
+command.copy.schematic: '<prefix> <red>The first region of <gold><mine> <red>is a schematic: stand where it should go and use <gold>/cm copy <mine> \<name> here<red>.'
+command.copy.description: Makes a new mine as a copy of another, at your selection or where you stand.
+command.copy.summary: Copies a mine
+command.copy.usage: /cm copy \<mine> \<new-name> [here]
+command.hologram.added: <prefix> <gray>Added a hologram to <aqua><mine><gray>. Change it with <aqua>/cm hologram edit <mine><gray>.
+command.hologram.removed: <prefix> <gray>Removed the hologram of <aqua><mine><gray>.
+command.hologram.moved: <prefix> <gray>Moved the hologram of <aqua><mine> <gray>to your eye height.
+command.hologram.none-near: <prefix> <red>No hologram of <gold><mine> <red>within <distance> blocks.
+command.hologram.text: <prefix> <gray>Changed the text of the hologram of <aqua><mine><gray>.
+command.hologram.text-default: <prefix> <gray>The hologram of <aqua><mine> <gray>shows its preset's or the default text again.
+command.hologram.preset: <prefix> <gray>The hologram of <aqua><mine> <gray>uses the preset <aqua><preset><gray>.
+command.hologram.preset-none: <prefix> <gray>The hologram of <aqua><mine> <gray>uses no preset anymore.
+command.hologram.unknown-preset: '<prefix> <red>There''s no hologram preset <gold><preset><red>. Presets in holograms.yml: <white><presets>'
+command.hologram.no-number: <prefix> <red><gold><mine></gold> has no hologram <number> (it has <count>).
+command.hologram.click-hint: <gray>Sneak + right click to change this hologram
+command.hologram.description: Adds floating text with a mine's reset time and blocks left.
+command.hologram.summary: Floating text at a mine
+command.hologram.usage: /cm hologram add \<mine> [preset] | edit|move|remove \<mine> [number] | preset \<mine> \<preset|none> | text \<mine> \<line 1>|\<line 2>|... | text \<mine> default
+command.select.success: <prefix> <gray>Selected region <aqua><region> <gray>of <aqua><mine> <gray>with WorldEdit.
+command.select.box: <prefix> <gray>Selected the box around region <aqua><region> <gray>of <aqua><mine> <gray>with WorldEdit.
+command.select.cut: <prefix> <gray>Selected the whole sphere of region <aqua><region> <gray>of <aqua><mine><gray>. The mine uses y <aqua><from> <gray>to <aqua><to> <gray>of it.
+command.select.failed: '<prefix> <red>Can''t select <gold><mine><red>: <gray><reason>'
+command.select.description: Selects a mine's region with WorldEdit.
+command.select.summary: Selects a region
+command.select.usage: /cm select \<mine[:region]>
+command.show.shown: <prefix> <gray>Showing the outline of <aqua><target> <gray>for <aqua><seconds> <gray>seconds. Run it again to hide it.
+command.show.hidden: <prefix> <gray>Stopped showing the outline.
+command.show.failed: '<prefix> <red>Can''t show <gold><mine><red>: <gray><reason>'
+command.show.description: Shows the outline of a mine's regions with particles.
+command.show.summary: Shows a mine's outline
+command.show.usage: /cm show \<mine[:region]>
+command.timer.invalid-time: <prefix> <gold><time> <red>isn't a time. Use e.g. 30s, 10m or 1h30m.
+command.timer.success: <prefix> <aqua><mine> <gray>now resets every <green><time><gray>.
+command.timer.disabled: <prefix> <aqua><mine> <gray>no longer resets on a timer.
+command.timer.description: Sets how often a mine resets.
+command.timer.summary: Sets the reset timer
+command.timer.usage: /cm timer \<mine> \<time like 7m30s|off>
+command.remaining.success: <prefix> <aqua><mine> <gray>now resets once <green><amount> <gray>or fewer blocks are left.
+command.remaining.invalid: <prefix> <gold><input> <red>isn't a percent like 25% or a number of blocks like 100.
+command.remaining.disabled: <prefix> <aqua><mine> <gray>no longer resets by blocks left.
+command.remaining.description: Resets a mine when few blocks are left (a percent or a number, 0 = fully mined).
+command.remaining.summary: Resets when nearly mined
+command.remaining.usage: /cm remaining \<mine> \<25%|100|off>
+command.worldguard.created: '<prefix> <gray>Created the WorldGuard region <aqua><regions> <gray>for <aqua><mine><gray>: players can mine it now. Change it with /rg flag.'
+command.worldguard.updated: <prefix> <gray>Updated the shape of <aqua><regions> <gray>(<aqua><mine><gray>). Its flags stay as they are.
+command.worldguard.removed: <prefix> <gray>Removed the WorldGuard region <aqua><regions> <gray>of <aqua><mine><gray>.
+command.worldguard.none: <prefix> <aqua><mine> <gray>has no WorldGuard region.
+command.worldguard.failed: '<prefix> <red>Couldn''t make a WorldGuard region for <aqua><mine><red>: <problem>'
+command.worldguard.not-installed: <prefix> <red>WorldGuard isn't installed.
+command.worldguard.description: Creates a WorldGuard region for a mine, so players can mine it.
+command.worldguard.summary: Makes a WorldGuard region
+command.worldguard.usage: /cm worldguard \<mine> [remove]
+command.teleport.success: <prefix> <gray>Teleported to <aqua><mine><gray>.
+command.teleport.success-other: <prefix> <gray>Teleported <green><player> <gray>to <aqua><mine><gray>.
+command.teleport.failed: '<prefix> <gold><mine> <red>can''t be reached: <gray><reason>'
+command.teleport.description: Teleports you or other players to the top of a mine, or of one of its regions.
+command.teleport.summary: Teleports to a mine
+command.teleport.usage: /cm teleport \<mine[:region]> [players]
+command.gui.description: Opens the mine menus, where you left them.
+command.gui.summary: Opens the mine menu
+command.gui.usage: /cm gui [mine]
+gui.back.name: <gray>« Back
+gui.close.name: <red>Close
+gui.previous-page.name: <gold>« Previous page
+gui.previous-page.lore:
+- <gray>Page <page>/<pages>
+gui.next-page.name: <gold>Next page »
+gui.next-page.lore:
+- <gray>Page <page>/<pages>
+gui.cancel.name: <dark_red><bold>Cancel
+gui.button.confirm: <green><bold>[Confirm]
+gui.button.back: <red>[Back to the menu]
+gui.button.clipboard: <aqua><bold>[Use clipboard]
+gui.button.add: <green><bold>[Add]
+gui.button.cancel: <red>[Cancel]
+gui.value.enabled: <green>on
+gui.value.disabled: <red>off
+gui.value.source-mine: <dark_gray>(set for this mine)
+gui.value.source-defaults: <dark_gray>(default from config.yml)
+gui.value.source-step: <dark_gray>(set for this step)
+gui.value.source-mine-settings: <dark_gray>(from the mine's settings)
+gui.value.regenerate-none: 'off'
+gui.value.regenerate-instant: right away
+gui.value.regenerate-after: after <time>
+gui.value.regenerate-roll: a new pick from the step's blocks
+gui.value.regenerate-same: the same block
+gui.value.regenerate-no-placeholder: none (empty)
+gui.value.icon-own: <dark_gray>(chosen)
+gui.value.icon-auto: <dark_gray>(picked from the blocks)
+gui.value.teleport-top: on top of the mine
+gui.value.teleport-none: stay where they are
+gui.value.teleport-location: to <location>
+gui.value.drops-ground: on the ground
+gui.value.drops-inventory: into the inventory
+gui.value.full-inventory-drop: drop on the ground
+gui.value.full-inventory-owned: drop, only for the player
+gui.value.full-inventory-stop: no mining until there's room
+gui.value.hit-display-text: floating text
+gui.value.hit-display-bossbar: boss bar
+gui.value.hit-display-actionbar: action bar
+gui.value.hit-display-none: only cracks
+gui.value.countdown-actionbar: <green>action bar
+gui.value.countdown-bossbar: <green>boss bar
+gui.value.countdown-none: <red>off
+gui.value.reset-instant: all at once
+gui.value.reset-rising: rising, layer by layer
+gui.value.reset-falling: falling, layer by layer
+gui.value.reset-from-north: from the north side
+gui.value.reset-from-east: from the east side
+gui.value.reset-from-south: from the south side
+gui.value.reset-from-west: from the west side
+gui.value.reset-outward: from the middle outwards
+gui.value.reset-inward: from the outside in
+gui.value.reset-random: block by block, at random
+gui.value.from-mine: <value> <dark_gray>(the mine's setting)
+gui.value.hit-range-hitters: only players hitting it
+gui.value.owner-forever: until picked up or gone
+gui.value.color-of-item: the color of the item's name
+gui.value.show-name-item: the item's name
+gui.value.beam-particles: particles
+gui.value.beam-pillar: a pillar like a beacon's
+gui.value.text-from-language: <gray>from the language file
+gui.value.text-empty: <gray>nothing
+gui.input.hint: <gray>Type it in chat, or type <red>cancel <gray>or click <cancel><gray>.
+gui.input.cancelled: <prefix> <gray>Cancelled.
+gui.input.timeout: <prefix> <gray>No answer, cancelled.
+gui.input.timer: <prefix> <gray>How often should the mine reset? For example <aqua>10m<gray>, <aqua>7m30s <gray>or <aqua>1h<gray>.
+gui.input.remaining: <prefix> <gray>Reset when how many blocks are left? A percent like <aqua>25%<gray> or a number like <aqua>100<gray>. <aqua>0 <gray>is when it's fully mined.
+gui.input.warning-times: <prefix> <gray>When should the warnings come? For example <aqua>60s, 20s, 5s<gray>, or <aqua>default<gray>.
+gui.input.reset-time: <prefix> <gray>How long should filling the mine take? For example <aqua>3s<gray> (up to <aqua>10m<gray>), or <aqua>default<gray>.
+gui.input.invalid-reset-time: <prefix> <red>'<input>' isn't a time from 1s to 10m, like 3s.
+gui.input.targeter: <prefix> <gray>Who should it go to? Type a targeter, like <aqua>@playersNearMine{d=10}<gray>, <aqua>@playersInMine<gray>, <aqua>@world<gray> or <aqua>@server<gray>, or <aqua>default<gray>.
+gui.input.invalid-targeter: '<prefix> <red>That doesn''t work: <problem>'
+gui.input.display-name: <prefix> <gray>The new display name? Colors like <aqua>&b <gray>or <aqua>\<aqua> <gray>work.
+gui.input.rename: <prefix> <gray>The new name? Letters, numbers, - and _ only.
+gui.input.invalid-times: <prefix> <gold><input> <red>aren't times. Use e.g. 60s, 20s, 5s.
+gui.input.variant-name: <prefix> <gray>The new variant's name? Letters, numbers, - and _ only.
+gui.input.variant-rename: <prefix> <gray>The new name of <aqua><variant><gray>? Letters, numbers, - and _ only.
+gui.input.block: <prefix> <gray>What should <aqua><block> <gray>become? Typed like for /cm set, for example <aqua>redstone_ore[lit=true]<gray>. Its weight, drops and rules stay.
+gui.input.break-denied: <prefix> <gray>The message for players who can't mine here? Colors like <aqua>&c <gray>work, <aqua>none <gray>sends nothing.
+gui.input.region-name: <prefix> <gray>The new region's name? Letters, numbers, - and _ only.
+gui.input.amount: <prefix> <gray>How many should drop? For example <aqua>2 <gray>or <aqua>1-3<gray>.
+gui.input.hardness: <prefix> <gray>How long should one hit take? <aqua>1 <gray>is normal, <aqua>2 <gray>twice as long, <aqua>0.5 <gray>half.
+gui.input.hits: <prefix> <gray>How many hits until it breaks? For example <aqua>5<gray>.
+gui.input.vein: <prefix> <gray>How many blocks should one vein have? For example <aqua>8 <gray>or <aqua>6-14<gray>, or <aqua>none <gray>to scatter them.
+gui.input.invalid-vein: <prefix> <gold><input> <red>isn't a vein size. Use e.g. 8, 6-14 or none.
+gui.input.xp: <prefix> <gray>How much experience? A number like <aqua>5<gray>, a range like <aqua>2-6<gray>, <aqua>0 <gray>for none or <aqua>vanilla<gray>.
+gui.input.invalid-xp: <prefix> <gold><input> <red>isn't an amount of experience. Use e.g. 5, 2-6, 0 or vanilla.
+gui.input.regenerate: <prefix> <gray>When should a mined block grow back? <aqua>instant<gray>, a time like <aqua>5s<gray>, <aqua>none <gray>(not until the reset) or <aqua>default<gray>.
+gui.input.invalid-regenerate: <prefix> <gold><input> <red>isn't instant, none or a time like 5s.
+gui.input.regenerate-placeholder: <prefix> <gray>Which block should stand in its place while it grows back? For example <aqua>bedrock<gray>, <aqua>none <gray>or <aqua>default<gray>.
+gui.input.invalid-amount: <prefix> <gold><input> <red>isn't an amount. Use e.g. 2 or 1-3.
+gui.input.pattern: <prefix> <gray>The WorldEdit pattern? Anything //set takes, for example <aqua>##ores <gray>or <aqua>50%stone,50%andesite<gray>.
+gui.input.weight: <prefix> <gray>The weight? Higher is picked more often, for example <aqua>90 <gray>and <aqua>10<gray>.
+gui.input.percent: <prefix> <gray>The percent chance? <aqua>100 <gray>is always, for example <aqua>25 <gray>or <aqua>0.5<gray>.
+gui.input.block-weight: <prefix> <gray>The weight of <aqua><block><gray>? Higher is more common compared to the other blocks, for example <aqua>65<gray>.
+gui.input.invalid-number: <prefix> <gold><input> <red>isn't a number above 0.
+gui.input.invalid-range: <prefix> <gold><input> <red>isn't a number from <gold><min> <red>to <gold><max><red>.
+gui.input.action: <prefix> <gray>The action line? For example <aqua>message{m="Nice find!"} @trigger <gray>or <aqua>money{amount=50} @trigger<gray>.
+gui.input.condition: <prefix> <gray>The condition? For example <aqua>permission{p=mines.vip} <gray>or <aqua>holding{item=diamond_pickaxe}<gray>.
+gui.input.rule-at: <prefix> <gray>How long before the reset should it run? For example <aqua>60s, 10s<gray>.
+gui.input.rule-remaining: <prefix> <gray>At how many blocks left should it run? Percents or numbers of blocks, for example <aqua>50%, 100, 0<gray>.
+gui.input.invalid-remaining: <prefix> <gold><input> <red>aren't percents (0% to 99%) or numbers of blocks. Use e.g. 50%, 100, 0.
+gui.input.rule-every: <prefix> <gray>How often should it run? For example <aqua>30s<gray> or <aqua>5m<gray>.
+gui.input.rule-cooldown: <prefix> <gray>How long should the rule wait before it runs again for the same player? For example <aqua>30s<gray> or <aqua>5m<gray>.
+gui.input.invalid-cooldown: <prefix> <gold><input> <red>isn't a time. Use e.g. 30s or 5m.
+gui.input.drop-item: <prefix> <gray>Which item? Like <aqua>diamond<gray>, <aqua>diamond_sword[enchantments={sharpness:5}]<gray>, a library item like <aqua>@key <gray>or <aqua>nexo:ruby<gray>.
+gui.input.invalid-item: <prefix> <gold><item> <red>isn't an item. Use an id like diamond, /give syntax, @library-name or plugin:id.
+gui.input.glow: <prefix> <gray>Which color should it glow in? <aqua>true <gray>for white, a color like <aqua>gold<gray>, <aqua>aqua <gray>or <aqua>#ff8800<gray>, or <aqua>none<gray>.
+gui.input.glow-range: <prefix> <gray>How close must players be to see the glow? <aqua>1 <gray>to <aqua>256 <gray>blocks, or <aqua>default <gray>for the mine's setting.
+gui.input.glow-limit: <prefix> <gray>How many glowing blocks should each player see at most? <aqua>1 <gray>to <aqua><max><gray>, or <aqua>default <gray>for the one in config.yml.
+gui.input.hit-range: <prefix> <gray>How close must players be to a hit block to see its hits left? <aqua>1 <gray>to <aqua>64 <gray>blocks, or <aqua>default <gray>for the mine's setting.
+gui.input.drop-color: <prefix> <gray>Which color? <aqua>true <gray>for the color of the item's name, a color like <aqua>gold <gray>or <aqua>#ff8800<gray>, or <aqua>none<gray>.
+gui.input.invalid-color: '<prefix> <gold><value> <red>isn''t a color. Use true, a color like gold or aqua, or #rrggbb.'
+gui.input.owner: <prefix> <gray>How long should only the miner be able to pick it up? A time like <aqua>30s<gray>, <aqua>true <gray>until it's picked up, or <aqua>none<gray>.
+gui.input.pity: <prefix> <gray>On which try should it drop at the latest? For example <aqua>1000<gray>, or <aqua>0 <gray>for none.
+gui.input.show-name: <prefix> <gray>What should float above it? <aqua>true <gray>for the item's name, your own text like <aqua>\<gold>Lucky \<trigger.name>!<gray>, or <aqua>none<gray>.
+gui.input.rule-distance: <prefix> <gray>Within how many blocks around the mine (or its regions) should the rule run? <aqua>1 <gray>to <aqua>100<gray>, or <aqua>0 <gray>for inside only.
+gui.input.setting-text: <prefix> <gray>Type the text. Colors like <aqua>\<gold> <gray>work, and the placeholders of the language file's text. Type <aqua>default <gray>for the language file's.
+gui.input.drop-multiplier: <prefix> <gray>What should the drops be multiplied by? A number like <aqua>2 <gray>or <aqua>1.5<gray>, math with placeholders, or <aqua>default<gray>.
+gui.input.hologram-line: <prefix> <gray>Type the line. Placeholders like <aqua>\<mine.next-reset> <gray>work.
+gui.input.hologram-size: <prefix> <gray>How big? A number from <aqua><min> <gray>to <aqua><max><gray>, <aqua>1 <gray>is normal.
+gui.input.hologram-opacity: <prefix> <gray>How solid, in percent? <aqua><min> <gray>to <aqua><max><gray>.
+gui.input.hologram-range: <prefix> <gray>From how far away should it be seen? <aqua><min> <gray>to <aqua><max> <gray>blocks.
+gui.input.hologram-spacing: <prefix> <gray>How much room between the lines? <aqua><min> <gray>to <aqua><max> <gray>blocks, for example <aqua>0.1<gray>.
+gui.input.hologram-color: <prefix> <gray>Which color? A name like <aqua>black<gray>, <aqua>gold <gray>or <aqua>aqua<gray>, <aqua>#rrggbb <gray>or <aqua>none<gray>.
+gui.input.hologram-background: <prefix> <gray>Which background? <aqua>default<gray>, <aqua>none<gray>, <aqua>#rrggbb <gray>or <aqua>#aarrggbb <gray>(the first two digits say how solid, <aqua>ff <gray>is fully).
+gui.input.hologram-time: <prefix> <gray>How long? A time like <aqua>3s <gray>or <aqua>1.5s <gray>(at least half a second), or <aqua>off<gray>.
+gui.input.hologram-item: <prefix> <gray>Which item or block? Like <aqua>diamond_pickaxe<gray>, <aqua>@my_item <gray>or <aqua>oak_log[axis=x]<gray>. <aqua>icon <gray>shows the mine's icon, <aqua>variant <gray>the icon of its variant now and <aqua>next-variant <gray>the one of the next reset.
+gui.input.match: <prefix> <gray>Which blocks is it for? A WorldEdit mask, for example <aqua>diamond_ore <gray>or <aqua>#existing<gray>.
+gui.input.edit-invalid: '<prefix> <red>Not saved, this has a problem:'
+gui.input.edit-problem: <gray>   - <white><problem>
+gui.list.title: <dark_gray>Mines
+gui.list.mine.name: <aqua><display-name>
+gui.list.mine.lore:
+- <dark_gray><mine>
+- ''
+- '<gray>Blocks left: <green><percent>%'
+- '<gray>Next reset: <green><next>'
+- ''
+- <yellow>Click <gray>to open
+gui.list.mine-suspended.name: <red>✖ <display-name>
+gui.list.mine-suspended.lore:
+- <dark_gray><mine>
+- ''
+- '<red>Suspended: <problems> <problems:problem:problems>'
+- <gray>See /cm info <mine> or /cm reload
+- ''
+- <yellow>Click <gray>to open
+gui.list.mine-broken.name: <red>✖ <mine>.yml
+gui.list.mine-broken.lore:
+- <red>The file has errors and isn't loaded.
+- <gray>See /cm reload <mine>
+gui.mine.title: <dark_gray>Mine <mine>
+gui.mine.composition.name: <gold>Blocks
+gui.mine.composition.lore:
+- <gray><blocks> <blocks:block:blocks> in <variants> <variants:variant:variants>
+- ''
+- <yellow>Click <gray>to edit the variants and blocks
+gui.mine.regions.name: <gold>Regions
+gui.mine.regions.lore:
+- <gray><count> <count:region:regions>
+- ''
+- <yellow>Click <gray>to add, move or remove regions
+gui.mine.drops.name: <gold>Drops of every block
+gui.mine.drops.lore:
+- <gray><count> <count:drop:drops>
+- ''
+- <yellow>Click <gray>to edit
+gui.mine.block-settings.name: <gold>Block settings
+gui.mine.block-settings.lore:
+- <gray><count> <count:block:blocks>
+- <gray>Drops, rules, hits and glow for blocks
+- '<gray>that aren''t in a block list: from patterns,'
+- <gray>schematics or rules like setblock.
+- ''
+- <yellow>Click <gray>to edit
+gui.mine.holograms.name: <gold>Holograms
+gui.mine.holograms.lore:
+- <gray><count> <count:hologram:holograms>
+- ''
+- <yellow>Click <gray>to add, edit or remove them
+gui.mine.reset-conditions.name: <gold>Reset conditions
+gui.mine.reset-conditions.lore:
+- '<gray>Timer: <yellow><timer>'
+- '<gray>Reset at blocks left: <yellow><remaining>'
+- ''
+- <yellow>Click <gray>to change
+gui.mine.timer.name: '<gold>Reset timer: <yellow><timer>'
+gui.mine.timer.lore:
+- <gray>Resets the mine this often.
+- ''
+- <yellow>Left click <gray>to type a time
+- <yellow>Shift left/right click <gray>+1 / -1 minute
+- <yellow>Right click <gray>to turn off
+gui.mine.remaining.name: '<gold>Reset at blocks left: <yellow><remaining>'
+gui.mine.remaining.lore:
+- <gray>Resets the mine once this many blocks
+- <gray>or fewer are left. 0 is fully mined.
+- ''
+- <yellow>Left click <gray>to type a percent or a number
+- <yellow>Shift left/right click <gray>more / less (5% or 10 blocks)
+- <yellow>Right click <gray>to turn off
+gui.mine.settings.name: <gold>Settings
+gui.mine.settings.lore:
+- '<gray>Warnings: <warnings>'
+- '<gray>Reset message: <reset-message>'
+- '<gray>Countdown: <countdown>'
+- ''
+- <yellow>Click <gray>to change
+gui.mine.rules.name: <gold>Rules
+gui.mine.rules.lore:
+- <gray><count> <count:rule:rules> for the whole mine
+- <gray>Rewards, messages, commands on breaks,
+- <gray>resets and before resets.
+- ''
+- <yellow>Click <gray>to edit
+gui.mine.icon.name: <gold>Icon
+gui.mine.icon.lore:
+- <gray>Shows this mine in the menus.
+- <source>
+- ''
+- <yellow>Click an item in your inventory <gray>to use it
+- <yellow>Right click <gray>for the picked icon
+gui.mine.name.name: '<gold>Name: <reset><display-name>'
+gui.mine.name.lore:
+- <dark_gray><mine>
+- ''
+- <yellow>Left click <gray>to change the display name
+- <yellow>Right click <gray>to rename the mine
+gui.mine.reset.name: <red>Reset mine
+gui.mine.reset.lore:
+- <gray>Refills the mine now
+gui.mine.teleport.name: <light_purple>Teleport to mine
+gui.mine.teleport.lore:
+- <gray>To the top of the mine
+gui.mine.delete.name: <dark_red><bold>Delete <mine>
+gui.mine.delete.lore:
+- <gray>Can be undone with /cm undo
+gui.mine.running.name: <green>Mine is running
+gui.mine.running.lore:
+- '<gray>Blocks left: <green><left><gray>/<green><total> <gray>(<percent>%)'
+- '<gray>Next reset: <green><next>'
+gui.mine.suspended.name: <gray>Mine is suspended
+gui.mine.suspended.lore:
+- <red><problems> <problems:problem:problems> in the mine file.
+- <gray>It doesn't reset and can't be mined until
+- '<gray>they''re fixed: see /cm info <mine>'
+gui.reset-conditions.title: <dark_gray>When <mine> resets
+gui.settings.title: <dark_gray>Settings of <mine>
+gui.settings.more.name: <gold>More settings
+gui.settings.more.lore:
+- <gray>Your own texts, the drop multiplier
+- <gray>and glowing blocks.
+- ''
+- <yellow>Click <gray>to open
+gui.settings.warnings.name: '<gold>Warnings: <state>'
+gui.settings.warnings.lore:
+- <gray>Chat countdown before a timer reset.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.settings.warning-times.name: '<gold>Warning times: <yellow><times>'
+gui.settings.warning-times.lore:
+- <gray>When the warnings come.
+- <source>
+- ''
+- <yellow>Left click <gray>to type times
+- <yellow>Right click <gray>for the default
+gui.settings.reset-style.name: '<gold>Reset: <yellow><style>'
+gui.settings.reset-style.lore:
+- <gray>How a reset fills the mine. All but
+- <gray>'all at once' take <green><time><gray>, and only while
+- <gray>players are near, else it fills at once.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Shift click <gray>to set the time
+- <yellow>Right click <gray>for the default
+gui.settings.countdown.name: '<gold>Countdown: <mode>'
+gui.settings.countdown.lore:
+- <gray>Time until the reset, above the hotbar
+- <gray>or as a boss bar that empties.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.settings.bossbar.name: '<gold>Boss bar: <yellow><color><gray>, <yellow><style>'
+gui.settings.bossbar.lore:
+- <gray>The color and style of the countdown's
+- '<gray>boss bar: solid (progress) or with notches.'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next color
+- <yellow>Shift click <gray>for the next style
+- <yellow>Right click <gray>for the default
+gui.settings.reset-message.name: '<gold>Reset message: <state>'
+gui.settings.reset-message.lore:
+- <gray>A message after each reset.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.settings.messages-to.name: '<gold>Messages to: <yellow><who>'
+gui.settings.messages-to.lore:
+- <gray>Who gets the warnings and the reset message.
+- <source>
+- ''
+- '<yellow>Left click <gray>to switch: in the mine, near it,'
+- <gray>the mine's world, everyone
+- <yellow>Shift click <gray>to type any targeter
+- <yellow>Right click <gray>for the default
+gui.settings.countdown-to.name: '<gold>Countdown to: <yellow><who>'
+gui.settings.countdown-to.lore:
+- <gray>Who sees the countdown. Placeholders without
+- <gray>a mine name use the mine that shows it to them.
+- <source>
+- ''
+- '<yellow>Left click <gray>to switch: in the mine, near it,'
+- <gray>the mine's world, everyone
+- <yellow>Shift click <gray>to type any targeter
+- <yellow>Right click <gray>for the default
+gui.settings.reset-teleport.name: '<gold>Players in the mine on reset: <yellow><mode>'
+gui.settings.reset-teleport.lore:
+- <gray>Where players inside the mine go when it resets.
+- <source>
+- ''
+- <yellow>Left click <gray>to change ("to ..." uses your position)
+- <yellow>Right click <gray>for the default
+gui.settings.drops-to.name: '<gold>Drops go: <yellow><mode>'
+gui.settings.drops-to.lore:
+- <gray>Where blocks mined here drop.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.settings.full-inventory.name: '<gold>Full inventory: <yellow><mode>'
+gui.settings.full-inventory.lore:
+- <gray>What happens to drops that don't fit,
+- <gray>when drops go into the inventory.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.settings.hit-display.name: '<gold>Hits left shown as: <yellow><mode>'
+gui.settings.hit-display.lore:
+- <gray>For blocks that take more than one hit.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.settings.xp.name: '<gold>Experience: <yellow><xp>'
+gui.settings.xp.lore:
+- '<gray>The experience mine blocks drop:'
+- <gray>vanilla, a number like 5, a range
+- <gray>like 2-6, or 0 for none. Blocks can
+- <gray>have their own in their drops menu.
+- <source>
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.settings.regenerate.name: '<gold>Regrow blocks: <yellow><regenerate>'
+gui.settings.regenerate.lore:
+- '<gray>Off: a mined block stays gone until the'
+- <gray>reset. Else a new one grows back in its
+- <gray>place. Steps can have their own.
+- '<gray>What grows back: <green><block>'
+- '<gray>Meanwhile: <green><placeholder>'
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>to switch what grows back
+- <yellow>Shift + left click <gray>to type a time or default
+- <yellow>Shift + right click <gray>to set the block meanwhile
+gui.settings.none: none
+gui.settings.break-requires-title: <dark_gray>Needed to mine in <mine>
+gui.settings.break-requires.name: '<gold>Needed to mine: <yellow><count> <count:condition:conditions>'
+gui.settings.break-requires.lore:
+- <gray>Conditions a player must meet
+- <gray>to break blocks here.
+- <source>
+- ''
+- <yellow>Left click <gray>to edit
+- <yellow>Right click <gray>for the default
+gui.settings.break-denied.name: <gold>Message when they can't mine
+gui.settings.break-denied.lore:
+- <white><text>
+- <source>
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.title: <dark_gray>More settings of <mine>
+gui.more-settings.warning-text.name: <gold>Warning text
+gui.more-settings.warning-text.lore:
+- <white><text>
+- <source>
+- '<gray>Placeholders: \<mine>, \<time>'
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.reset-text.name: <gold>Reset text
+gui.more-settings.reset-text.lore:
+- <white><text>
+- <source>
+- '<gray>Placeholders: \<mine>'
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.countdown-text.name: <gold>Countdown text
+gui.more-settings.countdown-text.lore:
+- <white><text>
+- <source>
+- '<gray>Placeholders: \<mine>, \<time>'
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.hit-text.name: <gold>Hits left text
+gui.more-settings.hit-text.lore:
+- <white><text>
+- <source>
+- '<gray>Placeholders: \<hp>, \<max-hp>, \<bar>'
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.hit-range.name: '<gold>Hits left seen within: <yellow><range>'
+gui.more-settings.hit-range.lore:
+- <gray>Players this close to a hit block see
+- <gray>its hits left too, not only the players
+- <gray>hitting it. Every hit updates it for all.
+- <source>
+- ''
+- <yellow>Left click <gray>to type the blocks
+- <yellow>Right click <gray>for the default
+gui.more-settings.full-inventory-text.name: <gold>Full inventory text
+gui.more-settings.full-inventory-text.lore:
+- <white><text>
+- <source>
+- <gray>Type none to show nothing.
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.drop-multiplier.name: '<gold>Drop multiplier: <yellow><multiplier>'
+gui.more-settings.drop-multiplier.lore:
+- <gray>Multiplies the items mine blocks drop.
+- <gray>2 doubles them. Math with placeholders
+- <gray>works, for boosters.
+- <source>
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.more-settings.glow-range.name: '<gold>Glow seen within: <yellow><range>'
+gui.more-settings.glow-range.lore:
+- <gray>How close players must be to see
+- <gray>glowing blocks. Blocks can have their own.
+- <source>
+- ''
+- <yellow>Left click <gray>to type the blocks
+- <yellow>Right click <gray>for the default
+gui.more-settings.glow-in-mine.name: '<gold>Glow only in the mine: <state>'
+gui.more-settings.glow-in-mine.lore:
+- <gray>Only players inside the mine see
+- <gray>its glowing blocks.
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.more-settings.glow-limit.name: '<gold>Glowing blocks per player: <yellow><limit>'
+gui.more-settings.glow-limit.lore:
+- <gray>How many of the mine's glowing blocks a
+- '<gray>player sees at most: the nearest ones.'
+- <gray>High numbers cost FPS.
+- <source>
+- ''
+- <yellow>Left click <gray>to type the number
+- <yellow>Right click <gray>for the default
+gui.holograms.title: <dark_gray>Holograms of <mine>
+gui.holograms.lines-title: <dark_gray>Hologram <number> lines
+gui.holograms.hologram.name: <gold>Hologram <number>
+gui.holograms.hologram.lore:
+- <gray>At <white><where>
+- '<gray>Lines: <white><lines>'
+- '<gray>Preset: <white><preset>'
+- ''
+- <yellow>Left click <gray>to change it
+- <yellow>Right click <gray>to go there
+- <yellow><key:key.drop> <gray>to remove
+gui.holograms.default-lines: the language file's
+gui.holograms.add.name: <green>Add a hologram
+gui.holograms.add.lore:
+- <gray>Adds one where you stand.
+gui.holograms.line-add.name: <green>Add a line
+gui.hologram.title: <dark_gray>Hologram <number> of <mine>
+gui.hologram.line-title: <dark_gray>Line <line> of hologram <number>
+gui.hologram.frames-title: <dark_gray>Texts of line <line>
+gui.hologram.source-own: <dark_gray>(set here)
+gui.hologram.source-hologram: <dark_gray>(from the hologram)
+gui.hologram.source-preset: <dark_gray>(from preset <preset>)
+gui.hologram.source-default: <dark_gray>(default from holograms.yml)
+gui.hologram.preset-unknown: <red><preset> (not in holograms.yml)
+gui.hologram.when-title: <dark_gray>When hologram <number> shows
+gui.hologram.when-always: always
+gui.hologram.when-variants: by variant
+gui.hologram.when-shown: <green>showing now
+gui.hologram.when-hidden: <red>hidden now
+gui.hologram.when-any: <gray>doesn't matter
+gui.hologram.when-show-now: <green>shown while it's in the mine
+gui.hologram.when-show-next: <green>shown when the next reset fills it
+gui.hologram.when-hide-now: <red>hidden while it's in the mine
+gui.hologram.when-hide-next: <red>hidden when the next reset fills it
+gui.hologram.when.name: '<gold>Shown: <yellow><when>'
+gui.hologram.when.lore:
+- <gray>Show or hide it by the variant in
+- <gray>the mine now, or the one the next
+- <gray>reset fills, like a jackpot coming.
+- <state>
+- ''
+- <yellow>Left click <gray>to pick variants
+- <yellow>Right click <gray>to always show it
+gui.hologram.when-variant.name: <gold><variant>
+gui.hologram.when-variant.lore:
+- <mode>
+- ''
+- <yellow>Left click <gray>for the next choice
+- <yellow>Right click <gray>for doesn't matter
+gui.hologram.when-help.name: <aqua>When it shows
+gui.hologram.when-help.lore:
+- <gray>With <green>shown <gray>variants, it only shows
+- <gray>when one of them is in the mine (or
+- <gray>next). With <red>hidden <gray>variants, it hides
+- <gray>when one of them is. Both in the
+- '<gray>mine and next: both must match.'
+- <gray>Use two holograms in one place to
+- <gray>swap them, like a jackpot teaser.
+gui.hologram.world-light: the light where it is
+gui.hologram.background-default: see-through black
+gui.hologram.view-default: 64 (Minecraft's)
+gui.hologram.facing-player: always faces you
+gui.hologram.facing-vertical: turns sideways to you
+gui.hologram.facing-horizontal: tilts up and down to you
+gui.hologram.facing-fixed: fixed, facing <yaw>°
+gui.hologram.kind-item: a floating item
+gui.hologram.kind-block: a block
+gui.hologram.invalid: <prefix> <gold><input> <red>can't be used here.
+gui.hologram.size.name: <gold>Size
+gui.hologram.size.lore:
+- '<gray>Now: <white><value>'
+- <source>
+- ''
+- <yellow>Left click <gray>for bigger
+- <yellow>Shift + left click <gray>to type a size
+- <yellow>Right click <gray>for the default
+gui.hologram.outline.name: <gold>Outline
+gui.hologram.outline.lore:
+- <gray>A border around the letters.
+- '<gray>Color: <white><color> <gray>Width: <white><width>'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next color
+- <yellow>Shift + left click <gray>to type a color
+- <yellow>Shift + right click <gray>for the width
+- <yellow>Right click <gray>for the default
+gui.hologram.shadow.name: <gold>Shadow
+gui.hologram.shadow.lore:
+- '<gray>Now: <white><value>'
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.hologram.background.name: <gold>Background
+gui.hologram.background.lore:
+- '<gray>Now: <white><value>'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Shift + left click <gray>to type a color
+- <yellow>Right click <gray>for the default
+gui.hologram.opacity.name: <gold>Opacity
+gui.hologram.opacity.lore:
+- '<gray>How solid the text is: <white><value>%'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Shift + left click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.hologram.brightness.name: <gold>Brightness
+gui.hologram.brightness.lore:
+- '<gray>Lit by: <white><value>'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Right click <gray>for the default
+gui.hologram.see-through.name: <gold>Through walls
+gui.hologram.see-through.lore:
+- '<gray>Seen through blocks: <white><value>'
+- <source>
+- ''
+- <yellow>Left click <gray>to switch
+- <yellow>Right click <gray>for the default
+gui.hologram.align.name: <gold>Alignment
+gui.hologram.align.lore:
+- '<gray>Lines of one text block: <white><value>'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Right click <gray>for the default
+gui.hologram.lines.name: <gold>Lines
+gui.hologram.lines.lore:
+- '<gray>Lines: <white><count>'
+- <gray>Texts, items and blocks, each
+- <gray>with its own look if you want.
+- <source>
+- ''
+- <yellow>Click <gray>to edit them
+gui.hologram.facing.name: <gold>Facing
+gui.hologram.facing.lore:
+- '<gray>Now: <white><facing>'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Right click <gray>to fix it facing you
+- <yellow>Shift click <gray>for the default
+gui.hologram.float.name: <gold>Floating
+gui.hologram.float.lore:
+- '<gray>Up and down by: <white><height> <gray>blocks'
+- '<gray>Once in: <white><time>'
+- <source>
+- ''
+- <yellow>Left click <gray>for more
+- <yellow>Shift click <gray>to type how long it takes
+- <yellow>Right click <gray>for the default
+gui.hologram.spin.name: <gold>Spinning
+gui.hologram.spin.lore:
+- '<gray>One turn in: <white><time>'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next speed
+- <yellow>Shift click <gray>to type the time
+- <yellow>Right click <gray>for the default
+gui.hologram.view-range.name: <gold>View range
+gui.hologram.view-range.lore:
+- '<gray>Seen from: <white><range> <gray>blocks'
+- <source>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Shift click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.hologram.spacing.name: <gold>Line spacing
+gui.hologram.spacing.lore:
+- '<gray>Extra room between lines: <white><spacing> <gray>blocks'
+- <source>
+- ''
+- <yellow>Left click <gray>for more
+- <yellow>Shift click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.hologram.place.name: <gold>Place
+gui.hologram.place.lore:
+- <gray>At <white><where>
+- ''
+- <yellow>Left click <gray>to move it to your eyes
+- <yellow>Right click <gray>to go there
+gui.hologram.preset.name: <gold>Preset
+gui.hologram.preset.lore:
+- '<gray>Now: <white><preset>'
+- <gray>What the hologram doesn't set itself
+- <gray>comes from its preset, then from
+- <gray>the defaults in holograms.yml.
+- '<gray>Presets: <white><presets>'
+- <dark_gray>(presets in holograms.yml)
+- ''
+- <yellow>Left click <gray>for the next preset
+- <yellow>Right click <gray>for none
+gui.hologram.lines-from.name: <gold>Where the lines come from
+gui.hologram.lines-from.lore:
+- <source>
+- <gray>Changing a line it gets from its
+- <gray>preset or holograms.yml makes the
+- <gray>lines this hologram's own.
+- ''
+- <yellow>Shift click <gray>to use the preset's or
+- <gray>default lines again
+gui.hologram.remove.name: <red>Remove this hologram
+gui.hologram.remove.lore:
+- <yellow>Shift click <gray>to remove it
+- <dark_gray>(/cm undo brings it back)
+gui.hologram.help.name: <aqua>Holograms
+gui.hologram.help.lore:
+- <gray>The buttons above change how all
+- <gray>its text looks. A line can have its
+- '<gray>own look: open <white>Lines<gray> and right'
+- <gray>click it. Everything is also in the
+- <gray>mine file, see the wiki.
+gui.hologram.lines-help.name: <aqua>Lines
+gui.hologram.lines-help.lore:
+- <gray>Click an item in your inventory to
+- <gray>add it as a floating item.
+- <gray>Without lines, the hologram shows
+- <gray>the language file's text.
+gui.hologram.text-line.name: <gold>Line <number>
+gui.hologram.text-line.lore:
+- <white><text>
+- '<gray>Texts taking turns: <white><frames>'
+- ''
+- <yellow>Left click <gray>to retype it
+- <yellow>Right click <gray>for its look and texts
+- <yellow>Shift + left/right click <gray>to move it
+- <yellow><key:key.drop> <gray>to remove
+gui.hologram.item-line.name: <gold>Line <number>
+gui.hologram.item-line.lore:
+- <gray>Shows <white><item>
+- '<gray>Size: <white><size>'
+- ''
+- <yellow>Click <gray>for its size, spin and glow
+- <yellow>Shift + left/right click <gray>to move it
+- <yellow><key:key.drop> <gray>to remove
+gui.hologram.frames.name: <gold>Texts taking turns
+gui.hologram.frames.lore:
+- '<gray>Texts: <white><count>'
+- <gray>With more than one, the line
+- <gray>shows them one after another.
+- ''
+- <yellow>Click <gray>to edit them
+gui.hologram.frame-add.name: <green>Add a text
+gui.hologram.frame-time.name: <gold>Time per text
+gui.hologram.frame-time.lore:
+- <gray>Each text shows for <white><time>
+- ''
+- <yellow>Left click <gray>for the next one
+- <yellow>Shift click <gray>to type it
+- <yellow>Right click <gray>for the default
+gui.hologram.item.name: <gold><item>
+gui.hologram.item.lore:
+- <gray>Shown as <white><kind>
+- ''
+- <yellow>Right click <gray>to switch item / block
+- <yellow>Shift click <gray>to type another
+gui.hologram.item-size.name: <gold>Size
+gui.hologram.item-size.lore:
+- '<gray>Now: <white><value> <gray>(1 = a block)'
+- ''
+- <yellow>Left click <gray>for bigger
+- <yellow>Shift click <gray>to type a size
+- <yellow>Right click <gray>for 1
+gui.hologram.item-glow.name: <gold>Glow
+gui.hologram.item-glow.lore:
+- '<gray>A glowing outline: <white><color>'
+- ''
+- <yellow>Left click <gray>for the next color
+- <yellow>Shift click <gray>to type a color
+- <yellow>Right click <gray>for none
+gui.variants.title: <dark_gray>Variants of <mine>
+gui.variants.exists: <prefix> <red>The mine already has a variant <gold><variant><red>.
+gui.variants.last: <prefix> <gray>A mine needs a variant, so its last one's steps were removed instead. <dark_gray>(/cm undo)
+gui.variants.variant.name: <aqua><variant>
+gui.variants.variant.lore:
+- '<gray>Picked: <odds>'
+- '<gray>Steps: <yellow><steps>'
+- ''
+- <yellow>Left click <gray>to open
+- <yellow>Right click <gray>to rename
+- <yellow>Shift left/right click <gray>+1 / -1
+- <yellow>Number key <gray>to type the number
+- <yellow><key:key.drop> <gray>to delete
+gui.variants.roll.name: '<gold>Variants picked: <yellow><mode>'
+gui.variants.roll.lore:
+- <gray><description>
+- ''
+- <yellow>Left/right click <gray>to switch
+- <yellow>Shift left/right click <gray>more / fewer (weighted)
+gui.variants.add.name: <green>New variant
+gui.variants.add.lore:
+- '<gray>Starts without steps: add the regions'
+- <gray>it fills afterwards.
+gui.variant.title: '<dark_gray><mine>: <variant>'
+gui.variant.content-blocks: <count> <count:block:blocks>
+gui.variant.content-pattern: pattern <pattern>
+gui.variant.content-schematic: schematic
+gui.variant.replace-all: everything
+gui.variant.replace-air: only mined-out spots
+gui.variant.step.name: '<gold>Step <number>: <yellow><region>'
+gui.variant.step.lore:
+- '<gray>Fills: <white><content>'
+- '<gray>Refills: <white><replace>'
+- '<gray>Runs: <odds>'
+- ''
+- <yellow>Left click <gray>to edit it
+- <yellow>Right click <gray>to switch what it refills
+- <yellow>Shift left/right click <gray>to move it up / down
+- <yellow>Number key <gray>to type how often it runs
+- <yellow><key:key.swapOffhand> <gray>for its rules
+- <yellow><key:key.drop> <gray>to delete
+gui.variant.roll.name: '<gold>Steps run: <yellow><mode>'
+gui.variant.roll.lore:
+- <gray><description>
+- ''
+- <yellow>Left/right click <gray>to switch
+- <yellow>Shift left/right click <gray>more / fewer (weighted)
+gui.variant.icon.name: <gold>Icon
+gui.variant.icon.lore:
+- <gray>Shows this variant in the menus.
+- <source>
+- ''
+- <yellow>Click an item in your inventory <gray>to use it
+- <yellow>Right click <gray>for the picked icon
+gui.variant.rules.name: <gold>Rules of this variant
+gui.variant.rules.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run for blocks this variant placed
+- <gray>and when a reset picks it.
+- ''
+- <yellow>Click <gray>to edit
+gui.variant.add-step.name: <green>New step
+gui.variant.add-step.lore:
+- <gray>Fills a region you pick, after the other steps.
+gui.roll.variants-weighted: <count> <count:variant:variants> per reset, picked by weight
+gui.roll.variants-weighted-range: <min> to <max> variants per reset, picked by weight
+gui.roll.variants-each: every variant whose weight (as a percent chance) hits
+gui.roll.variants-all: all variants, one after another
+gui.roll.variants-cycle: the next variant each reset, in order
+gui.roll.steps-weighted: <count> <count:step:steps> per reset, picked by their chance
+gui.roll.steps-weighted-range: <min> to <max> steps per reset, picked by their chance
+gui.roll.steps-all: every step, each in its chance of resets
+gui.roll.steps-cycle: the next step each reset, in order
+gui.roll.drops-each: every item rolls its own chance
+gui.roll.drops-weighted: <count> <count:item:items> per break, picked with their chances as weights
+gui.roll.drops-weighted-range: <min> to <max> items per break, picked with their chances as weights
+gui.odds.weight: <yellow><weight> <gray>weight, <yellow><percent>%<gray> of the picks
+gui.odds.chance: <yellow><percent>%<gray> of the time
+gui.odds.always: <yellow>always
+gui.odds.in-turn: <yellow>in turn<gray>, one after another
+gui.odds.unused: <prefix> <gray>The roll mode doesn't use numbers. Switch it to weighted or each to use them.
+gui.odds.explain-weight: Higher weights are picked more often.
+gui.odds.explain-chance: 'Rolled on its own: 100 is always.'
+gui.odds.this-variant: This variant
+gui.odds.this-step: This step
+gui.odds.this-block: This block
+gui.odds.this-drop: This drop
+gui.odds.edit.name: '<gold><what>: <odds>'
+gui.odds.edit.lore:
+- <gray><explain>
+- ''
+- <yellow>Left click <gray>to type the number
+- <yellow>Shift left/right click <gray>up / down
+gui.odds.fixed.name: '<gold><what>: <odds>'
+gui.odds.fixed.lore:
+- <gray>The list's roll mode doesn't use numbers.
+- <gray>Switch it to weighted or each to use them.
+gui.step.title: <dark_gray><variant> » step <number>
+gui.step.rules.name: <gold>Rules of this step
+gui.step.rules.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run for blocks this step placed.
+- ''
+- <yellow>Click <gray>to edit
+gui.step.pattern-dropped: <prefix> <gray>The pattern isn't just blocks with percents, so the block list starts empty. <dark_gray>(/cm undo)
+gui.step.pattern.name: '<gold>Pattern: <yellow><pattern>'
+gui.step.pattern.lore:
+- ''
+- <yellow>Click <gray>to type a new one
+gui.step.schematic.name: <gold>The schematic
+gui.step.schematic.lore:
+- <gray>Pasted as it is, there are
+- <gray>no blocks to edit.
+gui.step.block-settings.name: <gold>Drops and rules of its blocks
+gui.step.block-settings.lore:
+- <gray>It places <yellow><count> <gray><count:kind:kinds> of blocks.
+- <gray>Give them drops, rules, hits or a glow.
+- ''
+- <yellow>Click <gray>to set them up
+gui.step.region.name: '<gold>Region: <yellow><region>'
+gui.step.region.lore:
+- <gray>Where this step fills.
+- ''
+- <yellow>Click <gray>to pick another
+gui.step.fill.name: '<gold>Fills with: <yellow><content>'
+gui.step.fill.lore:
+- <gray>Blocks, a WorldEdit pattern
+- <gray>or the region's schematic.
+- ''
+- <yellow>Click <gray>to switch
+gui.step-type.title: <dark_gray>Fill <region> with
+gui.step-type.blocks.name: <gold>Blocks
+gui.step-type.blocks.lore:
+- <gray>A list of blocks with weights,
+- <gray>added from your inventory.
+gui.step-type.pattern.name: <gold>WorldEdit pattern
+gui.step-type.pattern.lore:
+- <gray>Anything //set takes, typed in chat,
+- '<gray>like ##ores or 50%stone,50%andesite.'
+gui.step-type.schematic.name: <gold>The schematic
+gui.step-type.schematic.lore:
+- <gray>Pastes the schematic as it is.
+- <gray>Blocks or a pattern fill only its shape.
+gui.regions.title: <dark_gray>Pick a region of <mine>
+gui.regions.title-edit: <dark_gray>Regions of <mine>
+gui.regions.region.name: <aqua><region>
+gui.regions.region.lore:
+- <gray><type> in <world>
+- ''
+- <yellow>Click <gray>to pick
+gui.regions.edit.name: <aqua><region>
+gui.regions.edit.lore:
+- <gray><type> in <world>
+- '<gray>Used by: <white><used-by>'
+- ''
+- <yellow>Click <gray>to move it to a new WorldEdit selection
+- <yellow>Shift left click <gray>to select it with WorldEdit and show its outline
+- <yellow><key:key.drop> <gray>to remove it (only if no step uses it)
+gui.regions.sphere.name: <aqua><region>
+gui.regions.sphere.lore:
+- '<gray>Sphere in <world>: <white><cut>'
+- '<gray>Used by: <white><used-by>'
+- ''
+- <yellow>Click <gray>to move it to a new WorldEdit selection
+- <yellow>Shift left click <gray>to select it with WorldEdit and show its outline
+- <yellow>Shift right click <gray>to cut off everything below
+- <gray>your feet (a dome on the ground), or to
+- <gray>make it whole again
+- <yellow><key:key.drop> <gray>to remove it (only if no step uses it)
+gui.regions.cut: cut to y <from> - <to>
+gui.regions.whole: whole
+gui.regions.schematic.name: <aqua><region>
+gui.regions.schematic.lore:
+- <gray>Schematic <white><file> <gray>in <world>
+- '<gray>Rotated: <yellow><rotate>°'
+- '<gray>Used by: <white><used-by>'
+- ''
+- <yellow>Left click <gray>to paste it where you stand
+- <yellow>Right click <gray>to rotate it by 90°
+- <yellow>Shift left click <gray>to select it with WorldEdit and show its outline
+- <yellow><key:key.drop> <gray>to remove it (only if no step uses it)
+gui.regions.add.name: <green>New region
+gui.regions.add.lore:
+- <gray>From your WorldEdit selection or clipboard.
+- <gray>Use it in a new step afterwards.
+gui.regions.add-pick.name: <green>New region
+gui.regions.add-pick.lore:
+- <gray>Make a new region from your WorldEdit
+- <gray>selection or clipboard and use it.
+gui.regions.select-new: <prefix> <gray>Select the area of <aqua><region> <gray>with WorldEdit, then click <confirm><gray>. Or stand where your clipboard should be pasted and click <clipboard><gray>. <back>
+gui.regions.select-redefine: <prefix> <gray>Select the new area of <aqua><region> <gray>with WorldEdit, then click <confirm> <gray>or <back><gray>.
+gui.regions.select-move: <prefix> <gray>Go to where <aqua><region> <gray>should be pasted, then click <confirm> <gray>or <back><gray>.
+gui.blocks.title: '<dark_gray><mine>: <variant> » <region>'
+gui.blocks.drops-vanilla: vanilla
+gui.blocks.drops-none: none
+gui.blocks.drops-custom: custom
+gui.blocks.drops-both: vanilla + custom
+gui.blocks.has-rules: rules
+gui.blocks.matched-by: recognized by <mode>
+gui.blocks.vein: veins of <size>
+gui.blocks.hits: <hits> <hits:hit:hits>
+gui.blocks.hardness: hardness <hardness>
+gui.blocks.xp: <xp> xp
+gui.blocks.not-a-block: <prefix> <red>Only blocks can go in a block list.
+gui.blocks.exists: <prefix> <gold><block> <red>is already in the list.
+gui.blocks.block.name: <aqua><block>
+gui.blocks.block.lore:
+- '<gray>Weight: <yellow><weight> <gray>(<percent>% of the blocks)'
+- '<gray>Drops: <white><drops>'
+- <dark_gray><extras>
+- ''
+- <yellow>Left click <gray>for its custom drops
+- <yellow>Right click <gray>to change the block (states, NBT)
+- <yellow>Shift left/right click <gray>+1 / -1
+- <yellow>Number key <gray>to type the weight
+- <yellow><key:key.swapOffhand> <gray>for its rules
+- <yellow><key:key.drop> <gray>to remove
+gui.blocks.help.name: <gold>Adding blocks
+gui.blocks.help.lore:
+- <gray>Click a block in your inventory to add it.
+- <gray>Its weight starts at the average of the
+- <gray>blocks already in the list.
+- <gray>Heads keep their skin, chests their items.
+- <gray>Right click a block to change its states
+- <gray>or NBT, or add it with /cm set.
+- ''
+- '<gray>Total weight: <yellow><total>'
+gui.blocks.look-at-button.name: <gold>Add the block you look at
+gui.blocks.look-at-button.lore:
+- <gray>Adds a block from the world exactly
+- '<gray>as it is: its states (facing, lit, ...)'
+- <gray>and its data (head skins, chest items).
+- ''
+- <yellow>Click<gray>, then look at the block
+gui.blocks.look-at: <prefix> <gray>Look at the block to add and click <add><gray>. <back>
+gui.blocks.look-no-block: <prefix> <red>You aren't looking at a block. Get closer (8 blocks at most).
+gui.block-settings.title: <dark_gray><mine> » Block settings
+gui.block-settings.block.name: <aqua><block>
+gui.block-settings.block.lore:
+- '<gray>Drops: <white><drops>'
+- <dark_gray><extras>
+- ''
+- <yellow>Left click <gray>for its drops and more
+- <yellow>Right click <gray>to change the block (states, NBT)
+- <yellow><key:key.swapOffhand> <gray>for its rules
+- <yellow><key:key.drop> <gray>to remove
+gui.block-settings.suggested.name: <gray><block>
+gui.block-settings.suggested.lore:
+- <gray>Placed here, no settings yet.
+- ''
+- <yellow>Click <gray>to set it up
+gui.block-settings.help.name: <gold>Block settings
+gui.block-settings.help.lore:
+- <gray>These blocks get their drops, rules,
+- '<gray>hits and glow anywhere in the mine:'
+- <gray>from patterns, schematics or rules
+- <gray>like setblock. A block that is in the
+- <gray>list of the step that placed it uses
+- <gray>that entry instead.
+- ''
+- <gray>Click a block in your inventory to add it.
+gui.drops.title: <dark_gray>Drops of <block>
+gui.drops.replaced: <red>replaced by these
+gui.drops.kept: <green>kept, these drop too
+gui.drops.match-type: 'Only its type: states and NBT are ignored'
+gui.drops.match-states: Its type and the states you gave it
+gui.drops.match-nbt: Its type, states and the NBT you gave it
+gui.drops.no-conditions: none
+gui.drops.conditions-title: <dark_gray>Only drops <item> if
+gui.drops.saved: <prefix> <gray>Saved the item to the library as <aqua>@<name><gray>.
+gui.drops.table: <gold>Drop table <aqua><table>
+gui.drops.drop.name: <reset><item>
+gui.drops.drop.lore:
+- '<gray>Amount: <yellow><amount>'
+- '<gray>Chance: <odds>'
+- '<gray>Fortune: <fortune>'
+- '<gray>Only if: <white><conditions>'
+- '<gray>Rules when it drops: <yellow><rules>'
+- '<gray>More: <white><extras>'
+- ''
+- <yellow>Click <gray>to edit it
+- <yellow><key:key.swapOffhand> <gray>for its rules (a sound or title for a rare drop)
+- <yellow><key:key.drop> <gray>to remove
+gui.drops.roll.name: '<gold>Items picked: <yellow><mode>'
+gui.drops.roll.lore:
+- <gray><description>
+- ''
+- <yellow>Left/right click <gray>to switch
+- <yellow>Shift left/right click <gray>more / fewer (weighted)
+gui.drops.vanilla.name: '<gold>Vanilla drops: <state>'
+gui.drops.vanilla.lore:
+- <gray>Whether the block still drops what it
+- <gray>normally would.
+- ''
+- <yellow>Click <gray>to switch
+gui.drops.hardness.name: '<gold>Hardness: <yellow><hardness>'
+gui.drops.hardness.lore:
+- '<gray>How long one hit takes: 1 is normal,'
+- <gray>2 twice as long, 0.5 half.
+- ''
+- <yellow>Click <gray>to type it
+- <yellow>Right click <gray>for normal
+gui.drops.vein.name: '<gold>Vein size: <yellow><size>'
+gui.drops.vein.lore:
+- <gray>How many of these blocks lie together,
+- <gray>like ore veins. The mine still has as
+- <gray>many of them as the weight says.
+- ''
+- <yellow>Click <gray>to type it, like 8 or 6-14
+- <yellow>Right click <gray>to scatter them
+gui.drops.vein-none: none (scattered)
+gui.drops.hits.name: '<gold>Hits: <yellow><hits>'
+gui.drops.hits.lore:
+- <gray>How many times it must be mined before
+- <gray>it breaks. Hits before the last one
+- <gray>run its On hit rules.
+- ''
+- <yellow>Click <gray>to type it
+- <yellow>Right click <gray>for 1
+gui.drops.xp.name: '<gold>Experience: <yellow><xp>'
+gui.drops.xp.lore:
+- '<gray>The experience it drops: vanilla, a'
+- <gray>number like 5, a range like 2-6,
+- <gray>or 0 for none.
+- ''
+- <yellow>Click <gray>to type it
+- <yellow>Right click <gray>for the mine's setting
+gui.drops.xp-from-mine: <xp> (the mine's setting)
+gui.drops.match-by.name: '<gold>Recognized by: <yellow><mode>'
+gui.drops.match-by.lore:
+- <gray><description>
+- ''
+- <gray>Which broken blocks count as this one
+- <gray>for its drops, rules and the blocks left.
+- ''
+- <yellow>Left/right click <gray>to switch
+gui.drops.add.name: <green>Add a drop
+gui.drops.add.lore:
+- '<gray>Or click an item in your inventory:'
+- <gray>its stack size becomes the amount, and
+- <gray>items with a name, lore or enchantments
+- <gray>are saved to the item library.
+- ''
+- <yellow>Click <gray>to type an item
+gui.drops.mine-title: <dark_gray>Drops of every block in <mine>
+gui.drops.rules.name: <gold>Rules of this block
+gui.drops.rules.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when it's mined or hit.
+- ''
+- <yellow>Click <gray>to edit
+gui.drops.mine-help.name: <gold>Drops of every block
+gui.drops.mine-help.lore:
+- <gray>These drop from every block of the mine,
+- <gray>on top of the blocks' own drops.
+- <gray>Click an item in your inventory to add it.
+gui.drops.glow.name: '<gold>Glow: <yellow><glow>'
+gui.drops.glow.lore:
+- <gray>An outline players see through walls,
+- <gray>so the block is easy to find.
+- '<gray>Seen within: <yellow><range>'
+- '<gray>Only in the mine: <in-mine>'
+- ''
+- <yellow>Left click <gray>to type the color
+- <yellow>Right click <gray>to turn it off
+- <yellow>Shift left click <gray>to type how close
+- <yellow>Shift right click <gray>to switch only in the mine
+gui.drops.glow-first: <prefix> <red>Give the block a glow color first.
+gui.drop.title: <dark_gray>Drop <item>
+gui.drop.item.name: '<gold>Item: <yellow><item>'
+gui.drop.item.lore:
+- '<gray>Switch the item, everything else stays:'
+- <gray>its chance, amount, rules and effects.
+- ''
+- <yellow>Click <gray>to type an item
+- <yellow>Click an item in your inventory <gray>to use it
+gui.drop.item-table.name: '<gold>Drop table: <yellow><item>'
+gui.drop.item-table.lore:
+- <gray>Rolls the table in drop-tables.yml.
+gui.drop.amount.name: '<gold>Amount: <yellow><amount>'
+gui.drop.amount.lore:
+- '<gray>How many drop at once: a number like 2'
+- <gray>or a range like 1-3.
+- ''
+- <yellow>Click <gray>to type it
+gui.drop.fortune.name: '<gold>Fortune: <state>'
+gui.drop.fortune.lore:
+- <gray>Whether Fortune raises the amount.
+- ''
+- <yellow>Click <gray>to switch
+gui.drop.conditions.name: '<gold>Only drops if: <yellow><count>'
+gui.drop.conditions.lore:
+- <white><conditions>
+- <gray>Conditions that must all hold, like a
+- <gray>permission or a level.
+- ''
+- <yellow>Click <gray>to edit
+gui.drop.rules.name: <gold>Rules of this drop
+gui.drop.rules.lore:
+- <gray><count> <count:rule:rules>
+- '<gray>Run when it drops: a sound or a title'
+- <gray>for a rare drop.
+- ''
+- <yellow>Click <gray>to edit
+gui.drop.delete.name: <red>Remove this drop
+gui.drop.delete.lore:
+- <yellow>Click <gray>to remove it <dark_gray>(/cm undo)
+gui.drop.pity-weighted: <prefix> <red>Pity only works when the items roll each on their own, not with a weighted pick.
+gui.drop.owner.name: '<gold>Only for the miner: <yellow><owner>'
+gui.drop.owner.lore:
+- <gray>How long only the player who mined it
+- <gray>can pick it up.
+- ''
+- <yellow>Left click <gray>to type a time
+- <yellow>Right click <gray>to turn it off
+gui.drop.pity.name: '<gold>Pity: <yellow><pity>'
+gui.drop.pity.lore:
+- '<gray>Bad luck protection: it drops at the'
+- <gray>latest on this try.
+- ''
+- <yellow>Left click <gray>to type the tries
+- <yellow>Right click <gray>to turn it off
+gui.drop.table.name: <gold>Drop table
+gui.drop.table.lore:
+- <gray>Owner and effects go on the items
+- <gray>in the table.
+gui.drop.glow.name: '<gold>Glow: <yellow><glow>'
+gui.drop.glow.lore:
+- <gray>An outline on the item while it
+- <gray>lies on the ground.
+- ''
+- <yellow>Left click <gray>to type the color
+- <yellow>Right click <gray>to turn it off
+gui.drop.beam.name: '<gold>Beam: <yellow><beam>'
+gui.drop.beam.lore:
+- <gray>A beam above the item while it
+- <gray>lies on the ground.
+- ''
+- <yellow>Left click <gray>to type the color
+- <yellow>Right click <gray>to turn it off
+gui.drop.beam-style.name: '<gold>Beam style: <yellow><style>'
+gui.drop.beam-style.lore:
+- <gray>A pillar is seen from far away.
+- ''
+- <yellow>Click <gray>to switch
+gui.drop.show-name.name: '<gold>Name above it: <yellow><name>'
+gui.drop.show-name.lore:
+- <gray>Text floating above the item while
+- <gray>it lies on the ground.
+- ''
+- <yellow>Left click <gray>to type it
+- <yellow>Right click <gray>to turn it off
+gui.rules.title: <dark_gray>Rules of <where>
+gui.rules.title-list: '<dark_gray><where>: on <trigger>'
+gui.rules.of-step: <variant> » step <number>
+gui.rules.has-match: for <match>
+gui.rules.has-at: at <times>
+gui.rules.has-every: every <time>
+gui.rules.has-cooldown: every <time> at most
+gui.rules.has-final: final
+gui.rules.has-else: else <count> <count:action:actions>
+gui.rules.break.name: <gold>On break
+gui.rules.break.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player breaks a block here.
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.hit.name: <gold>On hit
+gui.rules.hit.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run on each hit before the last one,
+- <gray>on blocks that take more than one hit.
+- '<dark_gray>Placeholders: \<hit.number>, \<hit.left>, \<hit.total>'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.interact.name: <gold>On interact
+gui.rules.interact.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player left clicks (starts
+- <gray>mining) or right clicks a block of the mine.
+- '<gray>Only one of them: <aqua>?click{c=left}<gray>.'
+- '<dark_gray>Placeholders: \<interact.click>, \<interact.face>'
+gui.rules.place.name: <gold>On place
+gui.rules.place.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player places a block
+- <gray>in the mine (if that's allowed).
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.enter.name: <gold>On enter
+gui.rules.enter.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player walks or
+- <gray>teleports into the mine.
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.leave.name: <gold>On leave
+gui.rules.leave.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player walks or
+- <gray>teleports out of the mine.
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.kill.name: <gold>On kill
+gui.rules.kill.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player kills a mob
+- <gray>in the mine.
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.death.name: <gold>On death
+gui.rules.death.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when a player dies
+- <gray>in the mine.
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.remaining.name: <gold>On blocks left
+gui.rules.remaining.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run when the blocks left drop to
+- <gray>percents or numbers, like 50%, 100 or 0.
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.timer.name: <gold>On timer
+gui.rules.timer.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run over and over, like every 30s.
+- '<dark_gray>On a variant: while it''s the current one.'
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.reset.name: <gold>On reset
+gui.rules.reset.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run after a reset that placed this.
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.reset-mine.name: <gold>On reset
+gui.rules.reset-mine.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run after every reset.
+- <dark_gray>Without rules here, the ones from
+- <dark_gray>mine-defaults in config.yml run.
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.warning.name: <gold>On warning
+gui.rules.warning.lore:
+- <gray><count> <count:rule:rules>
+- <gray>Run at set times before a timer reset.
+- <dark_gray>Without rules here, the ones from
+- <dark_gray>mine-defaults in config.yml run.
+- ''
+- <yellow>Click <gray>to edit
+gui.rules.rule.name: <gold>Rule <number>
+gui.rules.rule.lore:
+- '<gray>Do: <white><actions>'
+- '<gray>Only if: <white><conditions>'
+- <dark_gray><extras>
+- ''
+- <yellow>Click <gray>to edit
+- <yellow>Shift left/right click <gray>to move up / down
+- <yellow><key:key.drop> <gray>to delete
+gui.rules.add.name: <green>New rule
+gui.rules.add.lore:
+- <gray>Starts with one action, typed in chat.
+gui.rules.help.name: <gold>How rules work
+gui.rules.help.lore:
+- <gray>Rules run from top to bottom.
+- <gray>Each one runs its actions if all its
+- <gray>conditions hold. A final rule that ran
+- <gray>stops the rules after it.
+gui.rule.title: '<dark_gray><where>: on <trigger>, rule <number>'
+gui.rule.title-actions: '<dark_gray>On <trigger>, rule <number>: do'
+gui.rule.title-conditions: '<dark_gray>On <trigger>, rule <number>: only if'
+gui.rule.title-else: '<dark_gray>On <trigger>, rule <number>: else'
+gui.rule.match-any: any block
+gui.rule.no-cooldown: none
+gui.rule.last-action: <prefix> <red>A rule needs an action. Delete the whole rule instead.
+gui.rule.delete.name: <red>Delete this rule
+gui.rule.delete.lore:
+- <gray>Can be undone with /cm undo
+gui.rule.actions.name: '<gold>Actions: <yellow><count>'
+gui.rule.actions.lore:
+- <white><actions>
+- ''
+- <yellow>Click <gray>to edit
+gui.rule.conditions.name: '<gold>Conditions: <yellow><count>'
+gui.rule.conditions.lore:
+- <white><conditions>
+- <gray>All must hold for the rule to run.
+- <gray>Join with <white>|| <gray>(or) and <white>&& <gray>(and).
+- ''
+- <yellow>Click <gray>to edit
+gui.rule.else.name: '<gold>Else: <yellow><count>'
+gui.rule.else.lore:
+- <white><actions>
+- <gray>Run instead when the conditions
+- <gray>(or the cooldown) stop the rule.
+- ''
+- <yellow>Click <gray>to edit
+gui.rule.match.name: '<gold>For blocks: <yellow><match>'
+gui.rule.match.lore:
+- <gray>Only blocks matching this WorldEdit mask.
+- ''
+- <yellow>Left click <gray>to type a mask
+- <yellow>Right click <gray>for any block
+gui.rule.at.name: '<gold>Runs at: <yellow><times>'
+gui.rule.at.lore:
+- <gray>How long before the reset.
+- ''
+- <yellow>Click <gray>to type times
+gui.rule.at-remaining.name: '<gold>Runs at: <yellow><amounts>'
+gui.rule.at-remaining.lore:
+- <gray>When the blocks left drop to these
+- <gray>percents or numbers. 0 is when the mine is empty.
+- ''
+- <yellow>Click <gray>to type them
+gui.rule.every.name: '<gold>Runs every: <yellow><time>'
+gui.rule.every.lore:
+- <gray>How often the rule runs.
+- ''
+- <yellow>Click <gray>to type a time
+gui.rule.cooldown.name: '<gold>Cooldown: <yellow><time>'
+gui.rule.cooldown.lore:
+- <gray>After running, the rule waits this long
+- <gray>before it runs again for the same player.
+- ''
+- <yellow>Left click <gray>to type a time
+- <yellow>Right click <gray>for no cooldown
+gui.rule.final.name: '<gold>Final: <state>'
+gui.rule.final.lore:
+- <gray>If this rule runs, the rules after
+- <gray>it don't.
+- ''
+- <yellow>Click <gray>to switch
+gui.rule.distance.name: '<gold>Distance: <yellow><distance>'
+gui.rule.distance.lore:
+- <gray>The rule watches this many blocks
+- <gray>around the mine (or its regions) too,
+- <gray>not only the inside.
+- ''
+- <yellow>Left click <gray>to type the blocks
+- <yellow>Right click <gray>for inside only
+gui.rule.regions.name: '<gold>Regions: <yellow><regions>'
+gui.rule.regions.lore:
+- <gray>Runs only for these regions of the mine.
+- ''
+- <yellow>Left click <gray>to add or remove a region
+- <yellow>Right click <gray>for the whole mine
+gui.rule.all-regions: the whole mine
+gui.rule.inside: inside only
+gui.lines.current: '<gray>Now: <white><line> <dark_gray>(click to paste it into chat)'
+gui.lines.line.name: <gold><number>. <white><line>
+gui.lines.line.lore:
+- <yellow>Left click <gray>to retype
+- <yellow>Shift left/right click <gray>to move up / down
+- <yellow><key:key.drop> <gray>to remove
+gui.lines.add-action.name: <green>New action
+gui.lines.add-action.lore:
+- <gray>Runs after the others.
+gui.lines.add-condition.name: <green>New condition
+gui.lines.add-condition.lore:
+- <gray>Must hold too.
+gui.confirm.title: <dark_gray>Are you sure?
+gui.confirm.delete.name: <green><bold>Confirm
+gui.confirm.delete.lore:
+- <red>Deletes <mine> <gray>(/cm undo brings it back)
+custom.example: <gold>A text of your own, used in mine files as \<lang:custom.example>
